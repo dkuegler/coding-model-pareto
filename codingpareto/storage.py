@@ -1,19 +1,41 @@
-"""Storage helpers: dated data directories and CSV I/O."""
+"""Storage helpers: dated data directories and CSV I/O.
+
+All artifacts live under a per-user data directory (never inside the installed
+package): `$XDG_DATA_HOME/coding-model-pareto` on Linux (default
+`~/.local/share/coding-model-pareto`), `~/Library/Application Support/
+coding-model-pareto` on macOS, `%LOCALAPPDATA%\\coding-model-pareto` on
+Windows. Override the root with the `CMP_DATA_DIR` environment variable.
+"""
 
 from __future__ import annotations
 
 import csv
 import json
+import os
+import sys
 from pathlib import Path
 from datetime import date
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = PROJECT_ROOT / "data"
+APP_NAME = "coding-model-pareto"
+
+
+def _default_data_root() -> Path:
+    if sys.platform == "win32":
+        base = Path(os.environ.get("LOCALAPPDATA") or (Path.home() / "AppData" / "Local"))
+    elif sys.platform == "darwin":
+        base = Path.home() / "Library" / "Application Support"
+    else:
+        base = Path(os.environ.get("XDG_DATA_HOME") or (Path.home() / ".local" / "share"))
+    return base / APP_NAME
+
+
+DATA_ROOT = Path(os.environ.get("CMP_DATA_DIR") or _default_data_root()).expanduser()
+DATA_DIR = DATA_ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"
 TABLES_DIR = DATA_DIR / "tables"
 MERGED_DIR = DATA_DIR / "merged"
 SEED_DIR = DATA_DIR / "seed"
-FIGURES_DIR = PROJECT_ROOT / "figures"
+FIGURES_DIR = DATA_ROOT / "figures"
 
 for _d in (RAW_DIR, TABLES_DIR, MERGED_DIR, SEED_DIR, FIGURES_DIR):
     _d.mkdir(parents=True, exist_ok=True)

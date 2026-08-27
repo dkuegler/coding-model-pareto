@@ -2,7 +2,25 @@
 name = "coding-model-pareto"
 version = "0.1.0"
 description = "LLM coding-performance vs price Pareto frontier generator"
+readme = "README.md"
 requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "David Kügler", email = "david.kuegler@dzne.de" }]
+keywords = ["llm", "benchmark", "pareto", "pricing", "leaderboard"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Utilities",
+]
 dependencies = [
     "beautifulsoup4>=4.12",
     "matplotlib>=3.9",
@@ -11,9 +29,20 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 
+[project.scripts]
+pareto = "codingpareto.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/dkuegler/coding-model-pareto"
+Repository = "https://github.com/dkuegler/coding-model-pareto"
+Issues = "https://github.com/dkuegler/coding-model-pareto/issues"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build]
+exclude = ["data", "figures"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["codingpareto"]

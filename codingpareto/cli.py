@@ -46,7 +46,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--offline", action="store_true",
                    help="use seed data instead of scraping the internet")
     p.add_argument("--make-seed", action="store_true",
-                   help="after collecting, snapshot data into data/seed for offline use")
+                    help="after collecting, snapshot data into the seed "
+                         "directory of the user data root for offline use")
     p.add_argument("--day", type=_day_arg, default=None, help="date tag (YYYY-MM-DD)")
     p.add_argument("--ai", action="store_true", help="enable AI assistance")
     p.add_argument("--ai-mode", default="all", choices=["estimate", "analysis", "all"])

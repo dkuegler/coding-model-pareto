@@ -1,16 +1,26 @@
 """Offline seed data so the pipeline can run without network.
 
-`snapshot_seed()` writes the currently collected (live) data into data/seed.
-`load_seed()` reads them back, used when the user runs in --offline mode.
+`snapshot_seed()` writes the currently collected (live) data into the seed
+directory of the user data root (`--make-seed`). The loaders read from that
+directory, falling back to the seed snapshot bundled with the package so
+`--offline` works on a fresh install.
 """
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from . import storage
 from .normalize import canonical
 
+_BUNDLED_SEED_DIR = Path(__file__).resolve().parent / "_seed"
+
 SEED_PRICING = storage.SEED_DIR / "pricing.csv"
 SEED_BENCH = storage.SEED_DIR / "bench.csv"
+
+
+def _seed_path(local: Path) -> Path:
+    return local if local.exists() else _BUNDLED_SEED_DIR / local.name
 
 
 def snapshot_seed(pricing: list[dict], bench: list[dict]) -> None:
@@ -24,14 +34,14 @@ def snapshot_seed(pricing: list[dict], bench: list[dict]) -> None:
 
 
 def load_seed_pricing() -> list[dict]:
-    rows = storage.read_csv(SEED_PRICING)
+    rows = storage.read_csv(_seed_path(SEED_PRICING))
     for r in rows:
         r["canonical"] = canonical(r.get("model", ""))
     return rows
 
 
 def load_seed_bench() -> list[dict]:
-    rows = storage.read_csv(SEED_BENCH)
+    rows = storage.read_csv(_seed_path(SEED_BENCH))
     out = []
     for r in rows:
         out.append({**r, "canonical": canonical(r.get("model", ""))})

@@ -5,8 +5,9 @@ benchmark performance against price. Benchmark scores are inverted to a *benchma
 error* (100 − score %), so **both** axes are minimized (lower is better), and all
 models are annotated on the plot.
 
-Data is scraped live from the web, stored as dated snapshot CSVs under `data/`,
-and optionally assisted by — or verified by — a coding model via any
+Data is scraped live from the web, stored as dated snapshot CSVs under a
+per-user data directory (see [Data directory](#data-directory)), and
+optionally assisted by — or verified by — a coding model via any
 OpenAI-compatible endpoint.
 
 ## Features
@@ -30,7 +31,8 @@ OpenAI-compatible endpoint.
 - **Pareto frontier** over (benchmark error ↓, price ↓) with all points labeled;
   rendered to `figures/…png` and `.svg` — one figure per collected benchmark with
   `--all-plots`.
-- **Offline mode** via a seed snapshot, and offline seed creation (`--make-seed`).
+- **Offline mode** via the seed snapshot bundled with the package (works on a
+  fresh install, no network needed), and offline seed creation (`--make-seed`).
 - **AI assistance** (optional) to fill missing token prices and write a frontier
   analysis, using any OpenAI-compatible endpoint (no hardcoded providers/models/keys).
 - **Figure verification** (optional) by a multimodal model that checks the plot.
@@ -39,19 +41,30 @@ OpenAI-compatible endpoint.
 
 ## Quick start
 
+From PyPI:
+
 ```bash
-# 1. install dependencies (uses uv; creates .venv)
+pip install coding-model-pareto
+pareto              # full live pipeline (scrape -> merge -> plot)
+```
+
+Or from a source checkout (uses uv; creates `.venv`):
+
+```bash
+# 1. install dependencies
 uv sync
 
 # 2. run the full live pipeline (scrape -> merge -> plot)
 uv run python pareto.py
 
-# 3. inspect the outputs
-ls data/tables data/merged figures
+# 3. inspect the outputs (under the user data directory, see "Data directory")
+ls ~/.local/share/coding-model-pareto/data/tables \
+   ~/.local/share/coding-model-pareto/figures
 ```
 
 That's it. The default run needs only an internet connection. Everything AI-related
-is opt-in.
+is opt-in. All artifacts are written to the per-user *data directory* — never
+into the installed package or, by default, the current working directory.
 
 ```bash
 # offline / reproducible runs from the bundled seed snapshot
@@ -105,7 +118,7 @@ $ uv run python pareto.py --offline
       - gpt-4o-mini-2024-07-18
 ```
 
-Generated, dated artifacts:
+Generated, dated artifacts (relative to the data root):
 
 ```
 data/tables/2026-08-24_benchmarks.csv      # 388 rows: 69 polyglot + 122 AA + 17 TB2.1 + 180 SWE-bench Verified
@@ -190,6 +203,18 @@ Key modules in `codingpareto/`:
 ---
 
 ## Data directory
+
+All generated artifacts live under a per-user **data root**, independent of the
+installed package and the current working directory:
+
+| Platform | Default data root |
+| --- | --- |
+| Linux | `$XDG_DATA_HOME/coding-model-pareto` (usually `~/.local/share/coding-model-pareto`) |
+| macOS | `~/Library/Application Support/coding-model-pareto` |
+| Windows | `%LOCALAPPDATA%\coding-model-pareto` |
+
+Override the root with the `CMP_DATA_DIR` environment variable. Layout inside
+the root (paths below are relative to it):
 
 | Path | Contents |
 | --- | --- |
@@ -360,8 +385,12 @@ class MyBench(BenchmarkSource):
 
 ## Disclaimer
 
-This code was heavily developed by a coding model (Qwen3.8) and is provided as-is. It is not guaranteed to be correct, 
-complete, or free of bugs. Use at your own risk.
+This project was developed predominantly by an AI coding agent (Qwen3.8) with
+human supervision. It is licensed under Apache-2.0 and provided **as-is**,
+**without warranty of any kind**: the code, the scraped data, and the generated
+figures are not guaranteed to be correct, complete, or bug-free, and the web
+sources it scrapes can change or break at any time. Any conclusions you draw
+from the Pareto frontiers are your own responsibility. Use at your own risk.
 
 ---
 
@@ -379,6 +408,8 @@ complete, or free of bugs. Use at your own risk.
 - Data updates each run: repeated runs on the same day overwrite that day's tables,
   and a new date begins a fresh dated set.
 - **LiveCodeBench Pro** has no official public leaderboard; drop a JSON object in the
-  LiveCodeBench performances schema at `data/livecodebench_pro.json` to supply scores
+  LiveCodeBench performances schema at `<data root>/data/livecodebench_pro.json` to
+  supply scores
   (`{"performances":[{"model":"...","pass@1":...}]}`). It yields no rows when absent.
-- Requirements: Python ≥ 3.11 and `uv` (project deps: `beautifulsoup4`, `matplotlib`).
+- Requirements: Python ≥ 3.11 (project deps: `beautifulsoup4`, `matplotlib`).
+  Install with `pip install coding-model-pareto`, or from a checkout with `uv`.

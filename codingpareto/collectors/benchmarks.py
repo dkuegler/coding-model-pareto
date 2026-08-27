@@ -22,7 +22,7 @@ TBENCH_URL = "https://tbench.ai/leaderboard/terminal-bench/2.1"
 SWEBENCH_URL = "https://www.swebench.com/"
 LIVECODEBENCH_DATA_URL = "https://livecodebench.github.io/performances_generation.json"
 LIVECODEBENCH_URL = "https://livecodebench.github.io/leaderboard.html"
-LIVECODEBENCH_PRO_FILE = storage.PROJECT_ROOT / "data" / "livecodebench_pro.json"
+LIVECODEBENCH_PRO_FILE = storage.DATA_ROOT / "data" / "livecodebench_pro.json"
 BENCHLM_URL = ("https://benchlm.ai/api/data/leaderboard?category=coding"
                "&mode=bench-align-v5")
 ARENA_AGENT_CODE_URL = "https://arena.ai/leaderboard/agent?category=code"
