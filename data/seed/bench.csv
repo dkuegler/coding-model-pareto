@@ -1,0 +1,389 @@
+model,benchmark,score,cost_per_task,total_cost,n_tests,source
+gpt-5 (high),polyglot,88.0,0.12924444444444444,29.08,225,aider_polyglot
+gpt-5 (medium),polyglot,86.7,0.07862222222222223,17.69,225,aider_polyglot
+o3-pro (high),polyglot,84.9,0.6503111111111111,146.32,225,aider_polyglot
+gemini-2.5-pro-preview-06-05 (32k think),polyglot,83.1,0.2216888888888889,49.88,225,aider_polyglot
+gpt-5 (low),polyglot,81.3,0.04608888888888889,10.37,225,aider_polyglot
+o3 (high),polyglot,81.3,0.09435555555555555,21.23,225,aider_polyglot
+grok-4 (high),polyglot,79.6,0.26497777777777776,59.62,225,aider_polyglot
+gemini-2.5-pro-preview-06-05 (default think),polyglot,79.1,0.20266666666666666,45.6,225,aider_polyglot
+o3 (high) + gpt-4.1,polyglot,78.2,0.078,17.55,225,aider_polyglot
+o3,polyglot,76.9,0.06111111111111111,13.75,225,aider_polyglot
+Gemini 2.5 Pro Preview 05-06,polyglot,76.9,0.16626666666666665,37.41,225,aider_polyglot
+DeepSeek-V3.2-Exp (Reasoner),polyglot,74.2,0.005777777777777778,1.3,225,aider_polyglot
+Gemini 2.5 Pro Preview 03-25,polyglot,72.9,,,225,aider_polyglot
+claude-opus-4-20250514 (32k thinking),polyglot,72.0,0.2922222222222222,65.75,225,aider_polyglot
+o4-mini (high),polyglot,72.0,0.08728888888888889,19.64,225,aider_polyglot
+DeepSeek R1 (0528),polyglot,71.4,0.021333333333333333,4.8,225,aider_polyglot
+claude-opus-4-20250514 (no think),polyglot,70.7,0.3050222222222222,68.63,225,aider_polyglot
+DeepSeek-V3.2-Exp (Chat),polyglot,70.2,0.003911111111111111,0.88,225,aider_polyglot
+claude-3-7-sonnet-20250219 (32k thinking tokens),polyglot,64.9,0.16368888888888888,36.83,225,aider_polyglot
+DeepSeek R1 + claude-3-5-sonnet-20241022,polyglot,64.0,0.05906666666666666,13.29,225,aider_polyglot
+o1-2024-12-17 (high),polyglot,61.7,0.8288888888888889,186.5,225,aider_polyglot
+claude-sonnet-4-20250514 (32k thinking),polyglot,61.3,0.11813333333333333,26.58,225,aider_polyglot
+claude-3-7-sonnet-20250219 (no thinking),polyglot,60.4,0.07875555555555555,17.72,225,aider_polyglot
+o3-mini (high),polyglot,60.4,0.08071111111111111,18.16,225,aider_polyglot
+"Qwen3 235B A22B diff, no think, Alibaba API",polyglot,59.6,,,225,aider_polyglot
+Kimi K2,polyglot,59.1,0.005511111111111111,1.24,225,aider_polyglot
+DeepSeek R1,polyglot,56.9,0.02408888888888889,5.42,225,aider_polyglot
+claude-sonnet-4-20250514 (no thinking),polyglot,56.4,0.07031111111111112,15.82,225,aider_polyglot
+gemini-2.5-flash-preview-05-20 (24k think),polyglot,55.1,0.03804444444444444,8.56,225,aider_polyglot
+DeepSeek V3 (0324),polyglot,55.1,0.004977777777777778,1.12,225,aider_polyglot
+Quasar Alpha,polyglot,54.7,,,225,aider_polyglot
+o3-mini (medium),polyglot,53.8,0.039377777777777775,8.86,225,aider_polyglot
+Grok 3 Beta,polyglot,53.3,0.04902222222222222,11.03,225,aider_polyglot
+Optimus Alpha,polyglot,52.9,,,225,aider_polyglot
+gpt-4.1,polyglot,52.4,0.04382222222222222,9.86,225,aider_polyglot
+claude-3-5-sonnet-20241022,polyglot,51.6,0.06404444444444445,14.41,225,aider_polyglot
+Grok 3 Mini Beta (high),polyglot,49.3,0.0032444444444444443,0.73,225,aider_polyglot
+DeepSeek Chat V3 (prev),polyglot,48.4,0.0015111111111111113,0.34,225,aider_polyglot
+gemini-2.5-flash-preview-04-17 (default),polyglot,47.1,0.008222222222222223,1.85,225,aider_polyglot
+chatgpt-4o-latest (2025-03-29),polyglot,45.3,0.08773333333333333,19.74,225,aider_polyglot
+gpt-4.5-preview,polyglot,44.9,0.8141333333333334,183.18,225,aider_polyglot
+gemini-2.5-flash-preview-05-20 (no think),polyglot,44.0,0.005066666666666666,1.14,225,aider_polyglot
+gpt-oss-120b (high),polyglot,41.8,0.003288888888888889,0.74,225,aider_polyglot
+Qwen3 32B,polyglot,40.0,0.0033777777777777777,0.76,225,aider_polyglot
+gemini-exp-1206,polyglot,38.2,,,225,aider_polyglot
+Gemini 2.0 Pro exp-02-05,polyglot,35.6,,,225,aider_polyglot
+Grok 3 Mini Beta (low),polyglot,34.7,0.003511111111111111,0.79,225,aider_polyglot
+o1-mini-2024-09-12,polyglot,32.9,0.08257777777777776,18.58,225,aider_polyglot
+gpt-4.1-mini,polyglot,32.4,0.008844444444444445,1.99,225,aider_polyglot
+claude-3-5-haiku-20241022,polyglot,28.0,0.02693333333333333,6.06,225,aider_polyglot
+chatgpt-4o-latest (2025-02-15),polyglot,27.1,0.06386666666666667,14.37,225,aider_polyglot
+QwQ-32B + Qwen 2.5 Coder Instruct,polyglot,26.2,,,225,aider_polyglot
+gpt-4o-2024-08-06,polyglot,23.1,0.031244444444444446,7.03,225,aider_polyglot
+gemini-2.0-flash-exp,polyglot,22.2,,,225,aider_polyglot
+qwen-max-2025-01-25,polyglot,21.8,,,225,aider_polyglot
+QwQ-32B,polyglot,20.9,,,225,aider_polyglot
+gemini-2.0-flash-thinking-exp-01-21,polyglot,18.2,,,225,aider_polyglot
+gpt-4o-2024-11-20,polyglot,18.2,0.029955555555555558,6.74,225,aider_polyglot
+DeepSeek Chat V2.5,polyglot,17.8,0.002266666666666667,0.51,225,aider_polyglot
+Qwen2.5-Coder-32B-Instruct,polyglot,16.4,,,225,aider_polyglot
+Llama 4 Maverick,polyglot,15.6,,,225,aider_polyglot
+yi-lightning,polyglot,12.9,,,225,aider_polyglot
+command-a-03-2025-quality,polyglot,12.0,,,225,aider_polyglot
+Codestral 25.01,polyglot,11.1,0.0088,1.98,225,aider_polyglot
+openhands-lm-32b-v0.1,polyglot,10.2,,,225,aider_polyglot
+gpt-4.1-nano,polyglot,8.9,0.001911111111111111,0.43,225,aider_polyglot
+Qwen2.5-Coder-32B-Instruct,polyglot,8.0,,,225,aider_polyglot
+gemma-3-27b-it,polyglot,4.9,,,225,aider_polyglot
+gpt-4o-mini-2024-07-18,polyglot,3.6,0.0014222222222222223,0.32,225,aider_polyglot
+z-ai/glm-5.3,aa_coding_index,74.8,,,,openrouter_aa
+qwen/qwen3.8-27b,aa_coding_index,68.1,,,,openrouter_aa
+google/gemini-3.7-flash,aa_coding_index,76.1,,,,openrouter_aa
+qwen/qwen3.8-2.4t-a95b,aa_coding_index,71.9,,,,openrouter_aa
+deepseek/deepseek-v4-pro-0813,aa_coding_index,68.8,,,,openrouter_aa
+x-ai/grok-4.6,aa_coding_index,76.8,,,,openrouter_aa
+nvidia/nemotron-3.5-lightning,aa_coding_index,26.8,,,,openrouter_aa
+upstage/solar-pro4,aa_coding_index,52.7,,,,openrouter_aa
+meta/muse-spark-1.2,aa_coding_index,72.2,,,,openrouter_aa
+qwen/qwen3.8-max,aa_coding_index,71.8,,,,openrouter_aa
+deepseek/deepseek-v4-flash-0731,aa_coding_index,69.1,,,,openrouter_aa
+thinkingmachines/inkling-small,aa_coding_index,52.9,,,,openrouter_aa
+anthropic/claude-opus-5,aa_coding_index,78,,,,openrouter_aa
+inclusionai/ling-3.0-flash,aa_coding_index,50.6,,,,openrouter_aa
+google/gemini-3.6-flash,aa_coding_index,69.2,,,,openrouter_aa
+google/gemini-3.5-flash-lite,aa_coding_index,49.3,,,,openrouter_aa
+meituan/longcat-2.0,aa_coding_index,45.3,,,,openrouter_aa
+thinkingmachines/inkling,aa_coding_index,52.1,,,,openrouter_aa
+moonshotai/kimi-k3,aa_coding_index,76.2,,,,openrouter_aa
+meta/muse-spark-1.1,aa_coding_index,71.3,,,,openrouter_aa
+openai/gpt-5.6-luna,aa_coding_index,71.4,,,,openrouter_aa
+openai/gpt-5.6-terra,aa_coding_index,76.7,,,,openrouter_aa
+openai/gpt-5.6-sol,aa_coding_index,77.4,,,,openrouter_aa
+x-ai/grok-4.5,aa_coding_index,72.4,,,,openrouter_aa
+anthropic/claude-sonnet-5,aa_coding_index,71.5,,,,openrouter_aa
+cohere/north-mini-code,aa_coding_index,36.5,,,,openrouter_aa
+z-ai/glm-5.2,aa_coding_index,68.8,,,,openrouter_aa
+moonshotai/kimi-k2.7-code,aa_coding_index,60.8,,,,openrouter_aa
+anthropic/claude-fable-5,aa_coding_index,76.5,,,,openrouter_aa
+nex-agi/nex-n2-pro,aa_coding_index,59.1,,,,openrouter_aa
+nvidia/nemotron-3-ultra-550b-a55b,aa_coding_index,49.3,,,,openrouter_aa
+qwen/qwen3.7-plus,aa_coding_index,55.9,,,,openrouter_aa
+minimax/minimax-m3,aa_coding_index,58.6,,,,openrouter_aa
+stepfun/step-3.7-flash,aa_coding_index,39.6,,,,openrouter_aa
+anthropic/claude-opus-4.8,aa_coding_index,74.3,,,,openrouter_aa
+qwen/qwen3.7-max,aa_coding_index,66,,,,openrouter_aa
+x-ai/grok-build-0.1,aa_coding_index,51.5,,,,openrouter_aa
+google/gemini-3.5-flash,aa_coding_index,70.1,,,,openrouter_aa
+x-ai/grok-4.3,aa_coding_index,42.2,,,,openrouter_aa
+ibm-granite/granite-4.1-8b,aa_coding_index,9.5,,,,openrouter_aa
+mistralai/mistral-medium-3-5,aa_coding_index,46.9,,,,openrouter_aa
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,aa_coding_index,13.8,,,,openrouter_aa
+qwen/qwen3.6-35b-a3b,aa_coding_index,41.9,,,,openrouter_aa
+qwen/qwen3.6-27b,aa_coding_index,53.7,,,,openrouter_aa
+openai/gpt-5.5,aa_coding_index,74.9,,,,openrouter_aa
+deepseek/deepseek-v4-pro,aa_coding_index,59.4,,,,openrouter_aa
+deepseek/deepseek-v4-flash,aa_coding_index,56.2,,,,openrouter_aa
+tencent/hy3-preview,aa_coding_index,58.8,,,,openrouter_aa
+xiaomi/mimo-v2.5-pro,aa_coding_index,60.2,,,,openrouter_aa
+xiaomi/mimo-v2.5,aa_coding_index,56.8,,,,openrouter_aa
+moonshotai/kimi-k2.6,aa_coding_index,61.8,,,,openrouter_aa
+anthropic/claude-opus-4.7,aa_coding_index,73.6,,,,openrouter_aa
+z-ai/glm-5.1,aa_coding_index,55.8,,,,openrouter_aa
+google/gemma-4-26b-a4b-it,aa_coding_index,39.3,,,,openrouter_aa
+google/gemma-4-31b-it,aa_coding_index,43.4,,,,openrouter_aa
+qwen/qwen3.6-plus,aa_coding_index,54.5,,,,openrouter_aa
+arcee-ai/trinity-large-thinking,aa_coding_index,25.8,,,,openrouter_aa
+kwaipilot/kat-coder-pro-v2,aa_coding_index,59.5,,,,openrouter_aa
+minimax/minimax-m2.7,aa_coding_index,52.6,,,,openrouter_aa
+openai/gpt-5.4-nano,aa_coding_index,56.1,,,,openrouter_aa
+openai/gpt-5.4-mini,aa_coding_index,56.1,,,,openrouter_aa
+mistralai/mistral-small-2603,aa_coding_index,26.6,,,,openrouter_aa
+nvidia/nemotron-3-super-120b-a12b,aa_coding_index,37.7,,,,openrouter_aa
+qwen/qwen3.5-9b,aa_coding_index,28.7,,,,openrouter_aa
+openai/gpt-5.4,aa_coding_index,71.1,,,,openrouter_aa
+inception/mercury-2,aa_coding_index,31.1,,,,openrouter_aa
+google/gemini-3.1-flash-lite-preview,aa_coding_index,34.7,,,,openrouter_aa
+qwen/qwen3.5-35b-a3b,aa_coding_index,37,,,,openrouter_aa
+qwen/qwen3.5-122b-a10b,aa_coding_index,45.7,,,,openrouter_aa
+google/gemini-3.1-pro-preview,aa_coding_index,68.8,,,,openrouter_aa
+anthropic/claude-sonnet-4.6,aa_coding_index,63,,,,openrouter_aa
+qwen/qwen3.5-397b-a17b,aa_coding_index,48.2,,,,openrouter_aa
+qwen/qwen3-coder-next,aa_coding_index,36.2,,,,openrouter_aa
+moonshotai/kimi-k2.5,aa_coding_index,46.8,,,,openrouter_aa
+upstage/solar-pro-3,aa_coding_index,16.2,,,,openrouter_aa
+z-ai/glm-4.7,aa_coding_index,45.3,,,,openrouter_aa
+nvidia/nemotron-3-nano-30b-a3b,aa_coding_index,14.4,,,,openrouter_aa
+amazon/nova-2-lite-v1,aa_coding_index,23,,,,openrouter_aa
+mistralai/ministral-14b-2512,aa_coding_index,14.4,,,,openrouter_aa
+mistralai/ministral-8b-2512,aa_coding_index,9.7,,,,openrouter_aa
+mistralai/ministral-3b-2512,aa_coding_index,4.8,,,,openrouter_aa
+mistralai/mistral-large-2512,aa_coding_index,20.1,,,,openrouter_aa
+deepseek/deepseek-v3.2,aa_coding_index,44.2,,,,openrouter_aa
+openai/gpt-5.1,aa_coding_index,49.4,,,,openrouter_aa
+moonshotai/kimi-k2-thinking,aa_coding_index,21,,,,openrouter_aa
+anthropic/claude-haiku-4.5,aa_coding_index,43.9,,,,openrouter_aa
+z-ai/glm-4.6,aa_coding_index,45.8,,,,openrouter_aa
+anthropic/claude-sonnet-4.5,aa_coding_index,52.1,,,,openrouter_aa
+deepseek/deepseek-v3.1-terminus,aa_coding_index,43.5,,,,openrouter_aa
+qwen/qwen3-next-80b-a3b-thinking,aa_coding_index,17.4,,,,openrouter_aa
+qwen/qwen3-30b-a3b-thinking-2507,aa_coding_index,12.1,,,,openrouter_aa
+mistralai/mistral-medium-3.1,aa_coding_index,20.5,,,,openrouter_aa
+openai/gpt-5,aa_coding_index,37.8,,,,openrouter_aa
+openai/gpt-5-mini,aa_coding_index,15.6,,,,openrouter_aa
+openai/gpt-oss-120b,aa_coding_index,30.4,,,,openrouter_aa
+openai/gpt-oss-20b,aa_coding_index,20.7,,,,openrouter_aa
+qwen/qwen3-235b-a22b-thinking-2507,aa_coding_index,22.1,,,,openrouter_aa
+google/gemini-2.5-pro,aa_coding_index,33.3,,,,openrouter_aa
+anthropic/claude-sonnet-4,aa_coding_index,37.6,,,,openrouter_aa
+google/gemma-3n-e4b-it,aa_coding_index,3.2,,,,openrouter_aa
+qwen/qwen3-8b,aa_coding_index,9,,,,openrouter_aa
+qwen/qwen3-14b,aa_coding_index,13.8,,,,openrouter_aa
+qwen/qwen3-32b,aa_coding_index,15.3,,,,openrouter_aa
+openai/gpt-4.1-mini,aa_coding_index,20.2,,,,openrouter_aa
+openai/gpt-4.1-nano,aa_coding_index,11.1,,,,openrouter_aa
+meta-llama/llama-4-maverick,aa_coding_index,16.3,,,,openrouter_aa
+meta-llama/llama-4-scout,aa_coding_index,8.2,,,,openrouter_aa
+deepseek/deepseek-chat-v3-0324,aa_coding_index,21.2,,,,openrouter_aa
+google/gemma-3-4b-it,aa_coding_index,2.7,,,,openrouter_aa
+google/gemma-3-12b-it,aa_coding_index,5.8,,,,openrouter_aa
+cohere/command-a,aa_coding_index,27.8,,,,openrouter_aa
+google/gemma-3-27b-it,aa_coding_index,10.1,,,,openrouter_aa
+openai/o3-mini-high,aa_coding_index,16.3,,,,openrouter_aa
+deepseek/deepseek-r1,aa_coding_index,24.6,,,,openrouter_aa
+openai/o1,aa_coding_index,39.7,,,,openrouter_aa
+meta-llama/llama-3.3-70b-instruct,aa_coding_index,11.9,,,,openrouter_aa
+meta-llama/llama-3.1-8b-instruct,aa_coding_index,5.4,,,,openrouter_aa
+openai/gpt-4o-mini,aa_coding_index,11.4,,,,openrouter_aa
+openai/gpt-4o-2024-05-13,aa_coding_index,24.2,,,,openrouter_aa
+openai/gpt-4-turbo,aa_coding_index,21.5,,,,openrouter_aa
+openai/gpt-3.5-turbo,aa_coding_index,10.7,,,,openrouter_aa
+openai/gpt-4,aa_coding_index,13.1,,,,openrouter_aa
+Fable 5 [Claude Code],terminal_bench_2_1,83.82,1.2419550561797752,552.67,445,tbench_terminal_bench
+GPT-5.5 [Codex],terminal_bench_2_1,83.15,4.627393258426967,2059.19,445,tbench_terminal_bench
+Fable 5 [Terminus 2],terminal_bench_2_1,80.45,0.9857078651685393,438.64,445,tbench_terminal_bench
+Grok 4.5 [Cursor CLI],terminal_bench_2_1,79.33,0.3013258426966292,134.09,445,tbench_terminal_bench
+Opus 4.8 [Claude Code],terminal_bench_2_1,78.88,0.6448089887640449,286.94,445,tbench_terminal_bench
+GPT-5.6 Terra [Codex],terminal_bench_2_1,78.43,0.9464044943820225,421.15,445,tbench_terminal_bench
+GPT-5.5 [Terminus 2],terminal_bench_2_1,77.98,1.1097752808988766,493.85,445,tbench_terminal_bench
+Muse Spark 1.1 [mini-SWE-agent],terminal_bench_2_1,76.18,0.44505617977528095,198.05,445,tbench_terminal_bench
+GPT-5.6 Luna [Codex],terminal_bench_2_1,75.73,0.5425842696629213,241.45,445,tbench_terminal_bench
+Sonnet 5 [Claude Code],terminal_bench_2_1,74.61,0.6475955056179775,288.18,445,tbench_terminal_bench
+Gemini 3 Pro [Terminus 2],terminal_bench_2_1,73.93,0.5043595505617977,224.44,445,tbench_terminal_bench
+Opus 4.7 [Claude Code],terminal_bench_2_1,68.9,1.3412080536912752,599.52,447,tbench_terminal_bench
+Opus 4.7 [Terminus 2],terminal_bench_2_1,66.07,1.3084494382022471,582.26,445,tbench_terminal_bench
+Gemini 3 Pro [Gemini CLI],terminal_bench_2_1,65.84,0.5567640449438203,247.76,445,tbench_terminal_bench
+Gemini 3.1 Pro [Gemini CLI],terminal_bench_2_1,65.84,0.5314382022471911,236.49,445,tbench_terminal_bench
+Gemini 3.1 Pro [Terminus 2],terminal_bench_2_1,65.62,0.5168314606741573,229.99,445,tbench_terminal_bench
+GLM-5.1 [Claude Code],terminal_bench_2_1,58.65,0.6227865168539326,277.14,445,tbench_terminal_bench
+live-SWE-agent + Claude 4.5 Opus medium (20251101),swebench_verified,79.2,,,,swebench_verified
+Sonar Foundation Agent + Claude 4.5 Opus,swebench_verified,79.2,,,,swebench_verified
+TRAE + Doubao-Seed-Code,swebench_verified,78.8,,,,swebench_verified
+live-SWE-agent + Gemini 3 Pro Preview (2025-11-18),swebench_verified,77.4,,,,swebench_verified
+Atlassian Rovo Dev (2025-09-02),swebench_verified,76.8,,,,swebench_verified
+EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet,swebench_verified,76.8,,,,swebench_verified
+mini-SWE-agent + Claude 4.5 Opus (high),swebench_verified,76.8,0.753907997,376.9539985,500,swebench_verified
+ACoder,swebench_verified,76.4,,,,swebench_verified
+mini-SWE-agent + Gemini 3 Flash (high),swebench_verified,75.8,0.35596413079999994,177.98206539999998,500,swebench_verified
+mini-SWE-agent + MiniMax M2.5 (high),swebench_verified,75.8,0.073289987844,36.644993922,500,swebench_verified
+Warp,swebench_verified,75.6,,,,swebench_verified
+mini-SWE-agent + Claude 4.6 Opus,swebench_verified,75.6,0.5515226445,275.76132225,500,swebench_verified
+TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro,swebench_verified,75.2,,,,swebench_verified
+Harness AI,swebench_verified,74.8,,,,swebench_verified
+Sonar Foundation Agent + Claude 4.5 Sonnet,swebench_verified,74.8,,,,swebench_verified
+Lingxi-v1.5_claude-4-sonnet-20250514,swebench_verified,74.6,,,,swebench_verified
+JoyCode + Claude 4 Sonnet + GPT-4.1,swebench_verified,74.6,,,,swebench_verified
+Refact.ai Agent + Claude 4 Sonnet + o4-mini,swebench_verified,74.4,,,,swebench_verified
+Prometheus-v1.2.1 + GPT-5,swebench_verified,74.4,,,,swebench_verified
+mini-SWE-agent + Claude 4.5 Opus (20251101) (medium),swebench_verified,74.4,0.721244997,360.6224985,500,swebench_verified
+mini-SWE-agent + Gemini 3 Pro Preview (2025-11-18),swebench_verified,74.2,0.45995751895000003,229.978759475,500,swebench_verified
+Salesforce AI Research SAGE (OpenHands),swebench_verified,73.8,,,,swebench_verified
+Tools + Claude 4 Opus (2025-05-22),swebench_verified,73.2,,,,swebench_verified
+Salesforce AI Research SAGE (bash-only),swebench_verified,73.0,,,,swebench_verified
+mini-SWE-agent + GPT 5.2 Codex,swebench_verified,72.8,0.4494238987,224.71194935,,swebench_verified
+mini-SWE-agent + GLM 5 (high),swebench_verified,72.8,0.53438913622,267.19456811,500,swebench_verified
+mini-SWE-agent + GPT 5.2 (high),swebench_verified,72.8,0.4735670177,236.78350885,500,swebench_verified
+Tools + Claude 4 Sonnet (2025-05-22),swebench_verified,72.4,,,,swebench_verified
+OpenHands + GPT-5,swebench_verified,71.8,,,,swebench_verified
+mini-SWE-agent + GPT 5.2 (2025-12-11) (high),swebench_verified,71.8,0.5202590036,260.1295018,500,swebench_verified
+mini-SWE-agent + Claude 4.5 Sonnet (high),swebench_verified,71.4,0.6578964984000001,328.9482492,500,swebench_verified
+Prometheus-v1.2 + GPT-5,swebench_verified,71.2,,,,swebench_verified
+Qodo Command,swebench_verified,71.2,,,,swebench_verified
+Bloop,swebench_verified,71.2,,,,swebench_verified
+Lingxi v1.5 x Kimi K2,swebench_verified,71.2,,,,swebench_verified
+Warp,swebench_verified,71.0,,,,swebench_verified
+Moatless Tools + Claude 4 Sonnet,swebench_verified,70.8,,,,swebench_verified
+mini-SWE-agent + Kimi K2.5 (high),swebench_verified,70.8,0.14655374074400002,73.276870372,500,swebench_verified
+TRAE,swebench_verified,70.6,,,,swebench_verified
+mini-SWE-agent + Claude 4.5 Sonnet (20250929),swebench_verified,70.6,0.5583347409,279.16737045,500,swebench_verified
+Refact.ai Agent,swebench_verified,70.4,,,,swebench_verified
+OpenHands + Claude 4 Sonnet,swebench_verified,70.4,,,,swebench_verified
+Augment Agent v1,swebench_verified,70.4,,,,swebench_verified
+devlo,swebench_verified,70.2,,,,swebench_verified
+Zencoder (2025-04-30),swebench_verified,70.0,,,,swebench_verified
+mini-SWE-agent + DeepSeek V3.2 (high),swebench_verified,70.0,0.4478464965,223.92324825,500,swebench_verified
+OpenHands + Qwen3-Coder-480B-A35B-Instruct,swebench_verified,69.6,,,,swebench_verified
+mini-SWE-agent + Gemini 3 Pro,swebench_verified,69.6,0.9600198564,480.0099282,500,swebench_verified
+mini-SWE-agent + GPT 5.2 (2025-12-11),swebench_verified,69.0,0.2696674974,134.8337487,500,swebench_verified
+Nemotron-CORTEXA,swebench_verified,68.2,,,,swebench_verified
+GLM-4.6,swebench_verified,68.2,,,,swebench_verified
+mini-SWE-agent + Claude 4 Opus (20250514),swebench_verified,67.6,1.131270447,565.6352234999999,500,swebench_verified
+SWE-agent + Claude 4 Sonnet,swebench_verified,66.6,,,,swebench_verified
+mini-SWE-agent + Claude 4.5 Haiku (high),swebench_verified,66.6,0.33092443610000005,165.46221805000002,500,swebench_verified
+Aime-coder v1 + Anthopic Claude 3.7 Sonnet,swebench_verified,66.4,,,,swebench_verified
+mini-SWE-agent + GPT 5.1 Codex (medium),swebench_verified,66.0,0.5888823500000001,294.44117500000004,500,swebench_verified
+mini-SWE-agent + GPT 5.1 (2025-11-13) (medium),swebench_verified,66.0,0.3061554725,153.07773625000002,500,swebench_verified
+OpenHands,swebench_verified,65.8,,,,swebench_verified
+Augment Agent v0,swebench_verified,65.4,,,,swebench_verified
+Amazon Q Developer Agent (v20250405-dev),swebench_verified,65.4,,,,swebench_verified
+OpenHands + Kimi K2,swebench_verified,65.4,,,,swebench_verified
+mini-SWE-agent + GPT 5 (2025-08-07) (medium),swebench_verified,65.0,0.2803830175,140.19150875,500,swebench_verified
+mini-SWE-agent + Claude 4 Sonnet (20250514),swebench_verified,64.93,0.37145316780000004,185.7265839,500,swebench_verified
+W&B Programmer O1 crosscheck5,swebench_verified,64.6,,,,swebench_verified
+PatchPilot-v1.1,swebench_verified,64.6,,,,swebench_verified
+GLM-4.5,swebench_verified,64.2,,,,swebench_verified
+AgentScope,swebench_verified,63.4,,,,swebench_verified
+mini-SWE-agent + Kimi K2 Thinking,swebench_verified,63.4,0.4383072354,219.15361769999998,500,swebench_verified
+Tools + Claude 3.7 Sonnet (2025-02-24),swebench_verified,63.2,,,,swebench_verified
+Blackbox AI Agent,swebench_verified,62.8,,,,swebench_verified
+EPAM AI/Run Developer Agent v20250219 + Anthopic Claude 3.5 Sonnet,swebench_verified,62.8,,,,swebench_verified
+SWE-agent + Claude 3.7 Sonnet w/ Review Heavy,swebench_verified,62.4,,,,swebench_verified
+CodeStory Midwit Agent + swe-search,swebench_verified,62.2,,,,swebench_verified
+mini-SWE-agent + MiniMax M2,swebench_verified,61.0,0.42825617729,214.128088645,500,swebench_verified
+OpenHands + 4x Scaled (2024-02-03),swebench_verified,60.8,,,,swebench_verified
+EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct,swebench_verified,60.4,,,,swebench_verified
+Learn-by-interact,swebench_verified,60.2,,,,swebench_verified
+mini-SWE-agent + DeepSeek V3.2 Reasoner,swebench_verified,60.0,0.0280763028,14.0381514,500,swebench_verified
+mini-SWE-agent + GPT 5 mini (2025-08-07) (medium),swebench_verified,59.8,0.035477067300000005,17.73853365,500,swebench_verified
+DeepSWE-Preview + TTS(Bo16),swebench_verified,58.8,,,,swebench_verified
+mini-SWE-agent + o3 (2025-04-16),swebench_verified,58.4,0.333652748,166.826374,500,swebench_verified
+Nemotron-CORTEXA,swebench_verified,58.2,,,,swebench_verified
+devlo,swebench_verified,58.2,,,,swebench_verified
+Emergent E1 (v2024-12-23),swebench_verified,57.2,,,,swebench_verified
+Gru(2024-12-08),swebench_verified,57.0,,,,swebench_verified
+Artemis Agent v2 (2025-09-24),swebench_verified,57.0,,,,swebench_verified
+SWE-Rizzo,swebench_verified,56.6,,,,swebench_verified
+mini-SWE-agent + Devstral Small (2512),swebench_verified,56.4,,,500,swebench_verified
+mini-SWE-agent + GPT 5 mini,swebench_verified,56.2,0.0472012191,23.600609549999998,500,swebench_verified
+EPAM AI/Run Developer Agent v20241212 + Anthopic Claude 3.5 Sonnet,swebench_verified,55.4,,,,swebench_verified
+mini-SWE-agent + Qwen3-Coder 480B/A35B Instruct,swebench_verified,55.4,0.247927108,123.963554,500,swebench_verified
+mini-SWE-agent + GLM 4.6 (T=1),swebench_verified,55.4,0.09661007519999999,48.3050376,500,swebench_verified
+Amazon Q Developer Agent (v20241202-dev),swebench_verified,55.0,,,,swebench_verified
+devlo,swebench_verified,54.2,,,,swebench_verified
+mini-SWE-agent + GLM 4.5 (2025-08-22),swebench_verified,54.2,0.2971903488,148.5951744,500,swebench_verified
+mini-SWE-agent + Devstral (2512),swebench_verified,53.8,,,500,swebench_verified
+FrogBoss-32B-2510,swebench_verified,53.6,,,,swebench_verified
+mini-SWE-agent + Gemini 2.5 Pro (2025-05-06),swebench_verified,53.6,0.28837209562500005,144.18604781250002,500,swebench_verified
+CodeSweep - SWE-agent - Kimi K2 Instruct,swebench_verified,53.4,,,,swebench_verified
+Bracket.sh,swebench_verified,53.2,,,,swebench_verified
+OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022),swebench_verified,53.0,,,,swebench_verified
+mini-SWE-agent + Claude 3.7 Sonnet (20250219),swebench_verified,52.8,0.3546154482,177.3077241,500,swebench_verified
+EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct,swebench_verified,52.2,,,,swebench_verified
+Google Jules + Gemini 2.0 Flash (v20241212-experimental),swebench_verified,52.2,,,,swebench_verified
+Engine Labs (2024-11-25),swebench_verified,51.8,,,,swebench_verified
+AutoCodeRover-v2.1 (Claude-3.5-Sonnet-20241022),swebench_verified,51.6,,,,swebench_verified
+OpenHands + Qwen3-Coder-30B-A3B-Instruct,swebench_verified,51.6,,,,swebench_verified
+Agentless-1.5 + Claude-3.5 Sonnet (20241022),swebench_verified,50.8,,,,swebench_verified
+Solver (2024-10-28),swebench_verified,50.0,,,,swebench_verified
+Bytedance MarsCode Agent,swebench_verified,50.0,,,,swebench_verified
+nFactorial (2024-11-05),swebench_verified,49.2,,,,swebench_verified
+Tools + Claude 3.5 Sonnet (2024-10-22),swebench_verified,49.0,,,,swebench_verified
+Composio SWE-Kit (2024-10-25),swebench_verified,48.6,,,,swebench_verified
+AppMap Navie v2,swebench_verified,47.2,,,,swebench_verified
+Skywork-SWE-32B + TTS(Bo8),swebench_verified,47.0,,,,swebench_verified
+OpenHands + DevStral Small 2505,swebench_verified,46.8,,,,swebench_verified
+Emergent E1 (v2024-10-12),swebench_verified,46.6,,,,swebench_verified
+AutoCodeRover-v2.0 (Claude-3.5-Sonnet-20241022),swebench_verified,46.2,,,,swebench_verified
+PatchPilot + Co-PatcheR,swebench_verified,46.0,,,,swebench_verified
+Solver (2024-09-12),swebench_verified,45.4,,,,swebench_verified
+Gru(2024-08-24),swebench_verified,45.2,,,,swebench_verified
+FrogMini-14B-2510,swebench_verified,45.0,,,,swebench_verified
+mini-SWE-agent + o4-mini (2025-04-16),swebench_verified,45.0,0.2099733328,104.9866664,500,swebench_verified
+CodeShellAgent + Gemini 2.0 Flash (Experimental),swebench_verified,44.2,,,,swebench_verified
+mini-SWE-agent + Kimi K2 Instruct,swebench_verified,43.8,0.531593366,265.796683,500,swebench_verified
+Solver (2024-09-12),swebench_verified,43.6,,,,swebench_verified
+Amazon Nova Premier 1.0 (2025-04-30),swebench_verified,42.4,,,,swebench_verified
+Agentless Lite + O3 Mini (20250214),swebench_verified,42.4,,,,swebench_verified
+DeepSWE-Preview,swebench_verified,42.2,,,,swebench_verified
+SWE-Exp,swebench_verified,42.0,,,,swebench_verified
+ugaiforge,swebench_verified,41.6,,,,swebench_verified
+nFactorial (2024-10-30),swebench_verified,41.6,,,,swebench_verified
+SWE-RL (Llama3-SWE-RL-70B + Agentless Mini) (20250226),swebench_verified,41.2,,,,swebench_verified
+Nebius AI Qwen 2.5 72B Generator + LLama 3.1 70B Critic,swebench_verified,40.6,,,,swebench_verified
+Tools + Claude 3.5 Haiku,swebench_verified,40.6,,,,swebench_verified
+Honeycomb,swebench_verified,40.6,,,,swebench_verified
+Composio SWEkit + Claude 3.5 Sonnet (2024-10-16),swebench_verified,40.6,,,,swebench_verified
+SWE-agent + SWE-agent-LM-32B,swebench_verified,40.2,,,,swebench_verified
+EPAM AI/Run Developer Agent v20241029 + Anthopic Claude 3.5 Sonnet,swebench_verified,39.6,,,,swebench_verified
+mini-SWE-agent + GPT 4.1 (2025-04-14),swebench_verified,39.58,0.146313124,73.156562,,swebench_verified
+Amazon Q Developer Agent (v20240719-dev),swebench_verified,38.8,,,,swebench_verified
+Agentless-1.5 + GPT 4o (2024-05-13),swebench_verified,38.8,,,,swebench_verified
+AutoCodeRover (v20240620) + GPT 4o (2024-05-13),swebench_verified,38.4,,,,swebench_verified
+Skywork-SWE-32B,swebench_verified,38.0,,,,swebench_verified
+SWE-agent + DevStral Small 2507,swebench_verified,38.0,,,,swebench_verified
+Factory Code Droid,swebench_verified,37.0,,,,swebench_verified
+mini-SWE-agent + GPT 5 nano (2025-08-07) (medium),swebench_verified,34.8,0.03807518078,19.037590390000002,500,swebench_verified
+SWE-agent + Claude 3.5 Sonnet,swebench_verified,33.6,,,,swebench_verified
+SWE-Fixer (Qwen2.5-7b retriever + Qwen2.5-72b editor),swebench_verified,32.8,,,,swebench_verified
+MASAI + GPT 4o (2024-06-12),swebench_verified,32.6,,,,swebench_verified
+Artemis Agent v1 (2024-11-20),swebench_verified,32.0,,,,swebench_verified
+nFactorial (2024-10-07),swebench_verified,31.6,,,,swebench_verified
+SWE-Fixer (Qwen2.5-7b retriever + Qwen2.5-72b editor) 20241128,swebench_verified,30.2,,,,swebench_verified
+Lingma Agent + Lingma SWE-GPT 72b (v0925),swebench_verified,28.8,,,,swebench_verified
+mini-SWE-agent + Gemini 2.5 Flash (2025-04-17),swebench_verified,28.73,0.13388571835,66.942859175,,swebench_verified
+EPAM AI/Run Developer Agent + GPT4o,swebench_verified,27.0,,,,swebench_verified
+AppMap Navie + GPT 4o (2024-05-13),swebench_verified,26.2,,,,swebench_verified
+mini-SWE-agent + gpt-oss-120b,swebench_verified,26.0,0.05711905579999999,28.559527899999996,500,swebench_verified
+nFactorial (2024-10-01),swebench_verified,25.8,,,,swebench_verified
+Amazon Q Developer Agent (v20240430-dev),swebench_verified,25.6,,,,swebench_verified
+Lingma Agent + Lingma SWE-GPT 72b (v0918),swebench_verified,25.0,,,,swebench_verified
+EPAM AI/Run Developer Agent + GPT4o,swebench_verified,24.0,,,,swebench_verified
+mini-SWE-agent + GPT 4.1 mini (2025-04-14),swebench_verified,23.94,0.43515415279999997,217.57707639999998,,swebench_verified
+MCTS-Refine-7B,swebench_verified,23.2,,,,swebench_verified
+SWE-agent + GPT 4o (2024-05-13),swebench_verified,23.2,,,,swebench_verified
+SWE-agent + GPT 4 (1106),swebench_verified,22.4,,,,swebench_verified
+mini-SWE-agent + GPT 4o (2024-11-20),swebench_verified,21.62,1.531148125,765.5740625000001,,swebench_verified
+mini-SWE-agent + Llama 4 Maverick Instruct,swebench_verified,21.04,0.31370609759999996,156.85304879999998,500,swebench_verified
+Lingma Agent + Lingma SWE-GPT 7b (v0925),swebench_verified,18.2,,,,swebench_verified
+SWE-agent + Claude 3 Opus,swebench_verified,15.8,,,,swebench_verified
+mini-SWE-agent + Gemini 2.0 Flash,swebench_verified,13.52,0.0,,,swebench_verified
+Lingma Agent + Lingma SWE-GPT 7b (v0918),swebench_verified,10.2,,,,swebench_verified
+mini-SWE-agent + Llama 4 Scout Instruct,swebench_verified,9.06,0.115631523,57.8157615,,swebench_verified
+mini-SWE-agent + Qwen2.5-Coder 32B Instruct,swebench_verified,9.0,0.06811614065999999,34.05807032999999,500,swebench_verified
+RAG + Claude 3 Opus,swebench_verified,7.0,,,,swebench_verified
+RAG + Claude 2,swebench_verified,4.4,,,,swebench_verified
+RAG + GPT 4 (1106),swebench_verified,2.8,,,,swebench_verified
+RAG + SWE-Llama 7B,swebench_verified,1.4,,,,swebench_verified
+RAG + SWE-Llama 13B,swebench_verified,1.2,,,,swebench_verified
+RAG + ChatGPT 3.5,swebench_verified,0.4,,,,swebench_verified

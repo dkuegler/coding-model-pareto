@@ -1,0 +1,1225 @@
+model,provider,family,size_b,benchmark,score,price_in,price_out,price_blended,cost_per_task,source_bench,source_price
+gpt-5 (high),openai,openai,,polyglot,88.0,1.25,10.0,9.125,0.12924444444444444,aider_polyglot,openrouter
+gpt-5 (medium),openai,openai,,polyglot,86.7,1.25,10.0,9.125,0.07862222222222223,aider_polyglot,openrouter
+o3-pro (high),openai,openai,,polyglot,84.9,20.0,80.0,74.0,0.6503111111111111,aider_polyglot,openrouter
+gemini-2.5-pro-preview-06-05 (32k think),google,google,,polyglot,83.1,,,,0.2216888888888889,aider_polyglot,
+gpt-5 (low),openai,openai,,polyglot,81.3,1.25,10.0,9.125,0.04608888888888889,aider_polyglot,openrouter
+o3 (high),openai,openai,,polyglot,81.3,2.0,8.0,7.4,0.09435555555555555,aider_polyglot,openrouter
+grok-4 (high),xai,xai,,polyglot,79.6,,,,0.26497777777777776,aider_polyglot,
+gemini-2.5-pro-preview-06-05 (default think),google,google,,polyglot,79.1,,,,0.20266666666666666,aider_polyglot,
+o3 (high) + gpt-4.1,openai,openai,,polyglot,78.2,,,,0.078,aider_polyglot,
+o3,openai,openai,,polyglot,76.9,2.0,8.0,7.4,0.06111111111111111,aider_polyglot,openrouter
+Gemini 2.5 Pro Preview 05-06,google,google,,polyglot,76.9,1.25,10.0,9.125,0.16626666666666665,aider_polyglot,openrouter
+DeepSeek-V3.2-Exp (Reasoner),deepseek,deepseek,,polyglot,74.2,0.27,0.41,0.396,0.005777777777777778,aider_polyglot,openrouter
+Gemini 2.5 Pro Preview 03-25,google,google,,polyglot,72.9,,,,,aider_polyglot,
+claude-opus-4-20250514 (32k thinking),anthropic,anthropic,,polyglot,72.0,,,,0.2922222222222222,aider_polyglot,
+o4-mini (high),openai,openai,,polyglot,72.0,1.1,4.4,4.07,0.08728888888888889,aider_polyglot,openrouter
+DeepSeek R1 (0528),deepseek,deepseek,,polyglot,71.4,0.7,2.5,2.32,0.021333333333333333,aider_polyglot,openrouter
+claude-opus-4-20250514 (no think),anthropic,anthropic,,polyglot,70.7,,,,0.3050222222222222,aider_polyglot,
+DeepSeek-V3.2-Exp (Chat),deepseek,deepseek,,polyglot,70.2,0.27,0.41,0.396,0.003911111111111111,aider_polyglot,openrouter
+claude-3-7-sonnet-20250219 (32k thinking tokens),anthropic,anthropic,,polyglot,64.9,,,,0.16368888888888888,aider_polyglot,
+DeepSeek R1 + claude-3-5-sonnet-20241022,anthropic,anthropic,,polyglot,64.0,,,,0.05906666666666666,aider_polyglot,
+o1-2024-12-17 (high),openai,openai,,polyglot,61.7,,,,0.8288888888888889,aider_polyglot,
+claude-sonnet-4-20250514 (32k thinking),anthropic,anthropic,,polyglot,61.3,,,,0.11813333333333333,aider_polyglot,
+claude-3-7-sonnet-20250219 (no thinking),anthropic,anthropic,,polyglot,60.4,,,,0.07875555555555555,aider_polyglot,
+o3-mini (high),openai,openai,,polyglot,60.4,1.1,4.4,4.07,0.08071111111111111,aider_polyglot,openrouter
+"Qwen3 235B A22B diff, no think, Alibaba API",alibaba,alibaba,,polyglot,59.6,,,,,aider_polyglot,
+Kimi K2,moonshotai,moonshot,,polyglot,59.1,0.5700000000000001,2.3,2.127,0.005511111111111111,aider_polyglot,openrouter
+DeepSeek R1,deepseek,deepseek,,polyglot,56.9,0.7,2.5,2.32,0.02408888888888889,aider_polyglot,openrouter
+claude-sonnet-4-20250514 (no thinking),anthropic,anthropic,,polyglot,56.4,,,,0.07031111111111112,aider_polyglot,
+gemini-2.5-flash-preview-05-20 (24k think),google,google,,polyglot,55.1,,,,0.03804444444444444,aider_polyglot,
+DeepSeek V3 (0324),deepseek,deepseek,,polyglot,55.1,,,,0.004977777777777778,aider_polyglot,
+Quasar Alpha,unknown,unknown,,polyglot,54.7,,,,,aider_polyglot,
+o3-mini (medium),openai,openai,,polyglot,53.8,1.1,4.4,4.07,0.039377777777777775,aider_polyglot,openrouter
+Grok 3 Beta,xai,xai,,polyglot,53.3,,,,0.04902222222222222,aider_polyglot,
+Optimus Alpha,unknown,unknown,,polyglot,52.9,,,,,aider_polyglot,
+gpt-4.1,openai,openai,,polyglot,52.4,2.0,8.0,7.4,0.04382222222222222,aider_polyglot,openrouter
+claude-3-5-sonnet-20241022,anthropic,anthropic,,polyglot,51.6,,,,0.06404444444444445,aider_polyglot,
+Grok 3 Mini Beta (high),xai,xai,,polyglot,49.3,,,,0.0032444444444444443,aider_polyglot,
+DeepSeek Chat V3 (prev),deepseek,deepseek,,polyglot,48.4,,,,0.0015111111111111113,aider_polyglot,
+gemini-2.5-flash-preview-04-17 (default),google,google,,polyglot,47.1,,,,0.008222222222222223,aider_polyglot,
+chatgpt-4o-latest (2025-03-29),openai,openai,,polyglot,45.3,,,,0.08773333333333333,aider_polyglot,
+gpt-4.5-preview,openai,openai,,polyglot,44.9,,,,0.8141333333333334,aider_polyglot,
+gemini-2.5-flash-preview-05-20 (no think),google,google,,polyglot,44.0,,,,0.005066666666666666,aider_polyglot,
+gpt-oss-120b (high),openai,openai,,polyglot,41.8,0.037,0.16999999999999998,0.1567,0.003288888888888889,aider_polyglot,openrouter
+Qwen3 32B,qwen,alibaba,,polyglot,40.0,0.08,0.28,0.26000000000000006,0.0033777777777777777,aider_polyglot,openrouter
+gemini-exp-1206,google,google,,polyglot,38.2,,,,,aider_polyglot,
+Gemini 2.0 Pro exp-02-05,google,google,,polyglot,35.6,,,,,aider_polyglot,
+Grok 3 Mini Beta (low),xai,xai,,polyglot,34.7,,,,0.003511111111111111,aider_polyglot,
+o1-mini-2024-09-12,openai,openai,,polyglot,32.9,,,,0.08257777777777776,aider_polyglot,
+gpt-4.1-mini,openai,openai,,polyglot,32.4,0.39999999999999997,1.5999999999999999,1.48,0.008844444444444445,aider_polyglot,openrouter
+claude-3-5-haiku-20241022,anthropic,anthropic,,polyglot,28.0,,,,0.02693333333333333,aider_polyglot,
+chatgpt-4o-latest (2025-02-15),openai,openai,,polyglot,27.1,,,,0.06386666666666667,aider_polyglot,
+QwQ-32B + Qwen 2.5 Coder Instruct,alibaba,alibaba,,polyglot,26.2,,,,,aider_polyglot,
+gpt-4o-2024-08-06,openai,openai,,polyglot,23.1,2.5,10.0,9.25,0.031244444444444446,aider_polyglot,openrouter
+gemini-2.0-flash-exp,google,google,,polyglot,22.2,,,,,aider_polyglot,
+qwen-max-2025-01-25,alibaba,alibaba,,polyglot,21.8,,,,,aider_polyglot,
+QwQ-32B,unknown,unknown,,polyglot,20.9,,,,,aider_polyglot,
+gemini-2.0-flash-thinking-exp-01-21,google,google,,polyglot,18.2,,,,,aider_polyglot,
+gpt-4o-2024-11-20,openai,openai,,polyglot,18.2,2.5,10.0,9.25,0.029955555555555558,aider_polyglot,openrouter
+DeepSeek Chat V2.5,deepseek,deepseek,,polyglot,17.8,,,,0.002266666666666667,aider_polyglot,
+Qwen2.5-Coder-32B-Instruct,alibaba,alibaba,,polyglot,16.4,,,,,aider_polyglot,
+Llama 4 Maverick,meta-llama,meta,,polyglot,15.6,0.19999999999999998,0.7999999999999999,0.74,,aider_polyglot,openrouter
+yi-lightning,unknown,unknown,,polyglot,12.9,,,,,aider_polyglot,
+command-a-03-2025-quality,unknown,unknown,,polyglot,12.0,,,,,aider_polyglot,
+Codestral 25.01,mistral,mistral,,polyglot,11.1,,,,0.0088,aider_polyglot,
+openhands-lm-32b-v0.1,unknown,unknown,,polyglot,10.2,,,,,aider_polyglot,
+gpt-4.1-nano,openai,openai,,polyglot,8.9,0.09999999999999999,0.39999999999999997,0.37,0.001911111111111111,aider_polyglot,openrouter
+Qwen2.5-Coder-32B-Instruct,alibaba,alibaba,,polyglot,8.0,,,,,aider_polyglot,
+gemma-3-27b-it,google,unknown,,polyglot,4.9,0.08,0.44999999999999996,0.413,,aider_polyglot,openrouter
+gpt-4o-mini-2024-07-18,openai,openai,,polyglot,3.6,0.15,0.6,0.555,0.0014222222222222223,aider_polyglot,openrouter
+z-ai/glm-5.3,z-ai,zhipu,,aa_coding_index,74.8,1.4,4.4,4.1000000000000005,,openrouter_aa,openrouter
+qwen/qwen3.8-27b,qwen,alibaba,,aa_coding_index,68.1,0.39999999999999997,3.0,2.74,,openrouter_aa,openrouter
+google/gemini-3.7-flash,google,google,,aa_coding_index,76.1,0.375,1.875,1.725,,openrouter_aa,openrouter
+qwen/qwen3.8-2.4t-a95b,qwen,alibaba,,aa_coding_index,71.9,2.0,6.0,5.6000000000000005,,openrouter_aa,openrouter
+deepseek/deepseek-v4-pro-0813,deepseek,deepseek,,aa_coding_index,68.8,1.122,3.366,3.1416000000000004,,openrouter_aa,openrouter
+x-ai/grok-4.6,x-ai,xai,,aa_coding_index,76.8,2.0,6.0,5.6000000000000005,,openrouter_aa,openrouter
+nvidia/nemotron-3.5-lightning,nvidia,unknown,,aa_coding_index,26.8,0.08,0.19999999999999998,0.188,,openrouter_aa,openrouter
+upstage/solar-pro4,upstage,openai,,aa_coding_index,52.7,0.03,0.12,0.111,,openrouter_aa,openrouter
+meta/muse-spark-1.2,meta,unknown,,aa_coding_index,72.2,1.25,4.25,3.95,,openrouter_aa,openrouter
+qwen/qwen3.8-max,qwen,alibaba,,aa_coding_index,71.8,2.0,6.0,5.6000000000000005,,openrouter_aa,openrouter
+deepseek/deepseek-v4-flash-0731,deepseek,deepseek,,aa_coding_index,69.1,0.0658,0.1316,0.12502,,openrouter_aa,openrouter
+thinkingmachines/inkling-small,thinkingmachines,unknown,,aa_coding_index,52.9,0.44999999999999996,1.2,1.125,,openrouter_aa,openrouter
+anthropic/claude-opus-5,anthropic,anthropic,,aa_coding_index,78.0,5.0,25.0,23.0,,openrouter_aa,openrouter
+inclusionai/ling-3.0-flash,inclusionai,unknown,,aa_coding_index,50.6,0.020999999999999998,0.063,0.0588,,openrouter_aa,openrouter
+google/gemini-3.6-flash,google,google,,aa_coding_index,69.2,0.75,3.75,3.45,,openrouter_aa,openrouter
+google/gemini-3.5-flash-lite,google,google,,aa_coding_index,49.3,0.3,2.5,2.28,,openrouter_aa,openrouter
+meituan/longcat-2.0,meituan,unknown,,aa_coding_index,45.3,0.3,1.2,1.11,,openrouter_aa,openrouter
+thinkingmachines/inkling,thinkingmachines,unknown,,aa_coding_index,52.1,1.0,4.05,3.745,,openrouter_aa,openrouter
+moonshotai/kimi-k3,moonshotai,moonshot,,aa_coding_index,76.2,3.0,15.0,13.8,,openrouter_aa,openrouter
+meta/muse-spark-1.1,meta,unknown,,aa_coding_index,71.3,1.25,4.25,3.95,,openrouter_aa,openrouter
+openai/gpt-5.6-luna,openai,openai,,aa_coding_index,71.4,0.19999999999999998,1.2,1.1,,openrouter_aa,openrouter
+openai/gpt-5.6-terra,openai,openai,,aa_coding_index,76.7,2.0,12.0,11.0,,openrouter_aa,openrouter
+openai/gpt-5.6-sol,openai,openai,,aa_coding_index,77.4,2.0,10.0,9.2,,openrouter_aa,openrouter
+x-ai/grok-4.5,x-ai,xai,,aa_coding_index,72.4,2.0,6.0,5.6000000000000005,,openrouter_aa,openrouter
+anthropic/claude-sonnet-5,anthropic,anthropic,,aa_coding_index,71.5,2.0,10.0,9.2,,openrouter_aa,openrouter
+cohere/north-mini-code,unknown,unknown,,aa_coding_index,36.5,,,,,openrouter_aa,
+z-ai/glm-5.2,z-ai,zhipu,,aa_coding_index,68.8,0.966,3.036,2.829,,openrouter_aa,openrouter
+moonshotai/kimi-k2.7-code,moonshotai,moonshot,,aa_coding_index,60.8,0.67,3.4,3.1270000000000002,,openrouter_aa,openrouter
+anthropic/claude-fable-5,anthropic,anthropic,,aa_coding_index,76.5,10.0,50.0,46.0,,openrouter_aa,openrouter
+nex-agi/nex-n2-pro,nex-agi,unknown,,aa_coding_index,59.1,0.25,1.0,0.925,,openrouter_aa,openrouter
+nvidia/nemotron-3-ultra-550b-a55b,nvidia,unknown,,aa_coding_index,49.3,0.6,3.5999999999999996,3.3,,openrouter_aa,openrouter
+qwen/qwen3.7-plus,qwen,alibaba,,aa_coding_index,55.9,0.32,1.28,1.1840000000000002,,openrouter_aa,openrouter
+minimax/minimax-m3,minimax,minimax,,aa_coding_index,58.6,0.3,1.2,1.11,,openrouter_aa,openrouter
+stepfun/step-3.7-flash,stepfun,unknown,,aa_coding_index,39.6,0.19999999999999998,1.15,1.055,,openrouter_aa,openrouter
+anthropic/claude-opus-4.8,anthropic,anthropic,,aa_coding_index,74.3,5.0,25.0,23.0,,openrouter_aa,openrouter
+qwen/qwen3.7-max,qwen,alibaba,,aa_coding_index,66.0,1.475,4.425,4.13,,openrouter_aa,openrouter
+x-ai/grok-build-0.1,x-ai,xai,,aa_coding_index,51.5,1.0,2.0,1.9000000000000001,,openrouter_aa,openrouter
+google/gemini-3.5-flash,google,google,,aa_coding_index,70.1,1.5,9.0,8.25,,openrouter_aa,openrouter
+x-ai/grok-4.3,x-ai,xai,,aa_coding_index,42.2,1.25,2.5,2.375,,openrouter_aa,openrouter
+ibm-granite/granite-4.1-8b,ibm-granite,unknown,,aa_coding_index,9.5,0.049999999999999996,0.09999999999999999,0.095,,openrouter_aa,openrouter
+mistralai/mistral-medium-3-5,mistralai,mistral,,aa_coding_index,46.9,1.5,7.5,6.9,,openrouter_aa,openrouter
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning,unknown,unknown,,aa_coding_index,13.8,,,,,openrouter_aa,
+qwen/qwen3.6-35b-a3b,qwen,alibaba,,aa_coding_index,41.9,0.14,1.0,0.914,,openrouter_aa,openrouter
+qwen/qwen3.6-27b,qwen,alibaba,,aa_coding_index,53.7,0.32,3.1999999999999997,2.912,,openrouter_aa,openrouter
+openai/gpt-5.5,openai,openai,,aa_coding_index,74.9,5.0,30.0,27.5,,openrouter_aa,openrouter
+deepseek/deepseek-v4-pro,deepseek,deepseek,,aa_coding_index,59.4,0.522174,1.044348,0.9921306000000001,,openrouter_aa,openrouter
+deepseek/deepseek-v4-flash,deepseek,deepseek,,aa_coding_index,56.2,0.056,0.112,0.1064,,openrouter_aa,openrouter
+tencent/hy3-preview,tencent,unknown,,aa_coding_index,58.8,0.18,0.6,0.558,,openrouter_aa,openrouter
+xiaomi/mimo-v2.5-pro,xiaomi,unknown,,aa_coding_index,60.2,0.435,0.87,0.8265,,openrouter_aa,openrouter
+xiaomi/mimo-v2.5,xiaomi,unknown,,aa_coding_index,56.8,0.14,0.28,0.26600000000000007,,openrouter_aa,openrouter
+moonshotai/kimi-k2.6,moonshotai,moonshot,,aa_coding_index,61.8,0.95,4.0,3.6950000000000003,,openrouter_aa,openrouter
+anthropic/claude-opus-4.7,anthropic,anthropic,,aa_coding_index,73.6,5.0,25.0,23.0,,openrouter_aa,openrouter
+z-ai/glm-5.1,z-ai,zhipu,,aa_coding_index,55.8,0.966,3.036,2.829,,openrouter_aa,openrouter
+google/gemma-4-26b-a4b-it,google,unknown,,aa_coding_index,39.3,0.07,0.33999999999999997,0.313,,openrouter_aa,openrouter
+google/gemma-4-31b-it,google,unknown,,aa_coding_index,43.4,0.09999999999999999,0.33999999999999997,0.316,,openrouter_aa,openrouter
+qwen/qwen3.6-plus,qwen,alibaba,,aa_coding_index,54.5,0.325,1.95,1.7874999999999999,,openrouter_aa,openrouter
+arcee-ai/trinity-large-thinking,arcee-ai,unknown,,aa_coding_index,25.8,0.22,0.85,0.787,,openrouter_aa,openrouter
+kwaipilot/kat-coder-pro-v2,kwaipilot,unknown,,aa_coding_index,59.5,0.3,1.2,1.11,,openrouter_aa,openrouter
+minimax/minimax-m2.7,minimax,minimax,,aa_coding_index,52.6,0.3,1.2,1.11,,openrouter_aa,openrouter
+openai/gpt-5.4-nano,openai,openai,,aa_coding_index,56.1,0.19999999999999998,1.25,1.145,,openrouter_aa,openrouter
+openai/gpt-5.4-mini,openai,openai,,aa_coding_index,56.1,0.75,4.5,4.125,,openrouter_aa,openrouter
+mistralai/mistral-small-2603,mistralai,mistral,,aa_coding_index,26.6,0.15,0.6,0.555,,openrouter_aa,openrouter
+nvidia/nemotron-3-super-120b-a12b,nvidia,unknown,,aa_coding_index,37.7,0.08499999999999999,0.39999999999999997,0.3685,,openrouter_aa,openrouter
+qwen/qwen3.5-9b,qwen,alibaba,,aa_coding_index,28.7,0.09999999999999999,0.15,0.14500000000000002,,openrouter_aa,openrouter
+openai/gpt-5.4,openai,openai,,aa_coding_index,71.1,2.5,15.0,13.75,,openrouter_aa,openrouter
+inception/mercury-2,inception,unknown,,aa_coding_index,31.1,0.25,0.75,0.7000000000000001,,openrouter_aa,openrouter
+google/gemini-3.1-flash-lite-preview,google,google,,aa_coding_index,34.7,0.25,1.5,1.375,,openrouter_aa,openrouter
+qwen/qwen3.5-35b-a3b,qwen,alibaba,,aa_coding_index,37.0,0.25,1.25,1.15,,openrouter_aa,openrouter
+qwen/qwen3.5-122b-a10b,qwen,alibaba,,aa_coding_index,45.7,0.26,2.08,1.8980000000000001,,openrouter_aa,openrouter
+google/gemini-3.1-pro-preview,google,google,,aa_coding_index,68.8,2.0,12.0,11.0,,openrouter_aa,openrouter
+anthropic/claude-sonnet-4.6,anthropic,anthropic,,aa_coding_index,63.0,3.0,15.0,13.8,,openrouter_aa,openrouter
+qwen/qwen3.5-397b-a17b,qwen,alibaba,,aa_coding_index,48.2,0.5,3.5999999999999996,3.2899999999999996,,openrouter_aa,openrouter
+qwen/qwen3-coder-next,qwen,alibaba,,aa_coding_index,36.2,0.12,0.7999999999999999,0.732,,openrouter_aa,openrouter
+moonshotai/kimi-k2.5,moonshotai,moonshot,,aa_coding_index,46.8,0.6,3.0,2.7600000000000002,,openrouter_aa,openrouter
+upstage/solar-pro-3,upstage,unknown,,aa_coding_index,16.2,0.15,0.6,0.555,,openrouter_aa,openrouter
+z-ai/glm-4.7,z-ai,zhipu,,aa_coding_index,45.3,0.39999999999999997,1.75,1.615,,openrouter_aa,openrouter
+nvidia/nemotron-3-nano-30b-a3b,nvidia,unknown,,aa_coding_index,14.4,0.049999999999999996,0.19999999999999998,0.185,,openrouter_aa,openrouter
+mistralai/devstral-2512,mistralai,mistral,,aa_coding_index,31.3,0.44,2.2,2.024,,openrouter_aa,openrouter
+amazon/nova-2-lite-v1,amazon,unknown,,aa_coding_index,23.0,0.3,2.5,2.28,,openrouter_aa,openrouter
+mistralai/ministral-14b-2512,mistralai,mistral,,aa_coding_index,14.4,0.19999999999999998,0.19999999999999998,0.19999999999999998,,openrouter_aa,openrouter
+mistralai/ministral-8b-2512,mistralai,mistral,,aa_coding_index,9.7,0.15,0.15,0.15000000000000002,,openrouter_aa,openrouter
+mistralai/ministral-3b-2512,mistralai,mistral,,aa_coding_index,4.8,0.09999999999999999,0.09999999999999999,0.09999999999999999,,openrouter_aa,openrouter
+mistralai/mistral-large-2512,mistralai,mistral,,aa_coding_index,20.1,0.5,1.5,1.4000000000000001,,openrouter_aa,openrouter
+deepseek/deepseek-v3.2,deepseek,deepseek,,aa_coding_index,44.2,0.26,0.38,0.36800000000000005,,openrouter_aa,openrouter
+openai/gpt-5.1,openai,openai,,aa_coding_index,49.4,1.25,10.0,9.125,,openrouter_aa,openrouter
+moonshotai/kimi-k2-thinking,moonshotai,moonshot,,aa_coding_index,21.0,0.6,2.5,2.31,,openrouter_aa,openrouter
+anthropic/claude-haiku-4.5,anthropic,anthropic,,aa_coding_index,43.9,1.0,5.0,4.6,,openrouter_aa,openrouter
+z-ai/glm-4.6,z-ai,zhipu,,aa_coding_index,45.8,0.5,2.0,1.85,,openrouter_aa,openrouter
+anthropic/claude-sonnet-4.5,anthropic,anthropic,,aa_coding_index,52.1,3.0,15.0,13.8,,openrouter_aa,openrouter
+deepseek/deepseek-v3.1-terminus,deepseek,deepseek,,aa_coding_index,43.5,0.27,1.0,0.927,,openrouter_aa,openrouter
+qwen/qwen3-next-80b-a3b-thinking,qwen,alibaba,,aa_coding_index,17.4,0.15,1.2,1.095,,openrouter_aa,openrouter
+qwen/qwen3-30b-a3b-thinking-2507,qwen,alibaba,,aa_coding_index,12.1,0.19999999999999998,2.4,2.18,,openrouter_aa,openrouter
+mistralai/mistral-medium-3.1,mistralai,mistral,,aa_coding_index,20.5,0.39999999999999997,2.0,1.84,,openrouter_aa,openrouter
+openai/gpt-5,openai,openai,,aa_coding_index,37.8,1.25,10.0,9.125,,openrouter_aa,openrouter
+openai/gpt-5-mini,openai,openai,,aa_coding_index,15.6,0.25,2.0,1.825,,openrouter_aa,openrouter
+openai/gpt-oss-120b,openai,openai,,aa_coding_index,30.4,0.037,0.16999999999999998,0.1567,,openrouter_aa,openrouter
+openai/gpt-oss-20b,openai,openai,,aa_coding_index,20.7,0.03,0.13,0.12000000000000001,,openrouter_aa,openrouter
+qwen/qwen3-235b-a22b-thinking-2507,qwen,alibaba,,aa_coding_index,22.1,0.22999999999999998,2.3,2.093,,openrouter_aa,openrouter
+google/gemini-2.5-pro,google,google,,aa_coding_index,33.3,1.25,10.0,9.125,,openrouter_aa,openrouter
+anthropic/claude-sonnet-4,anthropic,anthropic,,aa_coding_index,37.6,3.0,15.0,13.8,,openrouter_aa,openrouter
+google/gemma-3n-e4b-it,google,unknown,,aa_coding_index,3.2,0.06,0.12,0.114,,openrouter_aa,openrouter
+qwen/qwen3-8b,qwen,alibaba,,aa_coding_index,9.0,0.117,0.45499999999999996,0.42119999999999996,,openrouter_aa,openrouter
+qwen/qwen3-14b,qwen,alibaba,,aa_coding_index,13.8,0.12,0.24,0.228,,openrouter_aa,openrouter
+qwen/qwen3-32b,qwen,alibaba,,aa_coding_index,15.3,0.08,0.28,0.26000000000000006,,openrouter_aa,openrouter
+openai/gpt-4.1-mini,openai,openai,,aa_coding_index,20.2,0.39999999999999997,1.5999999999999999,1.48,,openrouter_aa,openrouter
+openai/gpt-4.1-nano,openai,openai,,aa_coding_index,11.1,0.09999999999999999,0.39999999999999997,0.37,,openrouter_aa,openrouter
+meta-llama/llama-4-maverick,meta-llama,meta,,aa_coding_index,16.3,0.19999999999999998,0.7999999999999999,0.74,,openrouter_aa,openrouter
+meta-llama/llama-4-scout,meta-llama,meta,,aa_coding_index,8.2,0.09999999999999999,0.3,0.28,,openrouter_aa,openrouter
+deepseek/deepseek-chat-v3-0324,deepseek,deepseek,,aa_coding_index,21.2,0.25,1.0,0.925,,openrouter_aa,openrouter
+google/gemma-3-4b-it,google,unknown,,aa_coding_index,2.7,0.049999999999999996,0.09999999999999999,0.095,,openrouter_aa,openrouter
+google/gemma-3-12b-it,google,unknown,,aa_coding_index,5.8,0.049999999999999996,0.15,0.14,,openrouter_aa,openrouter
+cohere/command-a,cohere,unknown,,aa_coding_index,27.8,2.5,10.0,9.25,,openrouter_aa,openrouter
+google/gemma-3-27b-it,google,unknown,,aa_coding_index,10.1,0.08,0.44999999999999996,0.413,,openrouter_aa,openrouter
+openai/o3-mini-high,openai,openai,,aa_coding_index,16.3,1.1,4.4,4.07,,openrouter_aa,openrouter
+deepseek/deepseek-r1,deepseek,deepseek,,aa_coding_index,24.6,0.7,2.5,2.32,,openrouter_aa,openrouter
+openai/o1,openai,openai,,aa_coding_index,39.7,15.0,60.0,55.5,,openrouter_aa,openrouter
+meta-llama/llama-3.3-70b-instruct,meta-llama,meta,,aa_coding_index,11.9,0.09999999999999999,0.32,0.29800000000000004,,openrouter_aa,openrouter
+meta-llama/llama-3.1-8b-instruct,meta-llama,meta,,aa_coding_index,5.4,0.049999999999999996,0.08,0.07700000000000001,,openrouter_aa,openrouter
+openai/gpt-4o-mini,openai,openai,,aa_coding_index,11.4,0.15,0.6,0.555,,openrouter_aa,openrouter
+openai/gpt-4o-2024-05-13,openai,openai,,aa_coding_index,24.2,5.0,15.0,14.0,,openrouter_aa,openrouter
+openai/gpt-4-turbo,openai,openai,,aa_coding_index,21.5,10.0,30.0,28.0,,openrouter_aa,openrouter
+openai/gpt-3.5-turbo,openai,openai,,aa_coding_index,10.7,0.5,1.5,1.4000000000000001,,openrouter_aa,openrouter
+openai/gpt-4,openai,openai,,aa_coding_index,13.1,30.0,60.0,57.0,,openrouter_aa,openrouter
+Fable 5 [Claude Code],anthropic,anthropic,,terminal_bench_2_1,83.82,,,,1.2419550561797752,tbench_terminal_bench,
+GPT-5.5 [Codex],openai,openai,,terminal_bench_2_1,83.15,,,,4.627393258426967,tbench_terminal_bench,
+Fable 5 [Terminus 2],unknown,unknown,,terminal_bench_2_1,80.45,,,,0.9857078651685393,tbench_terminal_bench,
+Grok 4.5 [Cursor CLI],xai,xai,,terminal_bench_2_1,79.33,,,,0.3013258426966292,tbench_terminal_bench,
+Opus 4.8 [Claude Code],anthropic,anthropic,,terminal_bench_2_1,78.88,,,,0.6448089887640449,tbench_terminal_bench,
+GPT-5.6 Terra [Codex],openai,openai,,terminal_bench_2_1,78.43,,,,0.9464044943820225,tbench_terminal_bench,
+GPT-5.5 [Terminus 2],openai,openai,,terminal_bench_2_1,77.98,,,,1.1097752808988766,tbench_terminal_bench,
+Muse Spark 1.1 [mini-SWE-agent],unknown,unknown,,terminal_bench_2_1,76.18,,,,0.44505617977528095,tbench_terminal_bench,
+GPT-5.6 Luna [Codex],openai,openai,,terminal_bench_2_1,75.73,,,,0.5425842696629213,tbench_terminal_bench,
+Sonnet 5 [Claude Code],anthropic,anthropic,,terminal_bench_2_1,74.61,,,,0.6475955056179775,tbench_terminal_bench,
+Gemini 3 Pro [Terminus 2],google,google,,terminal_bench_2_1,73.93,,,,0.5043595505617977,tbench_terminal_bench,
+Opus 4.7 [Claude Code],anthropic,anthropic,,terminal_bench_2_1,68.9,,,,1.3412080536912752,tbench_terminal_bench,
+Opus 4.7 [Terminus 2],anthropic,anthropic,,terminal_bench_2_1,66.07,,,,1.3084494382022471,tbench_terminal_bench,
+Gemini 3 Pro [Gemini CLI],google,google,,terminal_bench_2_1,65.84,,,,0.5567640449438203,tbench_terminal_bench,
+Gemini 3.1 Pro [Gemini CLI],google,google,,terminal_bench_2_1,65.84,,,,0.5314382022471911,tbench_terminal_bench,
+Gemini 3.1 Pro [Terminus 2],google,google,,terminal_bench_2_1,65.62,,,,0.5168314606741573,tbench_terminal_bench,
+GLM-5.1 [Claude Code],anthropic,anthropic,,terminal_bench_2_1,58.65,,,,0.6227865168539326,tbench_terminal_bench,
+live-SWE-agent + Claude 4.5 Opus medium (20251101),anthropic,anthropic,,swebench_verified,79.2,,,,,swebench_verified,
+Sonar Foundation Agent + Claude 4.5 Opus,anthropic,anthropic,,swebench_verified,79.2,,,,,swebench_verified,
+TRAE + Doubao-Seed-Code,unknown,unknown,,swebench_verified,78.8,,,,,swebench_verified,
+live-SWE-agent + Gemini 3 Pro Preview (2025-11-18),google,google,,swebench_verified,77.4,,,,,swebench_verified,
+Atlassian Rovo Dev (2025-09-02),unknown,unknown,,swebench_verified,76.8,,,,,swebench_verified,
+EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet,anthropic,anthropic,,swebench_verified,76.8,,,,,swebench_verified,
+mini-SWE-agent + Claude 4.5 Opus (high),anthropic,anthropic,,swebench_verified,76.8,,,,0.753907997,swebench_verified,
+ACoder,unknown,unknown,,swebench_verified,76.4,,,,,swebench_verified,
+mini-SWE-agent + Gemini 3 Flash (high),google,google,,swebench_verified,75.8,,,,0.35596413079999994,swebench_verified,
+mini-SWE-agent + MiniMax M2.5 (high),minimax,minimax,,swebench_verified,75.8,,,,0.073289987844,swebench_verified,
+Warp,unknown,unknown,,swebench_verified,75.6,,,,,swebench_verified,
+mini-SWE-agent + Claude 4.6 Opus,anthropic,anthropic,,swebench_verified,75.6,,,,0.5515226445,swebench_verified,
+TRAE + Claude Sonnet 4 + Opus 4 + Sonnet 3.7 + Gemini 2.5 Pro,anthropic,anthropic,,swebench_verified,75.2,,,,,swebench_verified,
+Harness AI,unknown,unknown,,swebench_verified,74.8,,,,,swebench_verified,
+Sonar Foundation Agent + Claude 4.5 Sonnet,anthropic,anthropic,,swebench_verified,74.8,,,,,swebench_verified,
+Lingxi-v1.5_claude-4-sonnet-20250514,anthropic,anthropic,,swebench_verified,74.6,,,,,swebench_verified,
+JoyCode + Claude 4 Sonnet + GPT-4.1,openai,openai,,swebench_verified,74.6,,,,,swebench_verified,
+Refact.ai Agent + Claude 4 Sonnet + o4-mini,openai,openai,,swebench_verified,74.4,,,,,swebench_verified,
+Prometheus-v1.2.1 + GPT-5,openai,openai,,swebench_verified,74.4,,,,,swebench_verified,
+mini-SWE-agent + Claude 4.5 Opus (20251101) (medium),anthropic,anthropic,,swebench_verified,74.4,,,,0.721244997,swebench_verified,
+mini-SWE-agent + Gemini 3 Pro Preview (2025-11-18),google,google,,swebench_verified,74.2,,,,0.45995751895000003,swebench_verified,
+Salesforce AI Research SAGE (OpenHands),unknown,unknown,,swebench_verified,73.8,,,,,swebench_verified,
+Tools + Claude 4 Opus (2025-05-22),anthropic,anthropic,,swebench_verified,73.2,,,,,swebench_verified,
+Salesforce AI Research SAGE (bash-only),unknown,unknown,,swebench_verified,73.0,,,,,swebench_verified,
+mini-SWE-agent + GPT 5.2 Codex,openai,openai,,swebench_verified,72.8,,,,0.4494238987,swebench_verified,
+mini-SWE-agent + GLM 5 (high),zhipu,zhipu,,swebench_verified,72.8,,,,0.53438913622,swebench_verified,
+mini-SWE-agent + GPT 5.2 (high),openai,openai,,swebench_verified,72.8,,,,0.4735670177,swebench_verified,
+Tools + Claude 4 Sonnet (2025-05-22),anthropic,anthropic,,swebench_verified,72.4,,,,,swebench_verified,
+OpenHands + GPT-5,openai,openai,,swebench_verified,71.8,,,,,swebench_verified,
+mini-SWE-agent + GPT 5.2 (2025-12-11) (high),openai,openai,,swebench_verified,71.8,,,,0.5202590036,swebench_verified,
+mini-SWE-agent + Claude 4.5 Sonnet (high),anthropic,anthropic,,swebench_verified,71.4,,,,0.6578964984000001,swebench_verified,
+Prometheus-v1.2 + GPT-5,openai,openai,,swebench_verified,71.2,,,,,swebench_verified,
+Qodo Command,unknown,unknown,,swebench_verified,71.2,,,,,swebench_verified,
+Bloop,unknown,unknown,,swebench_verified,71.2,,,,,swebench_verified,
+Lingxi v1.5 x Kimi K2,moonshot,moonshot,,swebench_verified,71.2,,,,,swebench_verified,
+Warp,unknown,unknown,,swebench_verified,71.0,,,,,swebench_verified,
+Moatless Tools + Claude 4 Sonnet,anthropic,anthropic,,swebench_verified,70.8,,,,,swebench_verified,
+mini-SWE-agent + Kimi K2.5 (high),moonshot,moonshot,,swebench_verified,70.8,,,,0.14655374074400002,swebench_verified,
+TRAE,unknown,unknown,,swebench_verified,70.6,,,,,swebench_verified,
+mini-SWE-agent + Claude 4.5 Sonnet (20250929),anthropic,anthropic,,swebench_verified,70.6,,,,0.5583347409,swebench_verified,
+Refact.ai Agent,unknown,unknown,,swebench_verified,70.4,,,,,swebench_verified,
+OpenHands + Claude 4 Sonnet,anthropic,anthropic,,swebench_verified,70.4,,,,,swebench_verified,
+Augment Agent v1,unknown,unknown,,swebench_verified,70.4,,,,,swebench_verified,
+devlo,unknown,unknown,,swebench_verified,70.2,,,,,swebench_verified,
+Zencoder (2025-04-30),unknown,unknown,,swebench_verified,70.0,,,,,swebench_verified,
+mini-SWE-agent + DeepSeek V3.2 (high),deepseek,deepseek,,swebench_verified,70.0,,,,0.4478464965,swebench_verified,
+OpenHands + Qwen3-Coder-480B-A35B-Instruct,alibaba,alibaba,,swebench_verified,69.6,,,,,swebench_verified,
+mini-SWE-agent + Gemini 3 Pro,google,google,,swebench_verified,69.6,,,,0.9600198564,swebench_verified,
+mini-SWE-agent + GPT 5.2 (2025-12-11),openai,openai,,swebench_verified,69.0,,,,0.2696674974,swebench_verified,
+Nemotron-CORTEXA,unknown,unknown,,swebench_verified,68.2,,,,,swebench_verified,
+GLM-4.6,z-ai,zhipu,,swebench_verified,68.2,0.5,2.0,1.85,,swebench_verified,openrouter
+mini-SWE-agent + Claude 4 Opus (20250514),anthropic,anthropic,,swebench_verified,67.6,,,,1.131270447,swebench_verified,
+SWE-agent + Claude 4 Sonnet,anthropic,anthropic,,swebench_verified,66.6,,,,,swebench_verified,
+mini-SWE-agent + Claude 4.5 Haiku (high),anthropic,anthropic,,swebench_verified,66.6,,,,0.33092443610000005,swebench_verified,
+Aime-coder v1 + Anthopic Claude 3.7 Sonnet,anthropic,anthropic,,swebench_verified,66.4,,,,,swebench_verified,
+mini-SWE-agent + GPT 5.1 Codex (medium),openai,openai,,swebench_verified,66.0,,,,0.5888823500000001,swebench_verified,
+mini-SWE-agent + GPT 5.1 (2025-11-13) (medium),openai,openai,,swebench_verified,66.0,,,,0.3061554725,swebench_verified,
+OpenHands,unknown,unknown,,swebench_verified,65.8,,,,,swebench_verified,
+Augment Agent v0,unknown,unknown,,swebench_verified,65.4,,,,,swebench_verified,
+Amazon Q Developer Agent (v20250405-dev),unknown,unknown,,swebench_verified,65.4,,,,,swebench_verified,
+OpenHands + Kimi K2,moonshot,moonshot,,swebench_verified,65.4,,,,,swebench_verified,
+mini-SWE-agent + GPT 5 (2025-08-07) (medium),openai,openai,,swebench_verified,65.0,,,,0.2803830175,swebench_verified,
+mini-SWE-agent + Claude 4 Sonnet (20250514),anthropic,anthropic,,swebench_verified,64.93,,,,0.37145316780000004,swebench_verified,
+W&B Programmer O1 crosscheck5,openai,openai,,swebench_verified,64.6,,,,,swebench_verified,
+PatchPilot-v1.1,unknown,unknown,,swebench_verified,64.6,,,,,swebench_verified,
+GLM-4.5,z-ai,zhipu,,swebench_verified,64.2,0.6,2.2,2.04,,swebench_verified,openrouter
+AgentScope,unknown,unknown,,swebench_verified,63.4,,,,,swebench_verified,
+mini-SWE-agent + Kimi K2 Thinking,moonshot,moonshot,,swebench_verified,63.4,,,,0.4383072354,swebench_verified,
+Tools + Claude 3.7 Sonnet (2025-02-24),anthropic,anthropic,,swebench_verified,63.2,,,,,swebench_verified,
+Blackbox AI Agent,unknown,unknown,,swebench_verified,62.8,,,,,swebench_verified,
+EPAM AI/Run Developer Agent v20250219 + Anthopic Claude 3.5 Sonnet,anthropic,anthropic,,swebench_verified,62.8,,,,,swebench_verified,
+SWE-agent + Claude 3.7 Sonnet w/ Review Heavy,anthropic,anthropic,,swebench_verified,62.4,,,,,swebench_verified,
+CodeStory Midwit Agent + swe-search,unknown,unknown,,swebench_verified,62.2,,,,,swebench_verified,
+mini-SWE-agent + MiniMax M2,minimax,minimax,,swebench_verified,61.0,,,,0.42825617729,swebench_verified,
+OpenHands + 4x Scaled (2024-02-03),unknown,unknown,,swebench_verified,60.8,,,,,swebench_verified,
+EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct,alibaba,alibaba,,swebench_verified,60.4,,,,,swebench_verified,
+Learn-by-interact,unknown,unknown,,swebench_verified,60.2,,,,,swebench_verified,
+mini-SWE-agent + DeepSeek V3.2 Reasoner,deepseek,deepseek,,swebench_verified,60.0,,,,0.0280763028,swebench_verified,
+mini-SWE-agent + GPT 5 mini (2025-08-07) (medium),openai,openai,,swebench_verified,59.8,,,,0.035477067300000005,swebench_verified,
+DeepSWE-Preview + TTS(Bo16),openai,openai,,swebench_verified,58.8,,,,,swebench_verified,
+mini-SWE-agent + o3 (2025-04-16),openai,openai,,swebench_verified,58.4,,,,0.333652748,swebench_verified,
+Nemotron-CORTEXA,unknown,unknown,,swebench_verified,58.2,,,,,swebench_verified,
+devlo,unknown,unknown,,swebench_verified,58.2,,,,,swebench_verified,
+Emergent E1 (v2024-12-23),unknown,unknown,,swebench_verified,57.2,,,,,swebench_verified,
+Gru(2024-12-08),unknown,unknown,,swebench_verified,57.0,,,,,swebench_verified,
+Artemis Agent v2 (2025-09-24),unknown,unknown,,swebench_verified,57.0,,,,,swebench_verified,
+SWE-Rizzo,unknown,unknown,,swebench_verified,56.6,,,,,swebench_verified,
+mini-SWE-agent + Devstral Small (2512),unknown,unknown,,swebench_verified,56.4,,,,,swebench_verified,
+mini-SWE-agent + GPT 5 mini,openai,openai,,swebench_verified,56.2,,,,0.0472012191,swebench_verified,
+EPAM AI/Run Developer Agent v20241212 + Anthopic Claude 3.5 Sonnet,anthropic,anthropic,,swebench_verified,55.4,,,,,swebench_verified,
+mini-SWE-agent + Qwen3-Coder 480B/A35B Instruct,alibaba,alibaba,,swebench_verified,55.4,,,,0.247927108,swebench_verified,
+mini-SWE-agent + GLM 4.6 (T=1),zhipu,zhipu,,swebench_verified,55.4,,,,0.09661007519999999,swebench_verified,
+Amazon Q Developer Agent (v20241202-dev),unknown,unknown,,swebench_verified,55.0,,,,,swebench_verified,
+devlo,unknown,unknown,,swebench_verified,54.2,,,,,swebench_verified,
+mini-SWE-agent + GLM 4.5 (2025-08-22),zhipu,zhipu,,swebench_verified,54.2,,,,0.2971903488,swebench_verified,
+mini-SWE-agent + Devstral (2512),unknown,unknown,,swebench_verified,53.8,,,,,swebench_verified,
+FrogBoss-32B-2510,openai,openai,,swebench_verified,53.6,,,,,swebench_verified,
+mini-SWE-agent + Gemini 2.5 Pro (2025-05-06),google,google,,swebench_verified,53.6,,,,0.28837209562500005,swebench_verified,
+CodeSweep - SWE-agent - Kimi K2 Instruct,moonshot,moonshot,,swebench_verified,53.4,,,,,swebench_verified,
+Bracket.sh,unknown,unknown,,swebench_verified,53.2,,,,,swebench_verified,
+OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022),anthropic,anthropic,,swebench_verified,53.0,,,,,swebench_verified,
+mini-SWE-agent + Claude 3.7 Sonnet (20250219),anthropic,anthropic,,swebench_verified,52.8,,,,0.3546154482,swebench_verified,
+EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct,alibaba,alibaba,,swebench_verified,52.2,,,,,swebench_verified,
+Google Jules + Gemini 2.0 Flash (v20241212-experimental),google,google,,swebench_verified,52.2,,,,,swebench_verified,
+Engine Labs (2024-11-25),unknown,unknown,,swebench_verified,51.8,,,,,swebench_verified,
+AutoCodeRover-v2.1 (Claude-3.5-Sonnet-20241022),anthropic,anthropic,,swebench_verified,51.6,,,,,swebench_verified,
+OpenHands + Qwen3-Coder-30B-A3B-Instruct,alibaba,alibaba,,swebench_verified,51.6,,,,,swebench_verified,
+Agentless-1.5 + Claude-3.5 Sonnet (20241022),anthropic,anthropic,,swebench_verified,50.8,,,,,swebench_verified,
+Solver (2024-10-28),unknown,unknown,,swebench_verified,50.0,,,,,swebench_verified,
+Bytedance MarsCode Agent,unknown,unknown,,swebench_verified,50.0,,,,,swebench_verified,
+nFactorial (2024-11-05),unknown,unknown,,swebench_verified,49.2,,,,,swebench_verified,
+Tools + Claude 3.5 Sonnet (2024-10-22),anthropic,anthropic,,swebench_verified,49.0,,,,,swebench_verified,
+Composio SWE-Kit (2024-10-25),unknown,unknown,,swebench_verified,48.6,,,,,swebench_verified,
+AppMap Navie v2,unknown,unknown,,swebench_verified,47.2,,,,,swebench_verified,
+Skywork-SWE-32B + TTS(Bo8),unknown,unknown,,swebench_verified,47.0,,,,,swebench_verified,
+OpenHands + DevStral Small 2505,unknown,unknown,,swebench_verified,46.8,,,,,swebench_verified,
+Emergent E1 (v2024-10-12),unknown,unknown,,swebench_verified,46.6,,,,,swebench_verified,
+AutoCodeRover-v2.0 (Claude-3.5-Sonnet-20241022),anthropic,anthropic,,swebench_verified,46.2,,,,,swebench_verified,
+PatchPilot + Co-PatcheR,unknown,unknown,,swebench_verified,46.0,,,,,swebench_verified,
+Solver (2024-09-12),unknown,unknown,,swebench_verified,45.4,,,,,swebench_verified,
+Gru(2024-08-24),unknown,unknown,,swebench_verified,45.2,,,,,swebench_verified,
+FrogMini-14B-2510,unknown,unknown,,swebench_verified,45.0,,,,,swebench_verified,
+mini-SWE-agent + o4-mini (2025-04-16),openai,openai,,swebench_verified,45.0,,,,0.2099733328,swebench_verified,
+CodeShellAgent + Gemini 2.0 Flash (Experimental),google,google,,swebench_verified,44.2,,,,,swebench_verified,
+mini-SWE-agent + Kimi K2 Instruct,moonshot,moonshot,,swebench_verified,43.8,,,,0.531593366,swebench_verified,
+Solver (2024-09-12),unknown,unknown,,swebench_verified,43.6,,,,,swebench_verified,
+Amazon Nova Premier 1.0 (2025-04-30),unknown,unknown,,swebench_verified,42.4,,,,,swebench_verified,
+Agentless Lite + O3 Mini (20250214),openai,openai,,swebench_verified,42.4,,,,,swebench_verified,
+DeepSWE-Preview,unknown,unknown,,swebench_verified,42.2,,,,,swebench_verified,
+SWE-Exp,unknown,unknown,,swebench_verified,42.0,,,,,swebench_verified,
+ugaiforge,unknown,unknown,,swebench_verified,41.6,,,,,swebench_verified,
+nFactorial (2024-10-30),unknown,unknown,,swebench_verified,41.6,,,,,swebench_verified,
+SWE-RL (Llama3-SWE-RL-70B + Agentless Mini) (20250226),meta,meta,,swebench_verified,41.2,,,,,swebench_verified,
+Nebius AI Qwen 2.5 72B Generator + LLama 3.1 70B Critic,alibaba,alibaba,,swebench_verified,40.6,,,,,swebench_verified,
+Tools + Claude 3.5 Haiku,anthropic,anthropic,,swebench_verified,40.6,,,,,swebench_verified,
+Honeycomb,unknown,unknown,,swebench_verified,40.6,,,,,swebench_verified,
+Composio SWEkit + Claude 3.5 Sonnet (2024-10-16),anthropic,anthropic,,swebench_verified,40.6,,,,,swebench_verified,
+SWE-agent + SWE-agent-LM-32B,unknown,unknown,,swebench_verified,40.2,,,,,swebench_verified,
+EPAM AI/Run Developer Agent v20241029 + Anthopic Claude 3.5 Sonnet,anthropic,anthropic,,swebench_verified,39.6,,,,,swebench_verified,
+mini-SWE-agent + GPT 4.1 (2025-04-14),openai,openai,,swebench_verified,39.58,,,,0.146313124,swebench_verified,
+Amazon Q Developer Agent (v20240719-dev),unknown,unknown,,swebench_verified,38.8,,,,,swebench_verified,
+Agentless-1.5 + GPT 4o (2024-05-13),openai,openai,,swebench_verified,38.8,,,,,swebench_verified,
+AutoCodeRover (v20240620) + GPT 4o (2024-05-13),openai,openai,,swebench_verified,38.4,,,,,swebench_verified,
+Skywork-SWE-32B,unknown,unknown,,swebench_verified,38.0,,,,,swebench_verified,
+SWE-agent + DevStral Small 2507,unknown,unknown,,swebench_verified,38.0,,,,,swebench_verified,
+Factory Code Droid,unknown,unknown,,swebench_verified,37.0,,,,,swebench_verified,
+mini-SWE-agent + GPT 5 nano (2025-08-07) (medium),openai,openai,,swebench_verified,34.8,,,,0.03807518078,swebench_verified,
+SWE-agent + Claude 3.5 Sonnet,anthropic,anthropic,,swebench_verified,33.6,,,,,swebench_verified,
+SWE-Fixer (Qwen2.5-7b retriever + Qwen2.5-72b editor),alibaba,alibaba,,swebench_verified,32.8,,,,,swebench_verified,
+MASAI + GPT 4o (2024-06-12),openai,openai,,swebench_verified,32.6,,,,,swebench_verified,
+Artemis Agent v1 (2024-11-20),unknown,unknown,,swebench_verified,32.0,,,,,swebench_verified,
+nFactorial (2024-10-07),unknown,unknown,,swebench_verified,31.6,,,,,swebench_verified,
+SWE-Fixer (Qwen2.5-7b retriever + Qwen2.5-72b editor) 20241128,alibaba,alibaba,,swebench_verified,30.2,,,,,swebench_verified,
+Lingma Agent + Lingma SWE-GPT 72b (v0925),openai,openai,,swebench_verified,28.8,,,,,swebench_verified,
+mini-SWE-agent + Gemini 2.5 Flash (2025-04-17),google,google,,swebench_verified,28.73,,,,0.13388571835,swebench_verified,
+EPAM AI/Run Developer Agent + GPT4o,openai,openai,,swebench_verified,27.0,,,,,swebench_verified,
+AppMap Navie + GPT 4o (2024-05-13),openai,openai,,swebench_verified,26.2,,,,,swebench_verified,
+mini-SWE-agent + gpt-oss-120b,openai,openai,,swebench_verified,26.0,,,,0.05711905579999999,swebench_verified,
+nFactorial (2024-10-01),unknown,unknown,,swebench_verified,25.8,,,,,swebench_verified,
+Amazon Q Developer Agent (v20240430-dev),unknown,unknown,,swebench_verified,25.6,,,,,swebench_verified,
+Lingma Agent + Lingma SWE-GPT 72b (v0918),openai,openai,,swebench_verified,25.0,,,,,swebench_verified,
+EPAM AI/Run Developer Agent + GPT4o,openai,openai,,swebench_verified,24.0,,,,,swebench_verified,
+mini-SWE-agent + GPT 4.1 mini (2025-04-14),openai,openai,,swebench_verified,23.94,,,,0.43515415279999997,swebench_verified,
+MCTS-Refine-7B,unknown,unknown,,swebench_verified,23.2,,,,,swebench_verified,
+SWE-agent + GPT 4o (2024-05-13),openai,openai,,swebench_verified,23.2,,,,,swebench_verified,
+SWE-agent + GPT 4 (1106),openai,openai,,swebench_verified,22.4,,,,,swebench_verified,
+mini-SWE-agent + GPT 4o (2024-11-20),openai,openai,,swebench_verified,21.62,,,,1.531148125,swebench_verified,
+mini-SWE-agent + Llama 4 Maverick Instruct,meta,meta,,swebench_verified,21.04,,,,0.31370609759999996,swebench_verified,
+Lingma Agent + Lingma SWE-GPT 7b (v0925),openai,openai,,swebench_verified,18.2,,,,,swebench_verified,
+SWE-agent + Claude 3 Opus,anthropic,anthropic,,swebench_verified,15.8,,,,,swebench_verified,
+mini-SWE-agent + Gemini 2.0 Flash,google,google,,swebench_verified,13.52,,,,0.0,swebench_verified,
+Lingma Agent + Lingma SWE-GPT 7b (v0918),openai,openai,,swebench_verified,10.2,,,,,swebench_verified,
+mini-SWE-agent + Llama 4 Scout Instruct,meta,meta,,swebench_verified,9.06,,,,0.115631523,swebench_verified,
+mini-SWE-agent + Qwen2.5-Coder 32B Instruct,alibaba,alibaba,,swebench_verified,9.0,,,,0.06811614065999999,swebench_verified,
+RAG + Claude 3 Opus,anthropic,anthropic,,swebench_verified,7.0,,,,,swebench_verified,
+RAG + Claude 2,anthropic,anthropic,,swebench_verified,4.4,,,,,swebench_verified,
+RAG + GPT 4 (1106),openai,openai,,swebench_verified,2.8,,,,,swebench_verified,
+RAG + SWE-Llama 7B,meta,meta,,swebench_verified,1.4,,,,,swebench_verified,
+RAG + SWE-Llama 13B,meta,meta,,swebench_verified,1.2,,,,,swebench_verified,
+RAG + ChatGPT 3.5,openai,openai,,swebench_verified,0.4,,,,,swebench_verified,
+DeepSeek-V3,deepseek,deepseek,,livecodebench,49.55450236966825,,,,,livecodebench_classic,
+GPT-4-Turbo-2024-04-09,openai,openai,,livecodebench,37.317535545023695,,,,,livecodebench_classic,
+GPT-4O-2024-08-06,openai,openai,,livecodebench,38.30331753554503,2.5,10.0,9.25,,livecodebench_classic,openrouter
+GPT-4O-mini-2024-07-18,openai,openai,,livecodebench,35.51658767772512,0.15,0.6,0.555,,livecodebench_classic,openrouter
+O3-Mini-2025-01-31 (Low),openai,openai,,livecodebench,70.61611374407583,,,,,livecodebench_classic,
+O3-Mini-2025-01-31 (Med),openai,openai,,livecodebench,75.35545023696683,,,,,livecodebench_classic,
+O3-Mini-2025-01-31 (High),openai,openai,,livecodebench,77.72511848341232,,,,,livecodebench_classic,
+O4-Mini (High),openai,openai,,livecodebench,87.29857819905213,1.1,4.4,4.07,,livecodebench_classic,openrouter
+O4-Mini (Medium),openai,openai,,livecodebench,84.45497630331754,1.1,4.4,4.07,,livecodebench_classic,openrouter
+O4-Mini (Low),openai,openai,,livecodebench,77.44075829383887,1.1,4.4,4.07,,livecodebench_classic,openrouter
+O3 (High),openai,openai,,livecodebench,84.739336492891,2.0,8.0,7.4,,livecodebench_classic,openrouter
+Claude-3.5-Sonnet-20241022,anthropic,anthropic,,livecodebench,48.73933649289099,,,,,livecodebench_classic,
+Claude-3-Haiku,anthropic,anthropic,,livecodebench,22.53080568720379,0.25,1.25,1.15,,livecodebench_classic,openrouter
+Claude-Sonnet-4 (Thinking),anthropic,anthropic,,livecodebench,68.5308056872038,3.0,15.0,13.8,,livecodebench_classic,openrouter
+Claude-Opus-4 (Thinking),anthropic,anthropic,,livecodebench,70.42654028436019,15.0,75.0,69.0,,livecodebench_classic,openrouter
+Claude-Opus-4,anthropic,anthropic,,livecodebench,62.3696682464455,15.0,75.0,69.0,,livecodebench_classic,openrouter
+Claude-Sonnet-4,anthropic,anthropic,,livecodebench,59.43127962085308,3.0,15.0,13.8,,livecodebench_classic,openrouter
+Gemini-2.5-Pro-06-05,google,google,,livecodebench,84.26540284360189,,,,,livecodebench_classic,
+Gemini-2.5-Pro-05-06,google,google,,livecodebench,82.74881516587678,,,,,livecodebench_classic,
+Gemini-2.5-Flash-04-17,google,google,,livecodebench,75.07109004739337,,,,,livecodebench_classic,
+Gemini-2.5-Flash-05-20,google,google,,livecodebench,76.2085308056872,,,,,livecodebench_classic,
+Qwen3-235B-A22B,qwen,alibaba,,livecodebench,80.37914691943128,0.45499999999999996,1.8199999999999998,1.6835,,livecodebench_classic,openrouter
+DeepSeek-R1-0528,deepseek,deepseek,,livecodebench,84.36018957345972,0.5,2.1500000000000004,1.9850000000000003,,livecodebench_classic,openrouter
+Grok-3-Mini (High),xai,xai,,livecodebench,78.10426540284361,,,,,livecodebench_classic,
+OpenCodeReasoning-Nemotron-1.1-32B,unknown,unknown,,livecodebench,78.5308056872038,,,,,livecodebench_classic,
+OpenReasoning-Nemotron-32B,unknown,unknown,,livecodebench,80.95734597156398,,,,,livecodebench_classic,
+XBai-o4-medium,openai,openai,,livecodebench,80.09478672985782,,,,,livecodebench_classic,
+EXAONE-4.0-32B,unknown,unknown,,livecodebench,80.87677725118483,,,,,livecodebench_classic,
+Claude Mythos 5,anthropic,anthropic,,benchlm_coding,81.41,,,,,benchlm,
+Claude Fable 5,anthropic,anthropic,,benchlm_coding,81.16,10.0,50.0,46.0,,benchlm,openrouter
+GPT-5.6 Sol,openai,openai,,benchlm_coding,78.81,2.0,10.0,9.2,,benchlm,openrouter
+Kimi K3,moonshotai,moonshot,,benchlm_coding,78.39,3.0,15.0,13.8,,benchlm,openrouter
+Claude Opus 5,anthropic,anthropic,,benchlm_coding,78.25,5.0,25.0,23.0,,benchlm,openrouter
+GPT-5.6 Luna,openai,openai,,benchlm_coding,73.2,0.19999999999999998,1.2,1.1,,benchlm,openrouter
+GPT-5.5,openai,openai,,benchlm_coding,72.18,5.0,30.0,27.5,,benchlm,openrouter
+Claude Opus 4.8,anthropic,anthropic,,benchlm_coding,71.78,5.0,25.0,23.0,,benchlm,openrouter
+Claude Sonnet 5,anthropic,anthropic,,benchlm_coding,70.36,2.0,10.0,9.2,,benchlm,openrouter
+GPT-5.6 Terra,openai,openai,,benchlm_coding,68.95,2.0,12.0,11.0,,benchlm,openrouter
+Claude Opus 4.7,anthropic,anthropic,,benchlm_coding,68.57,5.0,25.0,23.0,,benchlm,openrouter
+Gemini 3.7 Flash,google,google,,benchlm_coding,66.5,0.375,1.875,1.725,,benchlm,openrouter
+Qwen3.8 Max,qwen,alibaba,,benchlm_coding,65.66,2.0,6.0,5.6000000000000005,,benchlm,openrouter
+Muse Spark 1.1,meta,unknown,,benchlm_coding,65.52,1.25,4.25,3.95,,benchlm,openrouter
+Claude Opus 4.7 (Adaptive),anthropic,anthropic,,benchlm_coding,65.36,5.0,25.0,23.0,,benchlm,openrouter
+Gemini 3.6 Flash,google,google,,benchlm_coding,65.12,0.75,3.75,3.45,,benchlm,openrouter
+GLM-5.2,z-ai,zhipu,,benchlm_coding,64.58,0.966,3.036,2.829,,benchlm,openrouter
+Grok 4.6,x-ai,xai,,benchlm_coding,63.63,2.0,6.0,5.6000000000000005,,benchlm,openrouter
+GPT-5.3 Codex,openai,openai,,benchlm_coding,63.32,1.75,14.0,12.775,,benchlm,openrouter
+Hy3,tencent,unknown,,benchlm_coding,63.26,0.13199999999999998,0.5279999999999999,0.48839999999999995,,benchlm,openrouter
+Muse Spark,unknown,unknown,,benchlm_coding,63.07,,,,,benchlm,
+Muse Spark 1.2,meta,unknown,,benchlm_coding,62.88,1.25,4.25,3.95,,benchlm,openrouter
+Gemini 3.5 Flash,google,google,,benchlm_coding,61.98,1.5,9.0,8.25,,benchlm,openrouter
+Claude Opus 4.6,anthropic,anthropic,,benchlm_coding,61.85,5.0,25.0,23.0,,benchlm,openrouter
+Claude Opus 4.5,anthropic,anthropic,,benchlm_coding,61.8,5.0,25.0,23.0,,benchlm,openrouter
+Gemini 3 Pro,google,google,,benchlm_coding,61.79,,,,,benchlm,
+Ornith-1.5-397B,unknown,unknown,,benchlm_coding,61.5,,,,,benchlm,
+dots3-note Preview,unknown,unknown,,benchlm_coding,61.5,,,,,benchlm,
+GLM-5.1,z-ai,zhipu,,benchlm_coding,61.49,0.966,3.036,2.829,,benchlm,openrouter
+MiMo-V2-Pro,unknown,unknown,,benchlm_coding,61.35,,,,,benchlm,
+Claude Opus 4.6 (Adaptive),anthropic,anthropic,,benchlm_coding,60.98,5.0,25.0,23.0,,benchlm,openrouter
+GLM-5.3,z-ai,zhipu,,benchlm_coding,60.78,1.4,4.4,4.1000000000000005,,benchlm,openrouter
+GLM-5,z-ai,zhipu,,benchlm_coding,60.57,0.6,1.92,1.788,,benchlm,openrouter
+GPT-5.4,openai,openai,,benchlm_coding,58.76,2.5,15.0,13.75,,benchlm,openrouter
+Claude Sonnet 4.6,anthropic,anthropic,,benchlm_coding,58.26,3.0,15.0,13.8,,benchlm,openrouter
+Qwen3.8-27B,qwen,alibaba,,benchlm_coding,58.24,0.39999999999999997,3.0,2.74,,benchlm,openrouter
+Qwen3.7 Plus,qwen,alibaba,,benchlm_coding,58.07,0.32,1.28,1.1840000000000002,,benchlm,openrouter
+Qwen 3.6 Max (preview),alibaba,alibaba,,benchlm_coding,57.98,,,,,benchlm,
+Grok 4.5,x-ai,xai,,benchlm_coding,57.77,2.0,6.0,5.6000000000000005,,benchlm,openrouter
+GPT-5.2-Codex,openai,openai,,benchlm_coding,57.33,1.75,14.0,12.775,,benchlm,openrouter
+GLM-5V-Turbo,z-ai,zhipu,,benchlm_coding,57.17,1.2,4.0,3.72,,benchlm,openrouter
+Kimi K2.5,moonshotai,moonshot,,benchlm_coding,56.36,0.6,3.0,2.7600000000000002,,benchlm,openrouter
+MiMo-V2.5-Pro,xiaomi,unknown,,benchlm_coding,55.01,0.435,0.87,0.8265,,benchlm,openrouter
+Qwen3.7 Max,qwen,alibaba,,benchlm_coding,54.7,1.475,4.425,4.13,,benchlm,openrouter
+Ornith-1.0-397B,unknown,unknown,,benchlm_coding,54.65,,,,,benchlm,
+Kimi K2.5 (Reasoning),moonshotai,moonshot,,benchlm_coding,54.28,0.6,3.0,2.7600000000000002,,benchlm,openrouter
+GPT-5.2,openai,openai,,benchlm_coding,54.27,1.75,14.0,12.775,,benchlm,openrouter
+Qwen3.5-27B,qwen,alibaba,,benchlm_coding,54.24,0.195,1.56,1.4235000000000002,,benchlm,openrouter
+Laguna S 2.1,poolside,unknown,,benchlm_coding,53.74,0.09,0.18,0.171,,benchlm,openrouter
+Inkling-Small,thinkingmachines,unknown,,benchlm_coding,53.55,0.44999999999999996,1.2,1.125,,benchlm,openrouter
+Claude Opus 5 (High),anthropic,anthropic,,arena_agent_code,12.470512787937267,5.0,25.0,23.0,,arena_agent_code,openrouter
+Claude Opus 5 (Max),anthropic,anthropic,,arena_agent_code,12.00267671676315,5.0,25.0,23.0,,arena_agent_code,openrouter
+Claude Fable 5 (High),anthropic,anthropic,,arena_agent_code,11.566274107142213,10.0,50.0,46.0,,arena_agent_code,openrouter
+Kimi K3 (Max),moonshotai,moonshot,,arena_agent_code,10.406757306507242,3.0,15.0,13.8,,arena_agent_code,openrouter
+GPT 5.6 Sol (xHigh),openai,openai,,arena_agent_code,9.741081982226955,2.0,10.0,9.2,,arena_agent_code,openrouter
+Claude Opus 4.8 (High),anthropic,anthropic,,arena_agent_code,9.549980870658707,5.0,25.0,23.0,,arena_agent_code,openrouter
+GPT 5.5 (xHigh),openai,openai,,arena_agent_code,8.507687757855479,5.0,30.0,27.5,,arena_agent_code,openrouter
+Claude Opus 4.7 (High),anthropic,anthropic,,arena_agent_code,8.119593669626408,5.0,25.0,23.0,,arena_agent_code,openrouter
+GPT 5.5 (High),openai,openai,,arena_agent_code,7.739874686472337,5.0,30.0,27.5,,arena_agent_code,openrouter
+Claude Opus 4.7,anthropic,anthropic,,arena_agent_code,7.401170370101508,5.0,25.0,23.0,,arena_agent_code,openrouter
+Claude Sonnet 5 (High),anthropic,anthropic,,arena_agent_code,6.617030348576892,2.0,10.0,9.2,,arena_agent_code,openrouter
+Claude Opus 4.6,anthropic,anthropic,,arena_agent_code,6.595031543727643,5.0,25.0,23.0,,arena_agent_code,openrouter
+GPT 5.5,openai,openai,,arena_agent_code,6.382038468802377,5.0,30.0,27.5,,arena_agent_code,openrouter
+DeepSeek V4 Pro (High) (0813),deepseek,deepseek,,arena_agent_code,6.264005571631381,0.522174,1.044348,0.9921306000000001,,arena_agent_code,openrouter
+Qwen3.8 Max,qwen,alibaba,,arena_agent_code,6.1998260452263505,2.0,6.0,5.6000000000000005,,arena_agent_code,openrouter
+Grok 4.5,x-ai,xai,,arena_agent_code,6.171436846432689,2.0,6.0,5.6000000000000005,,arena_agent_code,openrouter
+GLM 5.2 (Max),z-ai,zhipu,,arena_agent_code,5.819237026744151,0.966,3.036,2.829,,arena_agent_code,openrouter
+GPT 5.4 (High),openai,openai,,arena_agent_code,4.981304742115907,2.5,15.0,13.75,,arena_agent_code,openrouter
+GPT 5.6 Luna (xHigh),openai,openai,,arena_agent_code,4.036735910752657,0.19999999999999998,1.2,1.1,,arena_agent_code,openrouter
+Deepseek V4 Flash (High) (20260731),deepseek,deepseek,,arena_agent_code,3.9866276013207225,0.056,0.112,0.1064,,arena_agent_code,openrouter
+Gemini 3.7 Flash (High),google,google,,arena_agent_code,3.3215437959323255,0.375,1.875,1.725,,arena_agent_code,openrouter
+GPT 5.6 Terra (xHigh),openai,openai,,arena_agent_code,3.1916498723728455,2.0,12.0,11.0,,arena_agent_code,openrouter
+Claude Sonnet 4.6,anthropic,anthropic,,arena_agent_code,2.8816887437410803,3.0,15.0,13.8,,arena_agent_code,openrouter
+Claude Opus 4.8,anthropic,anthropic,,arena_agent_code,2.50693146420208,5.0,25.0,23.0,,arena_agent_code,openrouter
+Muse Spark 1.2 (xHigh),meta,unknown,,arena_agent_code,2.0642219415119274,1.25,4.25,3.95,,arena_agent_code,openrouter
+Muse Spark 1.1,meta,unknown,,arena_agent_code,0.9297236268820355,1.25,4.25,3.95,,arena_agent_code,openrouter
+Kimi K2.7 Code,moonshotai,moonshot,,arena_agent_code,0.4340950601294958,0.67,3.4,3.1270000000000002,,arena_agent_code,openrouter
+DeepSeek V4 Pro,deepseek,deepseek,,arena_agent_code,0.053315279170378524,0.522174,1.044348,0.9921306000000001,,arena_agent_code,openrouter
+GLM 5.1,z-ai,zhipu,,arena_agent_code,-0.00492133215762565,0.966,3.036,2.829,,arena_agent_code,openrouter
+Gemini 3.5 Flash (High),google,google,,arena_agent_code,-0.6761042234908392,1.5,9.0,8.25,,arena_agent_code,openrouter
+Qwen3.7 Max,qwen,alibaba,,arena_agent_code,-0.7544292743663402,1.475,4.425,4.13,,arena_agent_code,openrouter
+Gemini 3.1 Pro Preview,google,google,,arena_agent_code,-0.8805825946964552,2.0,12.0,11.0,,arena_agent_code,openrouter
+Kimi K2.6,moonshotai,moonshot,,arena_agent_code,-1.1015639170672413,0.95,4.0,3.6950000000000003,,arena_agent_code,openrouter
+Mimo V2.5 Pro,xiaomi,unknown,,arena_agent_code,-2.251999021884428,0.435,0.87,0.8265,,arena_agent_code,openrouter
+Hy3,tencent,unknown,,arena_agent_code,-2.382518171311696,0.13199999999999998,0.5279999999999999,0.48839999999999995,,arena_agent_code,openrouter
+Qwen3.7 Plus,qwen,alibaba,,arena_agent_code,-2.505762996828175,0.32,1.28,1.1840000000000002,,arena_agent_code,openrouter
+Gemini 3.6 Flash (High),google,google,,arena_agent_code,-3.0423270512922658,0.75,3.75,3.45,,arena_agent_code,openrouter
+Minimax M3,minimax,minimax,,arena_agent_code,-3.146746186924554,0.3,1.2,1.11,,arena_agent_code,openrouter
+Gemini 3.5 Flash (Medium),google,google,,arena_agent_code,-3.8608177426835,1.5,9.0,8.25,,arena_agent_code,openrouter
+Inkling Small,thinkingmachines,unknown,,arena_agent_code,-6.823495305734973,0.44999999999999996,1.2,1.125,,arena_agent_code,openrouter
+Inkling,thinkingmachines,unknown,,arena_agent_code,-7.190005884187293,1.0,4.05,3.745,,arena_agent_code,openrouter
+Mistral Medium 3.5,mistralai,mistral,,arena_agent_code,-7.602063491126816,1.5,7.5,6.9,,arena_agent_code,openrouter
+Grok 4.3 (High),x-ai,xai,,arena_agent_code,-9.020421374717143,1.25,2.5,2.375,,arena_agent_code,openrouter
+Gemini 3 Flash,google,google,,arena_agent_code,-9.132011617402668,,,,,arena_agent_code,
+Grok Build 0.1,x-ai,xai,,arena_agent_code,-9.478519781451425,1.0,2.0,1.9000000000000001,,arena_agent_code,openrouter
+Solar Pro 4,unknown,unknown,,arena_agent_code,-10.82003237040319,,,,,arena_agent_code,
+Gemini 3.5 Flash Lite,google,google,,arena_agent_code,-10.82198414169276,0.3,2.5,2.28,,arena_agent_code,openrouter
+Minimax M2.7,minimax,minimax,,arena_agent_code,-11.864990397456578,0.3,1.2,1.11,,arena_agent_code,openrouter
+Nemotron 3 Ultra,unknown,unknown,,arena_agent_code,-15.356547899670298,,,,,arena_agent_code,
+Grok 4.3,x-ai,xai,,arena_agent_code,-16.452600780655903,1.25,2.5,2.375,,arena_agent_code,openrouter
+Gemma 4 31B,unknown,unknown,,arena_agent_code,-19.81611178967126,,,,,arena_agent_code,
+claude-opus-5-max,anthropic,anthropic,,arena_code,1690.6395713997163,,,,,arena_code,
+kimi-k3-max,moonshot,moonshot,,arena_code,1673.6961333978227,,,,,arena_code,
+qwen3.8-max,qwen,alibaba,,arena_code,1668.9390977471774,2.0,6.0,5.6000000000000005,,arena_code,openrouter
+claude-opus-5-high,anthropic,anthropic,,arena_code,1662.5934919996598,,,,,arena_code,
+grok-4.6-high,xai,xai,,arena_code,1628.8418761621558,,,,,arena_code,
+claude-fable-5,anthropic,anthropic,,arena_code,1626.2590219836861,10.0,50.0,46.0,,arena_code,openrouter
+gpt-5.6-sol-xhigh (codex-harness),openai,openai,,arena_code,1618.7118275567602,,,,,arena_code,
+glm-5.3-max,zhipu,zhipu,,arena_code,1598.6001848847525,,,,,arena_code,
+qwen3.8-27b,qwen,alibaba,,arena_code,1594.7775370883076,0.39999999999999997,3.0,2.74,,arena_code,openrouter
+gemini-3.7-flash-high,google,google,,arena_code,1587.044813853989,,,,,arena_code,
+glm-5.2-max,zhipu,zhipu,,arena_code,1582.0912797071308,,,,,arena_code,
+deepseek-v4-pro-high-20260813,deepseek,deepseek,,arena_code,1581.6418400239618,,,,,arena_code,
+deepseek-v4-flash-high,deepseek,deepseek,,arena_code,1579.0993765147234,,,,,arena_code,
+claude-opus-4-8-high,anthropic,anthropic,,arena_code,1563.4925116674042,,,,,arena_code,
+claude-opus-4-7,anthropic,anthropic,,arena_code,1557.5168669531042,5.0,25.0,23.0,,arena_code,openrouter
+claude-opus-4-7-high,anthropic,anthropic,,arena_code,1556.695153981578,,,,,arena_code,
+grok-4.5,x-ai,xai,,arena_code,1556.3617214249728,2.0,6.0,5.6000000000000005,,arena_code,openrouter
+claude-opus-4-6-high,anthropic,anthropic,,arena_code,1545.6803042848985,,,,,arena_code,
+claude-opus-4-8,anthropic,anthropic,,arena_code,1539.1006570198726,5.0,25.0,23.0,,arena_code,openrouter
+muse-spark-1.1,meta,unknown,,arena_code,1539.0208256081883,1.25,4.25,3.95,,arena_code,openrouter
+gemini-3.6-flash-high,google,google,,arena_code,1538.9071087861485,,,,,arena_code,
+claude-sonnet-5-high,anthropic,anthropic,,arena_code,1538.5842623430603,,,,,arena_code,
+claude-opus-4-6,anthropic,anthropic,,arena_code,1536.273082073974,5.0,25.0,23.0,,arena_code,openrouter
+muse-spark-1.2 (xHigh),meta,unknown,,arena_code,1533.675220004797,1.25,4.25,3.95,,arena_code,openrouter
+claude-sonnet-4-6,anthropic,anthropic,,arena_code,1522.467769386207,3.0,15.0,13.8,,arena_code,openrouter
+seed-2.1-pro-preview,unknown,unknown,,arena_code,1521.44604631191,,,,,arena_code,
+gpt-5.6-terra-xhigh (codex-harness),openai,openai,,arena_code,1519.8677186640261,,,,,arena_code,
+hy3,tencent,unknown,,arena_code,1518.1322358354178,0.13199999999999998,0.5279999999999999,0.48839999999999995,,arena_code,openrouter
+gpt-5.6-luna-xhigh (codex-harness),openai,openai,,arena_code,1517.597333795525,,,,,arena_code,
+qwen3.7-max-20260517,alibaba,alibaba,,arena_code,1516.6493621300187,,,,,arena_code,
+glm-5.1,z-ai,zhipu,,arena_code,1508.9259030653723,0.966,3.036,2.829,,arena_code,openrouter
+kimi-k2.6,moonshotai,moonshot,,arena_code,1508.7146104959886,0.95,4.0,3.6950000000000003,,arena_code,openrouter
+gpt-5.5-xhigh (codex-harness),openai,openai,,arena_code,1508.3502120258615,,,,,arena_code,
+gemini-3.5-flash-high,google,google,,arena_code,1498.5856161377683,,,,,arena_code,
+claude-opus-4-5-20251101-high-32k,anthropic,anthropic,,arena_code,1494.3932987922449,,,,,arena_code,
+gemini-3.5-flash-medium,google,google,,arena_code,1489.741632583298,,,,,arena_code,
+minimax-m3,minimax,minimax,,arena_code,1487.6424274606477,0.3,1.2,1.11,,arena_code,openrouter
+gpt-5.5-high (codex-harness),openai,openai,,arena_code,1486.1697842138751,,,,,arena_code,
+qwen3.6-max-preview,qwen,alibaba,,arena_code,1478.8792606541383,1.0270000000000001,6.162,5.6485,,arena_code,openrouter
+mimo-v2.5-pro,xiaomi,unknown,,arena_code,1475.6466788019832,0.435,0.87,0.8265,,arena_code,openrouter
+kimi-k2.7-code,moonshotai,moonshot,,arena_code,1472.646928867663,0.67,3.4,3.1270000000000002,,arena_code,openrouter
+claude-opus-4-5-20251101,anthropic,anthropic,,arena_code,1468.0777023872317,,,,,arena_code,
+deepseek-v4-pro-high-preview,deepseek,deepseek,,arena_code,1463.8042124059687,,,,,arena_code,
+gpt-5.4-high (codex-harness),openai,openai,,arena_code,1462.8963395174703,,,,,arena_code,
+qwen3.6-plus,qwen,alibaba,,arena_code,1459.7403782936024,0.325,1.95,1.7874999999999999,,arena_code,openrouter
+gpt-5.5 (codex-harness),openai,openai,,arena_code,1457.5140563377497,5.0,30.0,27.5,,arena_code,openrouter
+gemini-3.5-flash-lite,google,google,,arena_code,1449.1411432227515,0.3,2.5,2.28,,arena_code,openrouter
+gemini-3.1-pro-preview,google,google,,arena_code,1446.4556668949795,2.0,12.0,11.0,,arena_code,openrouter
+deepseek-v4-pro,deepseek,deepseek,,arena_code,1445.4554435536177,0.522174,1.044348,0.9921306000000001,,arena_code,openrouter
+gpt-5.4-medium (codex-harness),openai,openai,,arena_code,1442.1566799903471,,,,,arena_code,
+gemini-3-flash,google,google,,arena_code,1437.8527829199154,,,,,arena_code,
+gemini-3-pro,google,google,,arena_code,1437.800612189635,,,,,arena_code,
+mimo-v2.5,xiaomi,unknown,,arena_code,1437.7972257239153,0.14,0.28,0.26600000000000007,,arena_code,openrouter
+kimi-k2.5-thinking,moonshot,moonshot,,arena_code,1435.9187347947436,,,,,arena_code,
+glm-5,z-ai,zhipu,,arena_code,1435.4584267142257,0.6,1.92,1.788,,arena_code,openrouter
+glm-4.7,z-ai,zhipu,,arena_code,1434.289758171793,0.39999999999999997,1.75,1.615,,arena_code,openrouter
+mimo-v2-pro,unknown,unknown,,arena_code,1433.5094981427192,,,,,arena_code,
+deepseek-v4-flash-high-preview,deepseek,deepseek,,arena_code,1431.069014492644,,,,,arena_code,
+gpt-5-medium,openai,openai,,arena_code,1419.1398643855996,,,,,arena_code,
+gpt-5.2,openai,openai,,arena_code,1417.810641177648,1.75,14.0,12.775,,arena_code,openrouter
+gpt-5.3-codex (codex-harness),openai,openai,,arena_code,1408.3779995790048,1.75,14.0,12.775,,arena_code,openrouter
+inkling,thinkingmachines,unknown,,arena_code,1407.5952989458963,1.0,4.05,3.745,,arena_code,openrouter
+kimi-k2.5-instant,moonshot,moonshot,,arena_code,1404.864925632702,,,,,arena_code,
+Inkling Small,thinkingmachines,unknown,,arena_code,1401.5560921317624,0.44999999999999996,1.2,1.125,,arena_code,openrouter
+glm-5v-turbo,z-ai,zhipu,,arena_code,1399.8264781078112,1.2,4.0,3.72,,arena_code,openrouter
+qwen3.5-397b-a17b,qwen,alibaba,,arena_code,1399.2275095999478,0.5,3.5999999999999996,3.2899999999999996,,arena_code,openrouter
+minimax-m2.7,minimax,minimax,,arena_code,1398.13632454993,0.3,1.2,1.11,,arena_code,openrouter
+gpt-5.4-mini-high,openai,openai,,arena_code,1397.0815445066285,,,,,arena_code,
+claude-sonnet-4-5-20250929-high-32k,anthropic,anthropic,,arena_code,1392.3609892159568,,,,,arena_code,
+gpt-5.1-medium,openai,openai,,arena_code,1391.014390336067,,,,,arena_code,
+gpt-5.4,openai,openai,,arena_code,1390.556992986316,2.5,15.0,13.75,,arena_code,openrouter
+claude-opus-4-1-20250805,anthropic,anthropic,,arena_code,1388.832236425733,,,,,arena_code,
+minimax-m2.1-preview,minimax,minimax,,arena_code,1386.9898745078774,,,,,arena_code,
+claude-sonnet-4-5-20250929,anthropic,anthropic,,arena_code,1385.5090474921917,,,,,arena_code,
+minimax-m2.5,minimax,minimax,,arena_code,1383.8983643309668,0.27,1.08,0.9990000000000001,,arena_code,openrouter
+gemini-3-flash (thinking-minimal),google,google,,arena_code,1382.7786653794692,,,,,arena_code,
+grok-4.20-beta-0309-reasoning,xai,xai,,arena_code,1373.5557128617522,,,,,arena_code,
+solar-pro4,upstage,openai,,arena_code,1371.0413869110375,0.03,0.12,0.111,,arena_code,openrouter
+gpt-5.3-codex (codex-harness),openai,openai,,arena_code,1368.9959519462375,1.75,14.0,12.775,,arena_code,openrouter
+gemma-4-31b,unknown,unknown,,arena_code,1363.5566601438184,,,,,arena_code,
+gemma-4-26b-a4b,unknown,unknown,,arena_code,1361.645424589785,,,,,arena_code,
+deepseek-v3.2-thinking,deepseek,deepseek,,arena_code,1360.3128404975844,,,,,arena_code,
+muse-glimmer,unknown,unknown,,arena_code,1358.9992264262164,,,,,arena_code,
+qwen3.5-122b-a10b,qwen,alibaba,,arena_code,1357.6812637830733,0.26,2.08,1.8980000000000001,,arena_code,openrouter
+qwen3.5-27b,qwen,alibaba,,arena_code,1357.4623741792195,0.195,1.56,1.4235000000000002,,arena_code,openrouter
+grok-4.3,x-ai,xai,,arena_code,1356.7297640265149,1.25,2.5,2.375,,arena_code,openrouter
+hunyuan-hy3-preview,unknown,unknown,,arena_code,1356.3302241834886,,,,,arena_code,
+laguna-m.1,unknown,unknown,,arena_code,1347.3095672093864,,,,,arena_code,
+gpt-5.1,openai,openai,,arena_code,1340.632179382849,1.25,10.0,9.125,,arena_code,openrouter
+glm-4.6,z-ai,zhipu,,arena_code,1340.1793713485072,0.5,2.0,1.85,,arena_code,openrouter
+gpt-5.2-codex,openai,openai,,arena_code,1338.2841667454431,1.75,14.0,12.775,,arena_code,openrouter
+gpt-5.1-codex,openai,openai,,arena_code,1336.2778561874031,1.25,10.0,9.125,,arena_code,openrouter
+mimo-v2-flash (non-thinking),unknown,unknown,,arena_code,1330.1697248949574,,,,,arena_code,
+claude-haiku-4-5-20251001,anthropic,anthropic,,arena_code,1327.4094602355049,,,,,arena_code,
+deepseek-v3.2,deepseek,deepseek,,arena_code,1324.5403629748857,0.26,0.38,0.36800000000000005,,arena_code,openrouter
+kimi-k2-thinking-turbo,moonshot,moonshot,,arena_code,1322.8656782544465,,,,,arena_code,
+laguna-xs.2,unknown,unknown,,arena_code,1301.9706358413464,,,,,arena_code,
+minimax-m2,minimax,minimax,,arena_code,1297.0023182734083,0.255,1.02,0.9435,,arena_code,openrouter
+mimo-v2-flash (thinking),unknown,unknown,,arena_code,1292.4940956740304,,,,,arena_code,
+qwen3-coder-480b-a35b-instruct,alibaba,alibaba,,arena_code,1273.2512988349522,,,,,arena_code,
+deepseek-v3.2-exp,deepseek,deepseek,,arena_code,1271.7662103406499,0.27,0.41,0.396,,arena_code,openrouter
+mistral-medium-3.5,mistralai,mistral,,arena_code,1265.0398133980473,1.5,7.5,6.9,,arena_code,openrouter
+KAT-Coder-Pro-V1,unknown,unknown,,arena_code,1255.4301815248325,,,,,arena_code,
+gemini-3.1-flash-lite-preview,google,google,,arena_code,1254.0682050937096,0.25,1.5,1.375,,arena_code,openrouter
+qwen3.5-35b-a3b,qwen,alibaba,,arena_code,1249.749391429547,0.25,1.25,1.15,,arena_code,openrouter
+gpt-5.1-codex-mini,openai,openai,,arena_code,1243.7391069949672,0.25,2.0,1.825,,arena_code,openrouter
+grok-4-1-fast-reasoning,xai,xai,,arena_code,1239.9675088313759,,,,,arena_code,
+trinity-large-thinking,arcee-ai,unknown,,arena_code,1238.3678011849738,0.22,0.85,0.787,,arena_code,openrouter
+qwen3.5-flash,alibaba,alibaba,,arena_code,1238.1207909614184,,,,,arena_code,
+mistral-large-3,mistral,mistral,,arena_code,1230.1443448105524,,,,,arena_code,
+gemini-2.5-pro,google,google,,arena_code,1225.6866415067607,1.25,10.0,9.125,,arena_code,openrouter
+grok-4.1-thinking,xai,xai,,arena_code,1209.8537439620065,,,,,arena_code,
+devstral-2,unknown,unknown,,arena_code,1193.5122127627499,,,,,arena_code,
+granite-4.1-8b,ibm-granite,unknown,,arena_code,1191.2514346344456,0.049999999999999996,0.09999999999999999,0.095,,arena_code,openrouter
+mercury-2,inception,unknown,,arena_code,1166.1721897810996,0.25,0.75,0.7000000000000001,,arena_code,openrouter
+grok-code-fast-1,xai,xai,,arena_code,1164.5131317022435,,,,,arena_code,
+grok-4-fast-reasoning,xai,xai,,arena_code,1161.8732122243282,,,,,arena_code,
+devstral-medium-2507,unknown,unknown,,arena_code,1080.1083205339569,,,,,arena_code,
+gemini-3.1-pro-preview,google,google,,llmstats_swebench_verified,80.60000000000001,2.0,12.0,11.0,,llmstats_swebench_verified,openrouter
+claude-opus-4-6,anthropic,anthropic,,llmstats_swebench_verified,80.80000000000001,5.0,25.0,23.0,,llmstats_swebench_verified,openrouter
+claude-fable-5,anthropic,anthropic,,llmstats_swebench_verified,95.0,10.0,50.0,46.0,,llmstats_swebench_verified,openrouter
+claude-opus-4-7,anthropic,anthropic,,llmstats_swebench_verified,87.6,5.0,25.0,23.0,,llmstats_swebench_verified,openrouter
+qwen3.7-max,qwen,alibaba,,llmstats_swebench_verified,80.4,1.475,4.425,4.13,,llmstats_swebench_verified,openrouter
+claude-opus-4-8,anthropic,anthropic,,llmstats_swebench_verified,88.6,5.0,25.0,23.0,,llmstats_swebench_verified,openrouter
+claude-sonnet-4-6,anthropic,anthropic,,llmstats_swebench_verified,79.60000000000001,3.0,15.0,13.8,,llmstats_swebench_verified,openrouter
+gemini-3-flash-preview,google,google,,llmstats_swebench_verified,78.0,0.5,3.0,2.75,,llmstats_swebench_verified,openrouter
+claude-opus-4-5-20251101,anthropic,anthropic,,llmstats_swebench_verified,80.9,,,,,llmstats_swebench_verified,
+claude-sonnet-5,anthropic,anthropic,,llmstats_swebench_verified,85.2,2.0,10.0,9.2,,llmstats_swebench_verified,openrouter
+glm-5,z-ai,zhipu,,llmstats_swebench_verified,77.8,0.6,1.92,1.788,,llmstats_swebench_verified,openrouter
+gemini-3-pro-preview,google,google,,llmstats_swebench_verified,76.2,,,,,llmstats_swebench_verified,
+gpt-5.2-2025-12-11,openai,openai,,llmstats_swebench_verified,80.0,,,,,llmstats_swebench_verified,
+kimi-k2.6,moonshotai,moonshot,,llmstats_swebench_verified,80.2,0.95,4.0,3.6950000000000003,,llmstats_swebench_verified,openrouter
+kimi-k2.5,moonshotai,moonshot,,llmstats_swebench_verified,76.8,0.6,3.0,2.7600000000000002,,llmstats_swebench_verified,openrouter
+deepseek-v4-pro-max,deepseek,deepseek,,llmstats_swebench_verified,80.60000000000001,,,,,llmstats_swebench_verified,
+qwen3.5-397b-a17b,qwen,alibaba,,llmstats_swebench_verified,76.4,0.5,3.5999999999999996,3.2899999999999996,,llmstats_swebench_verified,openrouter
+gpt-5.1-2025-11-13,openai,openai,,llmstats_swebench_verified,76.3,,,,,llmstats_swebench_verified,
+qwen3.7-plus,qwen,alibaba,,llmstats_swebench_verified,77.7,0.32,1.28,1.1840000000000002,,llmstats_swebench_verified,openrouter
+qwen3.6-plus,qwen,alibaba,,llmstats_swebench_verified,78.8,0.325,1.95,1.7874999999999999,,llmstats_swebench_verified,openrouter
+claude-opus-4-1-20250805,anthropic,anthropic,,llmstats_swebench_verified,74.5,,,,,llmstats_swebench_verified,
+glm-4.6,z-ai,zhipu,,llmstats_swebench_verified,68.0,0.5,2.0,1.85,,llmstats_swebench_verified,openrouter
+deepseek-v4-flash-max,deepseek,deepseek,,llmstats_swebench_verified,79.0,,,,,llmstats_swebench_verified,
+qwen3.6-27b,qwen,alibaba,,llmstats_swebench_verified,77.2,0.32,3.1999999999999997,2.912,,llmstats_swebench_verified,openrouter
+gpt-5.1-thinking-2025-11-12,openai,openai,,llmstats_swebench_verified,76.3,,,,,llmstats_swebench_verified,
+gpt-4.1-mini-2025-04-14,openai,openai,,llmstats_swebench_verified,23.599999999999998,,,,,llmstats_swebench_verified,
+glm-4.7,z-ai,zhipu,,llmstats_swebench_verified,73.8,0.39999999999999997,1.75,1.615,,llmstats_swebench_verified,openrouter
+minimax-m3,minimax,minimax,,llmstats_swebench_verified,80.5,0.3,1.2,1.11,,llmstats_swebench_verified,openrouter
+mimo-v2.5-pro,xiaomi,unknown,,llmstats_swebench_verified,78.9,0.435,0.87,0.8265,,llmstats_swebench_verified,openrouter
+longcat-flash-chat,unknown,unknown,,llmstats_swebench_verified,60.4,,,,,llmstats_swebench_verified,
+minimax-m2.5,minimax,minimax,,llmstats_swebench_verified,80.2,0.27,1.08,0.9990000000000001,,llmstats_swebench_verified,openrouter
+gemini-2.5-pro,google,google,,llmstats_swebench_verified,63.2,1.25,10.0,9.125,,llmstats_swebench_verified,openrouter
+minimax-m2,minimax,minimax,,llmstats_swebench_verified,69.39999999999999,0.255,1.02,0.9435,,llmstats_swebench_verified,openrouter
+gpt-5.1-instant-2025-11-12,openai,openai,,llmstats_swebench_verified,76.3,,,,,llmstats_swebench_verified,
+claude-haiku-4-5-20251001,anthropic,anthropic,,llmstats_swebench_verified,73.3,,,,,llmstats_swebench_verified,
+kimi-k2-thinking-0905,moonshot,moonshot,,llmstats_swebench_verified,71.3,,,,,llmstats_swebench_verified,
+gemini-2.5-flash,google,google,,llmstats_swebench_verified,60.4,0.3,2.5,2.28,,llmstats_swebench_verified,openrouter
+claude-opus-4-20250514,anthropic,anthropic,,llmstats_swebench_verified,72.5,,,,,llmstats_swebench_verified,
+gpt-5-2025-08-07,openai,openai,,llmstats_swebench_verified,74.9,,,,,llmstats_swebench_verified,
+claude-sonnet-4-20250514,anthropic,anthropic,,llmstats_swebench_verified,72.7,,,,,llmstats_swebench_verified,
+seed-2.0-pro,unknown,unknown,,llmstats_swebench_verified,76.5,,,,,llmstats_swebench_verified,
+minimax-m2.1,minimax,minimax,,llmstats_swebench_verified,67.0,0.3,1.2,1.11,,llmstats_swebench_verified,openrouter
+gpt-4.1-2025-04-14,openai,openai,,llmstats_swebench_verified,54.6,,,,,llmstats_swebench_verified,
+deepseek-v3.2-speciale,deepseek,deepseek,,llmstats_swebench_verified,73.1,,,,,llmstats_swebench_verified,
+qwen3.5-27b,qwen,alibaba,,llmstats_swebench_verified,72.39999999999999,0.195,1.56,1.4235000000000002,,llmstats_swebench_verified,openrouter
+mimo-v2-flash,unknown,unknown,,llmstats_swebench_verified,73.4,,,,,llmstats_swebench_verified,
+qwen3.5-122b-a10b,qwen,alibaba,,llmstats_swebench_verified,72.0,0.26,2.08,1.8980000000000001,,llmstats_swebench_verified,openrouter
+longcat-flash-thinking,unknown,unknown,,llmstats_swebench_verified,59.4,,,,,llmstats_swebench_verified,
+qwen3-max,qwen,alibaba,,llmstats_swebench_verified,69.6,0.78,3.9,3.5879999999999996,,llmstats_swebench_verified,openrouter
+step-3.5-flash,stepfun,unknown,,llmstats_swebench_verified,74.4,0.09999999999999999,0.3,0.28,,llmstats_swebench_verified,openrouter
+glm-4.7-flash,z-ai,zhipu,,llmstats_swebench_verified,59.199999999999996,0.06,0.39999999999999997,0.366,,llmstats_swebench_verified,openrouter
+longcat-flash-lite,unknown,unknown,,llmstats_swebench_verified,54.400000000000006,,,,,llmstats_swebench_verified,
+deepseek-v3.2-exp,deepseek,deepseek,,llmstats_swebench_verified,67.80000000000001,0.27,0.41,0.396,,llmstats_swebench_verified,openrouter
+glm-4.5,z-ai,zhipu,,llmstats_swebench_verified,64.2,0.6,2.2,2.04,,llmstats_swebench_verified,openrouter
+gpt-5.1-codex,openai,openai,,llmstats_swebench_verified,73.7,1.25,10.0,9.125,,llmstats_swebench_verified,openrouter
+grok-code-fast-1,xai,xai,,llmstats_swebench_verified,70.8,,,,,llmstats_swebench_verified,
+claude-3-7-sonnet-20250219,anthropic,anthropic,,llmstats_swebench_verified,70.3,,,,,llmstats_swebench_verified,
+mistral-medium-3-5,mistralai,mistral,,llmstats_swebench_verified,77.60000000000001,1.5,7.5,6.9,,llmstats_swebench_verified,openrouter
+deepseek-v3.2,deepseek,deepseek,,llmstats_swebench_verified,73.1,0.26,0.38,0.36800000000000005,,llmstats_swebench_verified,openrouter
+longcat-flash-thinking-2601,unknown,unknown,,llmstats_swebench_verified,70.0,,,,,llmstats_swebench_verified,
+qwen3.5-35b-a3b,qwen,alibaba,,llmstats_swebench_verified,69.19999999999999,0.25,1.25,1.15,,llmstats_swebench_verified,openrouter
+gpt-4o-2024-08-06,openai,openai,,llmstats_swebench_verified,33.2,2.5,10.0,9.25,,llmstats_swebench_verified,openrouter
+deepseek-r1-0528,deepseek,deepseek,,llmstats_swebench_verified,44.6,0.5,2.1500000000000004,1.9850000000000003,,llmstats_swebench_verified,openrouter
+nemotron-3-nano-30b-a3b,nvidia,unknown,,llmstats_swebench_verified,38.800000000000004,0.049999999999999996,0.19999999999999998,0.185,,llmstats_swebench_verified,openrouter
+deepseek-reasoner,deepseek,deepseek,,llmstats_swebench_verified,73.1,,,,,llmstats_swebench_verified,
+mimo-v2-pro,unknown,unknown,,llmstats_swebench_verified,78.0,,,,,llmstats_swebench_verified,
+deepseek-v3.1,deepseek,deepseek,,llmstats_swebench_verified,66.0,,,,,llmstats_swebench_verified,
+mimo-v2-omni,unknown,unknown,,llmstats_swebench_verified,74.8,,,,,llmstats_swebench_verified,
+qwen3-coder-480b-a35b-instruct,alibaba,alibaba,,llmstats_swebench_verified,69.6,,,,,llmstats_swebench_verified,
+nemotron-3-super-120b-a12b,nvidia,unknown,,llmstats_swebench_verified,53.73,0.08499999999999999,0.39999999999999997,0.3685,,llmstats_swebench_verified,openrouter
+claude-mythos-preview,anthropic,anthropic,,llmstats_swebench_verified,93.89999999999999,,,,,llmstats_swebench_verified,
+hy3,tencent,unknown,,llmstats_swebench_verified,78.0,0.13199999999999998,0.5279999999999999,0.48839999999999995,,llmstats_swebench_verified,openrouter
+inkling-small,thinkingmachines,unknown,,llmstats_swebench_verified,80.2,0.44999999999999996,1.2,1.125,,llmstats_swebench_verified,openrouter
+muse-spark,unknown,unknown,,llmstats_swebench_verified,77.4,,,,,llmstats_swebench_verified,
+solar-pro4,upstage,openai,,llmstats_swebench_verified,70.6,0.03,0.12,0.111,,llmstats_swebench_verified,openrouter
+deepseek-v4-flash-0423,deepseek,deepseek,,llmstats_swebench_verified,78.60000000000001,,,,,llmstats_swebench_verified,
+nemotron-3-ultra-550b-a55b,nvidia,unknown,,llmstats_swebench_verified,70.7,0.6,3.5999999999999996,3.3,,llmstats_swebench_verified,openrouter
+gemini-2.5-pro-preview-06-05,google,google,,llmstats_swebench_verified,67.2,,,,,llmstats_swebench_verified,
+qwen3.6-35b-a3b,qwen,alibaba,,llmstats_swebench_verified,73.4,0.14,1.0,0.914,,llmstats_swebench_verified,openrouter
+seed-2.0-lite,bytedance-seed,unknown,,llmstats_swebench_verified,73.5,0.25,2.0,1.825,,llmstats_swebench_verified,openrouter
+mai-code-1-flash,unknown,unknown,,llmstats_swebench_verified,71.6,,,,,llmstats_swebench_verified,
+mai-thinking-1,unknown,unknown,,llmstats_swebench_verified,73.5,,,,,llmstats_swebench_verified,
+muse-glimmer-30b,meta,unknown,,llmstats_swebench_verified,76.0,0.35,1.5,1.385,,llmstats_swebench_verified,openrouter
+o3-2025-04-16,openai,openai,,llmstats_swebench_verified,69.1,,,,,llmstats_swebench_verified,
+nova-2-pro,unknown,unknown,,llmstats_swebench_verified,70.0,,,,,llmstats_swebench_verified,
+o4-mini,openai,openai,,llmstats_swebench_verified,68.10000000000001,1.1,4.4,4.07,,llmstats_swebench_verified,openrouter
+nova-2-lite,unknown,unknown,,llmstats_swebench_verified,64.5,,,,,llmstats_swebench_verified,
+sarvam-105b,unknown,unknown,,llmstats_swebench_verified,45.0,,,,,llmstats_swebench_verified,
+o1-2024-12-17,openai,openai,,llmstats_swebench_verified,41.0,,,,,llmstats_swebench_verified,
+o3-mini,openai,openai,,llmstats_swebench_verified,49.3,1.1,4.4,4.07,,llmstats_swebench_verified,openrouter
+nemotron-3.5-lightning-30b-a3b,unknown,unknown,,llmstats_swebench_verified,51.559999999999995,,,,,llmstats_swebench_verified,
+kimi-k2-instruct-0905,moonshot,moonshot,,llmstats_swebench_verified,65.8,,,,,llmstats_swebench_verified,
+glm-4.5-air,z-ai,zhipu,,llmstats_swebench_verified,57.599999999999994,0.13,0.85,0.778,,llmstats_swebench_verified,openrouter
+o1-preview,openai,openai,,llmstats_swebench_verified,41.3,,,,,llmstats_swebench_verified,
+minimax-m1-80k,minimax,minimax,,llmstats_swebench_verified,56.00000000000001,,,,,llmstats_swebench_verified,
+gpt-4.5,openai,openai,,llmstats_swebench_verified,38.0,,,,,llmstats_swebench_verified,
+minimax-m1-40k,minimax,minimax,,llmstats_swebench_verified,55.60000000000001,,,,,llmstats_swebench_verified,
+claude-3-5-sonnet-20241022,anthropic,anthropic,,llmstats_swebench_verified,49.0,,,,,llmstats_swebench_verified,
+sarvam-30b,unknown,unknown,,llmstats_swebench_verified,34.0,,,,,llmstats_swebench_verified,
+gemini-2.5-flash-lite,google,google,,llmstats_swebench_verified,31.6,0.09999999999999999,0.39999999999999997,0.37,,llmstats_swebench_verified,openrouter
+deepseek-v3,deepseek,deepseek,,llmstats_swebench_verified,42.0,,,,,llmstats_swebench_verified,
+claude-3-5-haiku-20241022,anthropic,anthropic,,llmstats_swebench_verified,40.6,,,,,llmstats_swebench_verified,
+gemini-diffusion,google,google,,llmstats_swebench_verified,22.900000000000002,,,,,llmstats_swebench_verified,
+gpt-4o-mini-2024-07-18,openai,openai,,llmstats_swebench_verified,8.7,0.15,0.6,0.555,,llmstats_swebench_verified,openrouter
+deepseek-v2.5,deepseek,deepseek,,llmstats_swebench_verified,16.8,,,,,llmstats_swebench_verified,
+devstral-medium-2507,unknown,unknown,,llmstats_swebench_verified,61.6,,,,,llmstats_swebench_verified,
+devstral-small-2507,unknown,unknown,,llmstats_swebench_verified,53.6,,,,,llmstats_swebench_verified,
+gpt-5-codex-2025-09-15,openai,openai,,llmstats_swebench_verified,74.5,,,,,llmstats_swebench_verified,
+laguna-xs-2.1,poolside,unknown,,llmstats_swebench_verified,70.89999999999999,0.06,0.12,0.114,,llmstats_swebench_verified,openrouter
+mai-code-1.1-flash,unknown,unknown,,llmstats_swebench_verified,72.6,,,,,llmstats_swebench_verified,
+north-mini-code-1.0,unknown,unknown,,llmstats_swebench_verified,67.60000000000001,,,,,llmstats_swebench_verified,
+gemini-3.1-pro-preview,google,google,,llmstats_swebench_pro,54.2,2.0,12.0,11.0,,llmstats_swebench_pro,openrouter
+gpt-5.6-sol,openai,openai,,llmstats_swebench_pro,64.60000000000001,2.0,10.0,9.2,,llmstats_swebench_pro,openrouter
+gpt-5.5,openai,openai,,llmstats_swebench_pro,58.599999999999994,5.0,30.0,27.5,,llmstats_swebench_pro,openrouter
+claude-fable-5,anthropic,anthropic,,llmstats_swebench_pro,80.0,10.0,50.0,46.0,,llmstats_swebench_pro,openrouter
+claude-opus-4-7,anthropic,anthropic,,llmstats_swebench_pro,64.3,5.0,25.0,23.0,,llmstats_swebench_pro,openrouter
+gpt-5.4,openai,openai,,llmstats_swebench_pro,57.699999999999996,2.5,15.0,13.75,,llmstats_swebench_pro,openrouter
+glm-5.1,z-ai,zhipu,,llmstats_swebench_pro,58.4,0.966,3.036,2.829,,llmstats_swebench_pro,openrouter
+gemini-3.5-flash,google,google,,llmstats_swebench_pro,55.1,1.5,9.0,8.25,,llmstats_swebench_pro,openrouter
+qwen3.7-max,qwen,alibaba,,llmstats_swebench_pro,60.6,1.475,4.425,4.13,,llmstats_swebench_pro,openrouter
+claude-opus-4-8,anthropic,anthropic,,llmstats_swebench_pro,69.19999999999999,5.0,25.0,23.0,,llmstats_swebench_pro,openrouter
+glm-5.2,z-ai,zhipu,,llmstats_swebench_pro,62.1,0.966,3.036,2.829,,llmstats_swebench_pro,openrouter
+claude-sonnet-5,anthropic,anthropic,,llmstats_swebench_pro,63.2,2.0,10.0,9.2,,llmstats_swebench_pro,openrouter
+kimi-k2.6,moonshotai,moonshot,,llmstats_swebench_pro,58.599999999999994,0.95,4.0,3.6950000000000003,,llmstats_swebench_pro,openrouter
+grok-4.5,x-ai,xai,,llmstats_swebench_pro,64.7,2.0,6.0,5.6000000000000005,,llmstats_swebench_pro,openrouter
+kimi-k2.5,moonshotai,moonshot,,llmstats_swebench_pro,50.7,0.6,3.0,2.7600000000000002,,llmstats_swebench_pro,openrouter
+gpt-5.4-mini,openai,openai,,llmstats_swebench_pro,54.400000000000006,0.75,4.5,4.125,,llmstats_swebench_pro,openrouter
+gemini-3.6-flash,google,google,,llmstats_swebench_pro,58.699999999999996,0.75,3.75,3.45,,llmstats_swebench_pro,openrouter
+gpt-5.3-codex,openai,openai,,llmstats_swebench_pro,56.8,1.75,14.0,12.775,,llmstats_swebench_pro,openrouter
+deepseek-v4-pro-max,deepseek,deepseek,,llmstats_swebench_pro,55.400000000000006,,,,,llmstats_swebench_pro,
+gpt-5.2-codex,openai,openai,,llmstats_swebench_pro,56.39999999999999,1.75,14.0,12.775,,llmstats_swebench_pro,openrouter
+minimax-m2.7,minimax,minimax,,llmstats_swebench_pro,56.2,0.3,1.2,1.11,,llmstats_swebench_pro,openrouter
+qwen3.7-plus,qwen,alibaba,,llmstats_swebench_pro,57.599999999999994,0.32,1.28,1.1840000000000002,,llmstats_swebench_pro,openrouter
+qwen3.6-plus,qwen,alibaba,,llmstats_swebench_pro,56.599999999999994,0.325,1.95,1.7874999999999999,,llmstats_swebench_pro,openrouter
+gpt-5.6-terra,openai,openai,,llmstats_swebench_pro,63.4,2.0,12.0,11.0,,llmstats_swebench_pro,openrouter
+gpt-5.6-luna,openai,openai,,llmstats_swebench_pro,62.7,0.19999999999999998,1.2,1.1,,llmstats_swebench_pro,openrouter
+deepseek-v4-flash-max,deepseek,deepseek,,llmstats_swebench_pro,52.6,,,,,llmstats_swebench_pro,
+qwen3.6-27b,qwen,alibaba,,llmstats_swebench_pro,53.5,0.32,3.1999999999999997,2.912,,llmstats_swebench_pro,openrouter
+muse-spark-1.1,meta,unknown,,llmstats_swebench_pro,61.5,1.25,4.25,3.95,,llmstats_swebench_pro,openrouter
+minimax-m3,minimax,minimax,,llmstats_swebench_pro,59.0,0.3,1.2,1.11,,llmstats_swebench_pro,openrouter
+mimo-v2.5-pro,xiaomi,unknown,,llmstats_swebench_pro,57.199999999999996,0.435,0.87,0.8265,,llmstats_swebench_pro,openrouter
+minimax-m2.5,minimax,minimax,,llmstats_swebench_pro,55.400000000000006,0.27,1.08,0.9990000000000001,,llmstats_swebench_pro,openrouter
+gpt-5.4-nano,openai,openai,,llmstats_swebench_pro,52.400000000000006,0.19999999999999998,1.25,1.145,,llmstats_swebench_pro,openrouter
+mimo-v2.5,xiaomi,unknown,,llmstats_swebench_pro,56.10000000000001,0.14,0.28,0.26600000000000007,,llmstats_swebench_pro,openrouter
+gemini-3.5-flash-lite,google,google,,llmstats_swebench_pro,54.2,0.3,2.5,2.28,,llmstats_swebench_pro,openrouter
+claude-mythos-preview,anthropic,anthropic,,llmstats_swebench_pro,77.8,,,,,llmstats_swebench_pro,
+qwen3.8-max,qwen,alibaba,,llmstats_swebench_pro,67.7,2.0,6.0,5.6000000000000005,,llmstats_swebench_pro,openrouter
+hy3,tencent,unknown,,llmstats_swebench_pro,57.9,0.13199999999999998,0.5279999999999999,0.48839999999999995,,llmstats_swebench_pro,openrouter
+inkling-small,thinkingmachines,unknown,,llmstats_swebench_pro,55.900000000000006,0.44999999999999996,1.2,1.125,,llmstats_swebench_pro,openrouter
+muse-spark,unknown,unknown,,llmstats_swebench_pro,52.400000000000006,,,,,llmstats_swebench_pro,
+qwen3.8-27b,qwen,alibaba,,llmstats_swebench_pro,61.7,0.39999999999999997,3.0,2.74,,llmstats_swebench_pro,openrouter
+deepseek-v4-flash-0423,deepseek,deepseek,,llmstats_swebench_pro,52.300000000000004,,,,,llmstats_swebench_pro,
+qwen3.6-35b-a3b,qwen,alibaba,,llmstats_swebench_pro,49.5,0.14,1.0,0.914,,llmstats_swebench_pro,openrouter
+mai-code-1-flash,unknown,unknown,,llmstats_swebench_pro,51.2,,,,,llmstats_swebench_pro,
+mai-thinking-1,unknown,unknown,,llmstats_swebench_pro,52.800000000000004,,,,,llmstats_swebench_pro,
+muse-glimmer-30b,meta,unknown,,llmstats_swebench_pro,51.2,0.35,1.5,1.385,,llmstats_swebench_pro,openrouter
+laguna-s-2.1,poolside,unknown,,llmstats_swebench_pro,59.4,0.09,0.18,0.171,,llmstats_swebench_pro,openrouter
+laguna-xs-2.1,poolside,unknown,,llmstats_swebench_pro,47.599999999999994,0.06,0.12,0.114,,llmstats_swebench_pro,openrouter
+north-mini-code-1.0,unknown,unknown,,llmstats_swebench_pro,40.2,,,,,llmstats_swebench_pro,
+seed-2.1-pro,unknown,unknown,,llmstats_swebench_pro,57.49999999999999,,,,,llmstats_swebench_pro,
+seed-2.1-turbo,bytedance-seed,unknown,,llmstats_swebench_pro,56.99999999999999,0.5,2.5,2.3,,llmstats_swebench_pro,openrouter
+gemini-3.1-pro-preview,google,google,,llmstats_scicode,59.0,2.0,12.0,11.0,,llmstats_scicode,openrouter
+qwen3.7-max,qwen,alibaba,,llmstats_scicode,53.5,1.475,4.425,4.13,,llmstats_scicode,openrouter
+kimi-k2.6,moonshotai,moonshot,,llmstats_scicode,52.2,0.95,4.0,3.6950000000000003,,llmstats_scicode,openrouter
+kimi-k2.5,moonshotai,moonshot,,llmstats_scicode,48.699999999999996,0.6,3.0,2.7600000000000002,,llmstats_scicode,openrouter
+qwen3.7-plus,qwen,alibaba,,llmstats_scicode,51.300000000000004,0.32,1.28,1.1840000000000002,,llmstats_scicode,openrouter
+minimax-m2,minimax,minimax,,llmstats_scicode,36.0,0.255,1.02,0.9435,,llmstats_scicode,openrouter
+kimi-k2-thinking-0905,moonshot,moonshot,,llmstats_scicode,44.800000000000004,,,,,llmstats_scicode,
+minimax-m2.1,minimax,minimax,,llmstats_scicode,39.0,0.3,1.2,1.11,,llmstats_scicode,openrouter
+glm-4.5,z-ai,zhipu,,llmstats_scicode,41.699999999999996,0.6,2.2,2.04,,llmstats_scicode,openrouter
+mercury-2,inception,unknown,,llmstats_scicode,38.0,0.25,0.75,0.7000000000000001,,llmstats_scicode,openrouter
+nemotron-3-nano-30b-a3b,nvidia,unknown,,llmstats_scicode,33.300000000000004,0.049999999999999996,0.19999999999999998,0.185,,llmstats_scicode,openrouter
+nemotron-3-super-120b-a12b,nvidia,unknown,,llmstats_scicode,42.05,0.08499999999999999,0.39999999999999997,0.3685,,llmstats_scicode,openrouter
+inkling-small,thinkingmachines,unknown,,llmstats_scicode,48.699999999999996,0.44999999999999996,1.2,1.125,,llmstats_scicode,openrouter
+nemotron-3-ultra-550b-a55b,nvidia,unknown,,llmstats_scicode,44.6,0.6,3.5999999999999996,3.3,,llmstats_scicode,openrouter
+muse-glimmer-30b,meta,unknown,,llmstats_scicode,43.6,0.35,1.5,1.385,,llmstats_scicode,openrouter
+nemotron-3.5-lightning-30b-a3b,unknown,unknown,,llmstats_scicode,32.6,,,,,llmstats_scicode,
+glm-4.5-air,z-ai,zhipu,,llmstats_scicode,37.3,0.13,0.85,0.778,,llmstats_scicode,openrouter
+command-a-plus-05-2026,unknown,unknown,,llmstats_scicode,38.0,,,,,llmstats_scicode,
+north-mini-code-1.0,unknown,unknown,,llmstats_scicode,38.2,,,,,llmstats_scicode,
+seed-2.1-pro,unknown,unknown,,llmstats_scicode,59.8,,,,,llmstats_scicode,
+seed-2.1-turbo,bytedance-seed,unknown,,llmstats_scicode,57.8,0.5,2.5,2.3,,llmstats_scicode,openrouter
+gemini-3.1-pro-preview,google,google,,llmstats_apex_agents,33.5,2.0,12.0,11.0,,llmstats_apex_agents,openrouter
+kimi-k3,moonshotai,moonshot,,llmstats_apex_agents,37.6,3.0,15.0,13.8,,llmstats_apex_agents,openrouter
+kimi-k2.6,moonshotai,moonshot,,llmstats_apex_agents,27.900000000000002,0.95,4.0,3.6950000000000003,,llmstats_apex_agents,openrouter
+minimax-m3,minimax,minimax,,llmstats_apex_agents,27.700000000000003,0.3,1.2,1.11,,llmstats_apex_agents,openrouter
+hy3,tencent,unknown,,llmstats_apex_agents,25.6,0.13199999999999998,0.5279999999999999,0.48839999999999995,,llmstats_apex_agents,openrouter
+grok-4.6,x-ai,xai,,llmstats_apex_agents,57.49999999999999,2.0,6.0,5.6000000000000005,,llmstats_apex_agents,openrouter
+seed-2.1-pro,unknown,unknown,,llmstats_apex_agents,33.800000000000004,,,,,llmstats_apex_agents,
+seed-2.1-turbo,bytedance-seed,unknown,,llmstats_apex_agents,29.2,0.5,2.5,2.3,,llmstats_apex_agents,openrouter
+claude-opus-5,anthropic,anthropic,,llmstats_coding_arena,26.678541170513,5.0,25.0,23.0,,llmstats_coding_arena,openrouter
+deepseek-v4-flash-0731,deepseek,deepseek,,llmstats_coding_arena,24.06860791309794,0.0658,0.1316,0.12502,,llmstats_coding_arena,openrouter
+gemini-3.1-pro-preview,google,google,,llmstats_coding_arena,21.644679435624635,2.0,12.0,11.0,,llmstats_coding_arena,openrouter
+gpt-5.6-sol,openai,openai,,llmstats_coding_arena,21.34407161647166,2.0,10.0,9.2,,llmstats_coding_arena,openrouter
+claude-opus-4-6,anthropic,anthropic,,llmstats_coding_arena,21.272588698493955,5.0,25.0,23.0,,llmstats_coding_arena,openrouter
+gpt-5.5,openai,openai,,llmstats_coding_arena,21.23853080476309,5.0,30.0,27.5,,llmstats_coding_arena,openrouter
+claude-fable-5,anthropic,anthropic,,llmstats_coding_arena,20.026491125584908,10.0,50.0,46.0,,llmstats_coding_arena,openrouter
+claude-opus-4-7,anthropic,anthropic,,llmstats_coding_arena,19.25876666222855,5.0,25.0,23.0,,llmstats_coding_arena,openrouter
+kimi-k3,moonshotai,moonshot,,llmstats_coding_arena,18.15845141194032,3.0,15.0,13.8,,llmstats_coding_arena,openrouter
+gpt-5.4,openai,openai,,llmstats_coding_arena,17.82852954548833,2.5,15.0,13.75,,llmstats_coding_arena,openrouter
+glm-5.1,z-ai,zhipu,,llmstats_coding_arena,17.56866349478287,0.966,3.036,2.829,,llmstats_coding_arena,openrouter
+gemini-3.5-flash,google,google,,llmstats_coding_arena,17.078301736545285,1.5,9.0,8.25,,llmstats_coding_arena,openrouter
+qwen3.7-max,qwen,alibaba,,llmstats_coding_arena,17.006645294743226,1.475,4.425,4.13,,llmstats_coding_arena,openrouter
+claude-opus-4-8,anthropic,anthropic,,llmstats_coding_arena,16.88606163701752,5.0,25.0,23.0,,llmstats_coding_arena,openrouter
+claude-sonnet-4-6,anthropic,anthropic,,llmstats_coding_arena,16.783656425049973,3.0,15.0,13.8,,llmstats_coding_arena,openrouter
+gemini-3-flash-preview,google,google,,llmstats_coding_arena,16.551827072240204,0.5,3.0,2.75,,llmstats_coding_arena,openrouter
+claude-opus-4-5-20251101,anthropic,anthropic,,llmstats_coding_arena,16.138930805916726,,,,,llmstats_coding_arena,
+glm-5.2,z-ai,zhipu,,llmstats_coding_arena,15.909931054318804,0.966,3.036,2.829,,llmstats_coding_arena,openrouter
+claude-sonnet-5,anthropic,anthropic,,llmstats_coding_arena,15.880404399798945,2.0,10.0,9.2,,llmstats_coding_arena,openrouter
+glm-5,z-ai,zhipu,,llmstats_coding_arena,15.85549088893737,0.6,1.92,1.788,,llmstats_coding_arena,openrouter
+gemini-3-pro-preview,google,google,,llmstats_coding_arena,15.793066946785471,,,,,llmstats_coding_arena,
+gpt-5.2-2025-12-11,openai,openai,,llmstats_coding_arena,15.449542852264946,,,,,llmstats_coding_arena,
+kimi-k2.6,moonshotai,moonshot,,llmstats_coding_arena,15.168999037055462,0.95,4.0,3.6950000000000003,,llmstats_coding_arena,openrouter
+grok-4.5,x-ai,xai,,llmstats_coding_arena,14.98005935727212,2.0,6.0,5.6000000000000005,,llmstats_coding_arena,openrouter
+kimi-k2.5,moonshotai,moonshot,,llmstats_coding_arena,14.621618281823848,0.6,3.0,2.7600000000000002,,llmstats_coding_arena,openrouter
+gpt-5.4-mini,openai,openai,,llmstats_coding_arena,14.614579978595659,0.75,4.5,4.125,,llmstats_coding_arena,openrouter
+claude-sonnet-4-5-20250929,anthropic,anthropic,,llmstats_coding_arena,14.541004502133367,,,,,llmstats_coding_arena,
+gemini-3.6-flash,google,google,,llmstats_coding_arena,14.363805295104692,0.75,3.75,3.45,,llmstats_coding_arena,openrouter
+gpt-5.3-codex,openai,openai,,llmstats_coding_arena,13.739588820181565,1.75,14.0,12.775,,llmstats_coding_arena,openrouter
+gpt-5.5-instant,openai,openai,,llmstats_coding_arena,13.62147730627333,,,,,llmstats_coding_arena,
+deepseek-v4-pro-max,deepseek,deepseek,,llmstats_coding_arena,13.432467381857569,,,,,llmstats_coding_arena,
+gemma-4-31b-it,google,unknown,,llmstats_coding_arena,13.05386125259461,0.09999999999999999,0.33999999999999997,0.316,,llmstats_coding_arena,openrouter
+gpt-5-high-2025-08-07,openai,openai,,llmstats_coding_arena,13.009458889477013,,,,,llmstats_coding_arena,
+qwen3.5-397b-a17b,qwen,alibaba,,llmstats_coding_arena,12.957119734026932,0.5,3.5999999999999996,3.2899999999999996,,llmstats_coding_arena,openrouter
+gpt-5.1-2025-11-13,openai,openai,,llmstats_coding_arena,12.643877822011879,,,,,llmstats_coding_arena,
+gemma-4-26b-a4b-it,google,unknown,,llmstats_coding_arena,12.503189033619305,0.07,0.33999999999999997,0.313,,llmstats_coding_arena,openrouter
+gpt-5.2-codex,openai,openai,,llmstats_coding_arena,12.467581005016134,1.75,14.0,12.775,,llmstats_coding_arena,openrouter
+minimax-m2.7,minimax,minimax,,llmstats_coding_arena,12.440833366142357,0.3,1.2,1.11,,llmstats_coding_arena,openrouter
+qwen3.7-plus,qwen,alibaba,,llmstats_coding_arena,12.34594845629053,0.32,1.28,1.1840000000000002,,llmstats_coding_arena,openrouter
+qwen3.6-plus,qwen,alibaba,,llmstats_coding_arena,12.147221614111563,0.325,1.95,1.7874999999999999,,llmstats_coding_arena,openrouter
+kimi-k2.7-code,moonshotai,moonshot,,llmstats_coding_arena,12.020947211595912,0.67,3.4,3.1270000000000002,,llmstats_coding_arena,openrouter
+gpt-5-mini-2025-08-07,openai,openai,,llmstats_coding_arena,11.902994265690827,,,,,llmstats_coding_arena,
+claude-opus-4-1-20250805,anthropic,anthropic,,llmstats_coding_arena,11.886985033954991,,,,,llmstats_coding_arena,
+gpt-5.6-terra,openai,openai,,llmstats_coding_arena,11.84737020328763,2.0,12.0,11.0,,llmstats_coding_arena,openrouter
+grok-4.20-beta-0309-non-reasoning,xai,xai,,llmstats_coding_arena,11.689937908956633,,,,,llmstats_coding_arena,
+gpt-5.6-luna,openai,openai,,llmstats_coding_arena,11.658601267582625,0.19999999999999998,1.2,1.1,,llmstats_coding_arena,openrouter
+gpt-5.1-medium-2025-11-12,openai,openai,,llmstats_coding_arena,11.579926932380756,,,,,llmstats_coding_arena,
+glm-4.6,z-ai,zhipu,,llmstats_coding_arena,11.439933547984085,0.5,2.0,1.85,,llmstats_coding_arena,openrouter
+deepseek-v4-flash-max,deepseek,deepseek,,llmstats_coding_arena,11.433931436985933,,,,,llmstats_coding_arena,
+gpt-5.1-high-2025-11-12,openai,openai,,llmstats_coding_arena,11.402277458808678,,,,,llmstats_coding_arena,
+qwen3.6-27b,qwen,alibaba,,llmstats_coding_arena,11.35295432976791,0.32,3.1999999999999997,2.912,,llmstats_coding_arena,openrouter
+gpt-5-medium-2025-08-07,openai,openai,,llmstats_coding_arena,11.009209094556178,,,,,llmstats_coding_arena,
+gpt-5.1-thinking-2025-11-12,openai,openai,,llmstats_coding_arena,10.874563371814189,,,,,llmstats_coding_arena,
+muse-spark-1.1,meta,unknown,,llmstats_coding_arena,10.696960423175671,1.25,4.25,3.95,,llmstats_coding_arena,openrouter
+gpt-4.1-mini-2025-04-14,openai,openai,,llmstats_coding_arena,10.680694611189407,,,,,llmstats_coding_arena,
+glm-4.7,z-ai,zhipu,,llmstats_coding_arena,10.644982224187688,0.39999999999999997,1.75,1.615,,llmstats_coding_arena,openrouter
+minimax-m3,minimax,minimax,,llmstats_coding_arena,10.557223881098937,0.3,1.2,1.11,,llmstats_coding_arena,openrouter
+mimo-v2.5-pro,xiaomi,unknown,,llmstats_coding_arena,10.403588475125142,0.435,0.87,0.8265,,llmstats_coding_arena,openrouter
+longcat-flash-chat,unknown,unknown,,llmstats_coding_arena,10.389506421546745,,,,,llmstats_coding_arena,
+deepseek-chat,deepseek,deepseek,,llmstats_coding_arena,10.315920830465226,0.2574,1.0287,0.9515699999999999,,llmstats_coding_arena,openrouter
+minimax-m2.5,minimax,minimax,,llmstats_coding_arena,10.277116305629564,0.27,1.08,0.9990000000000001,,llmstats_coding_arena,openrouter
+grok-3,xai,xai,,llmstats_coding_arena,10.24008775707601,,,,,llmstats_coding_arena,
+gemini-2.5-pro,google,google,,llmstats_coding_arena,10.179064669547907,1.25,10.0,9.125,,llmstats_coding_arena,openrouter
+kimi-k2-0905,moonshotai,moonshot,,llmstats_coding_arena,10.032850076293528,0.6,2.5,2.31,,llmstats_coding_arena,openrouter
+minimax-m2,minimax,minimax,,llmstats_coding_arena,10.014032118475848,0.255,1.02,0.9435,,llmstats_coding_arena,openrouter
+gemini-3.1-flash-lite-preview,google,google,,llmstats_coding_arena,9.769404055933721,0.25,1.5,1.375,,llmstats_coding_arena,openrouter
+gpt-5.1-instant-2025-11-12,openai,openai,,llmstats_coding_arena,9.698719645058535,,,,,llmstats_coding_arena,
+claude-haiku-4-5-20251001,anthropic,anthropic,,llmstats_coding_arena,9.635048750157969,,,,,llmstats_coding_arena,
+grok-4.3,x-ai,xai,,llmstats_coding_arena,9.573797108291599,1.25,2.5,2.375,,llmstats_coding_arena,openrouter
+kimi-k2-thinking-0905,moonshot,moonshot,,llmstats_coding_arena,9.405460251881149,,,,,llmstats_coding_arena,
+gemini-2.5-flash,google,google,,llmstats_coding_arena,9.326929534170635,0.3,2.5,2.28,,llmstats_coding_arena,openrouter
+claude-opus-4-20250514,anthropic,anthropic,,llmstats_coding_arena,9.319002285950178,,,,,llmstats_coding_arena,
+gpt-5.4-nano,openai,openai,,llmstats_coding_arena,9.023836950468944,0.19999999999999998,1.25,1.145,,llmstats_coding_arena,openrouter
+gpt-5-2025-08-07,openai,openai,,llmstats_coding_arena,8.859438859762507,,,,,llmstats_coding_arena,
+mistral-large-latest,mistral,mistral,,llmstats_coding_arena,8.846576283156072,,,,,llmstats_coding_arena,
+claude-sonnet-4-20250514,anthropic,anthropic,,llmstats_coding_arena,8.81620531995036,,,,,llmstats_coding_arena,
+seed-2.0-pro,unknown,unknown,,llmstats_coding_arena,8.725576337764117,,,,,llmstats_coding_arena,
+minimax-m2.1,minimax,minimax,,llmstats_coding_arena,8.667209438861628,0.3,1.2,1.11,,llmstats_coding_arena,openrouter
+grok-4-fast,xai,xai,,llmstats_coding_arena,8.653529142037826,,,,,llmstats_coding_arena,
+gpt-4.1-2025-04-14,openai,openai,,llmstats_coding_arena,8.628633092852036,,,,,llmstats_coding_arena,
+deepseek-v3.2-speciale,deepseek,deepseek,,llmstats_coding_arena,8.323229651422015,,,,,llmstats_coding_arena,
+gpt-oss-120b-high,openai,openai,,llmstats_coding_arena,8.109236851446038,,,,,llmstats_coding_arena,
+qwen3.5-27b,qwen,alibaba,,llmstats_coding_arena,7.996397921841527,0.195,1.56,1.4235000000000002,,llmstats_coding_arena,openrouter
+mimo-v2-flash,unknown,unknown,,llmstats_coding_arena,7.934531639502582,,,,,llmstats_coding_arena,
+qwen3.5-122b-a10b,qwen,alibaba,,llmstats_coding_arena,7.934033212866671,0.26,2.08,1.8980000000000001,,llmstats_coding_arena,openrouter
+grok-4.20-beta-0309-reasoning,xai,xai,,llmstats_coding_arena,7.915527140617944,,,,,llmstats_coding_arena,
+longcat-flash-thinking,unknown,unknown,,llmstats_coding_arena,7.906704770249611,,,,,llmstats_coding_arena,
+qwen3-max,qwen,alibaba,,llmstats_coding_arena,7.698998256875471,0.78,3.9,3.5879999999999996,,llmstats_coding_arena,openrouter
+step-3.5-flash,stepfun,unknown,,llmstats_coding_arena,7.618037306571099,0.09999999999999999,0.3,0.28,,llmstats_coding_arena,openrouter
+glm-4.7-flash,z-ai,zhipu,,llmstats_coding_arena,7.587818382860923,0.06,0.39999999999999997,0.366,,llmstats_coding_arena,openrouter
+longcat-flash-lite,unknown,unknown,,llmstats_coding_arena,7.555726171380875,,,,,llmstats_coding_arena,
+grok-4-fast-non-reasoning,xai,xai,,llmstats_coding_arena,7.555462771578578,,,,,llmstats_coding_arena,
+deepseek-v3.2-exp,deepseek,deepseek,,llmstats_coding_arena,7.496909161537823,0.27,0.41,0.396,,llmstats_coding_arena,openrouter
+gpt-5.3-chat-latest,openai,openai,,llmstats_coding_arena,7.476662065070269,,,,,llmstats_coding_arena,
+gpt-4.1-nano-2025-04-14,openai,openai,,llmstats_coding_arena,7.469122682568612,,,,,llmstats_coding_arena,
+glm-4.5,z-ai,zhipu,,llmstats_coding_arena,7.440740437726144,0.6,2.2,2.04,,llmstats_coding_arena,openrouter
+grok-4-fast-reasoning,xai,xai,,llmstats_coding_arena,7.295772109780937,,,,,llmstats_coding_arena,
+gpt-5.1-codex,openai,openai,,llmstats_coding_arena,7.293116054430141,1.25,10.0,9.125,,llmstats_coding_arena,openrouter
+qwen3-vl-235b-a22b-instruct,qwen,alibaba,,llmstats_coding_arena,7.2461784217923535,0.21,1.9,1.7309999999999999,,llmstats_coding_arena,openrouter
+grok-4-1-fast-non-reasoning,xai,xai,,llmstats_coding_arena,7.231088577882476,,,,,llmstats_coding_arena,
+gpt-5.1-codex-high,openai,openai,,llmstats_coding_arena,7.214834984224612,,,,,llmstats_coding_arena,
+qwen3-vl-4b-thinking,alibaba,alibaba,,llmstats_coding_arena,6.828550716942118,,,,,llmstats_coding_arena,
+gpt-5-nano-2025-08-07,openai,openai,,llmstats_coding_arena,6.626106678754523,,,,,llmstats_coding_arena,
+grok-code-fast-1,xai,xai,,llmstats_coding_arena,6.618743522562324,,,,,llmstats_coding_arena,
+grok-4.20-multi-agent-beta-0309,xai,xai,,llmstats_coding_arena,6.60217168185755,,,,,llmstats_coding_arena,
+grok-4-1-fast-reasoning,xai,xai,,llmstats_coding_arena,6.47778855102077,,,,,llmstats_coding_arena,
+mimo-v2.5,xiaomi,unknown,,llmstats_coding_arena,6.386719549285448,0.14,0.28,0.26600000000000007,,llmstats_coding_arena,openrouter
+claude-3-7-sonnet-20250219,anthropic,anthropic,,llmstats_coding_arena,6.3223750265623,,,,,llmstats_coding_arena,
+gemini-3.5-flash-lite,google,google,,llmstats_coding_arena,5.942108293638552,0.3,2.5,2.28,,llmstats_coding_arena,openrouter
+mistral-medium-3-5,mistralai,mistral,,llmstats_coding_arena,5.886723131344628,1.5,7.5,6.9,,llmstats_coding_arena,openrouter
+qwen3-coder,qwen,alibaba,,llmstats_coding_arena,5.850447901227886,0.3,1.0,0.93,,llmstats_coding_arena,openrouter
+mercury-2,inception,unknown,,llmstats_coding_arena,5.642506019733277,0.25,0.75,0.7000000000000001,,llmstats_coding_arena,openrouter
+mistral-small-latest,mistral,mistral,,llmstats_coding_arena,5.615553113155934,,,,,llmstats_coding_arena,
+deepseek-v3.2,deepseek,deepseek,,llmstats_coding_arena,5.503518870450914,0.26,0.38,0.36800000000000005,,llmstats_coding_arena,openrouter
+qwen3-vl-235b-a22b-thinking,qwen,alibaba,,llmstats_coding_arena,5.386387898623936,0.39999999999999997,4.0,3.64,,llmstats_coding_arena,openrouter
+gpt-oss-20b,openai,openai,,llmstats_coding_arena,5.336572712274487,0.03,0.13,0.12000000000000001,,llmstats_coding_arena,openrouter
+deepseek-v3-0324,deepseek,deepseek,,llmstats_coding_arena,5.303117989410824,,,,,llmstats_coding_arena,
+longcat-flash-thinking-2601,unknown,unknown,,llmstats_coding_arena,5.287089602682253,,,,,llmstats_coding_arena,
+qwen3-vl-8b-thinking,qwen,alibaba,,llmstats_coding_arena,5.244995444340149,0.18,2.0999999999999996,1.9079999999999997,,llmstats_coding_arena,openrouter
+gpt-4o-2024-05-13,openai,openai,,llmstats_coding_arena,5.116970438347848,5.0,15.0,14.0,,llmstats_coding_arena,openrouter
+grok-4,xai,xai,,llmstats_coding_arena,4.871543652058763,,,,,llmstats_coding_arena,
+qwen3.5-35b-a3b,qwen,alibaba,,llmstats_coding_arena,4.804780530425973,0.25,1.25,1.15,,llmstats_coding_arena,openrouter
+gpt-4o-2024-08-06,openai,openai,,llmstats_coding_arena,4.669148450942061,2.5,10.0,9.25,,llmstats_coding_arena,openrouter
+gpt-oss-120b,openai,openai,,llmstats_coding_arena,4.555512488937237,0.037,0.16999999999999998,0.1567,,llmstats_coding_arena,openrouter
+deepseek-r1-0528,deepseek,deepseek,,llmstats_coding_arena,4.395672403854758,0.5,2.1500000000000004,1.9850000000000003,,llmstats_coding_arena,openrouter
+qwen3-vl-4b-instruct,alibaba,alibaba,,llmstats_coding_arena,4.334840062398333,,,,,llmstats_coding_arena,
+qwen3-30b-a3b,qwen,alibaba,,llmstats_coding_arena,4.260099789609112,0.12,0.5,0.462,,llmstats_coding_arena,openrouter
+nemotron-3-nano-30b-a3b,nvidia,unknown,,llmstats_coding_arena,4.2460329223466005,0.049999999999999996,0.19999999999999998,0.185,,llmstats_coding_arena,openrouter
+qwen3-32b,qwen,alibaba,,llmstats_coding_arena,4.099609307589093,0.08,0.28,0.26000000000000006,,llmstats_coding_arena,openrouter
+deepseek-reasoner,deepseek,deepseek,,llmstats_coding_arena,3.9316131474548572,,,,,llmstats_coding_arena,
+gpt-4-turbo-2024-04-09,openai,openai,,llmstats_coding_arena,3.9100344278377475,,,,,llmstats_coding_arena,
+qwen3-235b-a22b-thinking-2507,qwen,alibaba,,llmstats_coding_arena,3.5841952165587663,0.22999999999999998,2.3,2.093,,llmstats_coding_arena,openrouter
+chatgpt-4o-latest,openai,openai,,llmstats_coding_arena,3.4581820799441285,,,,,llmstats_coding_arena,
+grok-3-mini,xai,xai,,llmstats_coding_arena,3.4142464430422224,,,,,llmstats_coding_arena,
+gpt-3.5-turbo-0125,openai,openai,,llmstats_coding_arena,2.666784460998026,,,,,llmstats_coding_arena,
+gpt-oss-20b-high,openai,openai,,llmstats_coding_arena,2.2996650554831546,,,,,llmstats_coding_arena,
+mimo-v2-pro,unknown,unknown,,llmstats_coding_arena,2.1527613611061898,,,,,llmstats_coding_arena,
+gpt-5.1-codex-mini,openai,openai,,llmstats_coding_arena,2.1048269059972786,0.25,2.0,1.825,,llmstats_coding_arena,openrouter
+qwen3-vl-8b-instruct,qwen,alibaba,,llmstats_coding_arena,1.9981518669342544,0.117,0.45499999999999996,0.42119999999999996,,llmstats_coding_arena,openrouter
+deepseek-v3.1,deepseek,deepseek,,llmstats_coding_arena,1.955609005540346,,,,,llmstats_coding_arena,
+mimo-v2-omni,unknown,unknown,,llmstats_coding_arena,1.9106710522845218,,,,,llmstats_coding_arena,
+qwen3-235b-a22b-instruct-2507,alibaba,alibaba,,llmstats_coding_arena,1.4745488221560268,,,,,llmstats_coding_arena,
+ernie-4.5,unknown,unknown,,llmstats_coding_arena,1.2436790095858303,,,,,llmstats_coding_arena,
+hermes-3-70b,unknown,unknown,,llmstats_coding_arena,0.7079259107046558,,,,,llmstats_coding_arena,
+qwen3-coder-480b-a35b-instruct,alibaba,alibaba,,llmstats_coding_arena,0.4634845906399259,,,,,llmstats_coding_arena,
+qwen3-vl-30b-a3b-instruct,qwen,alibaba,,llmstats_coding_arena,-0.10148022056415185,0.13,0.52,0.48100000000000004,,llmstats_coding_arena,openrouter
+glm-4.5v,z-ai,zhipu,,llmstats_coding_arena,-0.44669202120935925,0.6,1.7999999999999998,1.68,,llmstats_coding_arena,openrouter
+nemotron-3-super-120b-a12b,nvidia,unknown,,llmstats_coding_arena,-0.6299328126732069,0.08499999999999999,0.39999999999999997,0.3685,,llmstats_coding_arena,openrouter
+k-exaone-236b-a23b,unknown,unknown,,llmstats_coding_arena,-0.6469805284990281,,,,,llmstats_coding_arena,
+qwen3-vl-30b-a3b-thinking,qwen,alibaba,,llmstats_coding_arena,-0.8899551054572865,0.19999999999999998,2.4,2.18,,llmstats_coding_arena,openrouter
+granite-3.3-8b-instruct,unknown,unknown,,llmstats_coding_arena,-1.8341621163619233,,,,,llmstats_coding_arena,
+kimi-k2-instruct,moonshot,moonshot,,llmstats_coding_arena,-8.817511812791135,,,,,llmstats_coding_arena,
+claude-opus-5,anthropic,anthropic,,llmstats_index_code,42.71,5.0,25.0,23.0,,llmstats_index_code,openrouter
+deepseek-v4-flash-0731,deepseek,deepseek,,llmstats_index_code,36.42,0.0658,0.1316,0.12502,,llmstats_index_code,openrouter
+gemini-3.1-pro-preview,google,google,,llmstats_index_code,33.09,2.0,12.0,11.0,,llmstats_index_code,openrouter
+gpt-5.6-sol,openai,openai,,llmstats_index_code,50.63,2.0,10.0,9.2,,llmstats_index_code,openrouter
+claude-opus-4-6,anthropic,anthropic,,llmstats_index_code,34.83,5.0,25.0,23.0,,llmstats_index_code,openrouter
+gpt-5.5,openai,openai,,llmstats_index_code,41.15,5.0,30.0,27.5,,llmstats_index_code,openrouter
+claude-fable-5,anthropic,anthropic,,llmstats_index_code,48.78,10.0,50.0,46.0,,llmstats_index_code,openrouter
+claude-opus-4-7,anthropic,anthropic,,llmstats_index_code,39.13,5.0,25.0,23.0,,llmstats_index_code,openrouter
+kimi-k3,moonshotai,moonshot,,llmstats_index_code,45.9,3.0,15.0,13.8,,llmstats_index_code,openrouter
+gpt-5.4,openai,openai,,llmstats_index_code,34.02,2.5,15.0,13.75,,llmstats_index_code,openrouter
+glm-5.1,z-ai,zhipu,,llmstats_index_code,33.3,0.966,3.036,2.829,,llmstats_index_code,openrouter
+gemini-3.5-flash,google,google,,llmstats_index_code,34.06,1.5,9.0,8.25,,llmstats_index_code,openrouter
+qwen3.7-max,qwen,alibaba,,llmstats_index_code,38.55,1.475,4.425,4.13,,llmstats_index_code,openrouter
+claude-opus-4-8,anthropic,anthropic,,llmstats_index_code,43.83,5.0,25.0,23.0,,llmstats_index_code,openrouter
+claude-sonnet-4-6,anthropic,anthropic,,llmstats_index_code,27.67,3.0,15.0,13.8,,llmstats_index_code,openrouter
+gemini-3-flash-preview,google,google,,llmstats_index_code,22.9,0.5,3.0,2.75,,llmstats_index_code,openrouter
+claude-opus-4-5-20251101,anthropic,anthropic,,llmstats_index_code,29.53,,,,,llmstats_index_code,
+glm-5.2,z-ai,zhipu,,llmstats_index_code,38.35,0.966,3.036,2.829,,llmstats_index_code,openrouter
+claude-sonnet-5,anthropic,anthropic,,llmstats_index_code,40.03,2.0,10.0,9.2,,llmstats_index_code,openrouter
+glm-5,z-ai,zhipu,,llmstats_index_code,27.16,0.6,1.92,1.788,,llmstats_index_code,openrouter
+gemini-3-pro-preview,google,google,,llmstats_index_code,24.81,,,,,llmstats_index_code,
+gpt-5.2-2025-12-11,openai,openai,,llmstats_index_code,24.79,,,,,llmstats_index_code,
+kimi-k2.6,moonshotai,moonshot,,llmstats_index_code,35.62,0.95,4.0,3.6950000000000003,,llmstats_index_code,openrouter
+grok-4.5,x-ai,xai,,llmstats_index_code,39.02,2.0,6.0,5.6000000000000005,,llmstats_index_code,openrouter
+kimi-k2.5,moonshotai,moonshot,,llmstats_index_code,26.49,0.6,3.0,2.7600000000000002,,llmstats_index_code,openrouter
+gpt-5.4-mini,openai,openai,,llmstats_index_code,24.29,0.75,4.5,4.125,,llmstats_index_code,openrouter
+claude-sonnet-4-5-20250929,anthropic,anthropic,,llmstats_index_code,21.61,,,,,llmstats_index_code,
+gemini-3.6-flash,google,google,,llmstats_index_code,32.56,0.75,3.75,3.45,,llmstats_index_code,openrouter
+gpt-5.3-codex,openai,openai,,llmstats_index_code,32.01,1.75,14.0,12.775,,llmstats_index_code,openrouter
+deepseek-v4-pro-max,deepseek,deepseek,,llmstats_index_code,34.01,,,,,llmstats_index_code,
+qwen3.5-397b-a17b,qwen,alibaba,,llmstats_index_code,23.43,0.5,3.5999999999999996,3.2899999999999996,,llmstats_index_code,openrouter
+gpt-5.1-2025-11-13,openai,openai,,llmstats_index_code,20.63,,,,,llmstats_index_code,
+gpt-5.2-codex,openai,openai,,llmstats_index_code,27.55,1.75,14.0,12.775,,llmstats_index_code,openrouter
+minimax-m2.7,minimax,minimax,,llmstats_index_code,30.12,0.3,1.2,1.11,,llmstats_index_code,openrouter
+qwen3.7-plus,qwen,alibaba,,llmstats_index_code,32.69,0.32,1.28,1.1840000000000002,,llmstats_index_code,openrouter
+qwen3.6-plus,qwen,alibaba,,llmstats_index_code,29.63,0.325,1.95,1.7874999999999999,,llmstats_index_code,openrouter
+kimi-k2.7-code,moonshotai,moonshot,,llmstats_index_code,32.44,0.67,3.4,3.1270000000000002,,llmstats_index_code,openrouter
+claude-opus-4-1-20250805,anthropic,anthropic,,llmstats_index_code,21.6,,,,,llmstats_index_code,
+gpt-5.6-terra,openai,openai,,llmstats_index_code,46.36,2.0,12.0,11.0,,llmstats_index_code,openrouter
+gpt-5.6-luna,openai,openai,,llmstats_index_code,39.93,0.19999999999999998,1.2,1.1,,llmstats_index_code,openrouter
+glm-4.6,z-ai,zhipu,,llmstats_index_code,14.9,0.5,2.0,1.85,,llmstats_index_code,openrouter
+deepseek-v4-flash-max,deepseek,deepseek,,llmstats_index_code,30.07,,,,,llmstats_index_code,
+qwen3.6-27b,qwen,alibaba,,llmstats_index_code,27.35,0.32,3.1999999999999997,2.912,,llmstats_index_code,openrouter
+gpt-5.1-thinking-2025-11-12,openai,openai,,llmstats_index_code,20.98,,,,,llmstats_index_code,
+muse-spark-1.1,meta,unknown,,llmstats_index_code,37.76,1.25,4.25,3.95,,llmstats_index_code,openrouter
+gpt-4.1-mini-2025-04-14,openai,openai,,llmstats_index_code,-2.88,,,,,llmstats_index_code,
+glm-4.7,z-ai,zhipu,,llmstats_index_code,17.97,0.39999999999999997,1.75,1.615,,llmstats_index_code,openrouter
+minimax-m3,minimax,minimax,,llmstats_index_code,34.6,0.3,1.2,1.11,,llmstats_index_code,openrouter
+mimo-v2.5-pro,xiaomi,unknown,,llmstats_index_code,32.78,0.435,0.87,0.8265,,llmstats_index_code,openrouter
+longcat-flash-chat,unknown,unknown,,llmstats_index_code,12.46,,,,,llmstats_index_code,
+minimax-m2.5,minimax,minimax,,llmstats_index_code,28.35,0.27,1.08,0.9990000000000001,,llmstats_index_code,openrouter
+grok-3,xai,xai,,llmstats_index_code,17.61,,,,,llmstats_index_code,
+gemini-2.5-pro,google,google,,llmstats_index_code,12.88,1.25,10.0,9.125,,llmstats_index_code,openrouter
+kimi-k2-0905,moonshotai,moonshot,,llmstats_index_code,19.53,0.6,2.5,2.31,,llmstats_index_code,openrouter
+minimax-m2,minimax,minimax,,llmstats_index_code,18.75,0.255,1.02,0.9435,,llmstats_index_code,openrouter
+gpt-5.1-instant-2025-11-12,openai,openai,,llmstats_index_code,20.81,,,,,llmstats_index_code,
+claude-haiku-4-5-20251001,anthropic,anthropic,,llmstats_index_code,19.56,,,,,llmstats_index_code,
+kimi-k2-thinking-0905,moonshot,moonshot,,llmstats_index_code,21.72,,,,,llmstats_index_code,
+gemini-2.5-flash,google,google,,llmstats_index_code,8.46,0.3,2.5,2.28,,llmstats_index_code,openrouter
+claude-opus-4-20250514,anthropic,anthropic,,llmstats_index_code,17.55,,,,,llmstats_index_code,
+gpt-5.4-nano,openai,openai,,llmstats_index_code,17.44,0.19999999999999998,1.25,1.145,,llmstats_index_code,openrouter
+gpt-5-2025-08-07,openai,openai,,llmstats_index_code,26.72,,,,,llmstats_index_code,
+mistral-large-latest,mistral,mistral,,llmstats_index_code,1.56,,,,,llmstats_index_code,
+claude-sonnet-4-20250514,anthropic,anthropic,,llmstats_index_code,16.77,,,,,llmstats_index_code,
+seed-2.0-pro,unknown,unknown,,llmstats_index_code,21.49,,,,,llmstats_index_code,
+minimax-m2.1,minimax,minimax,,llmstats_index_code,22.38,0.3,1.2,1.11,,llmstats_index_code,openrouter
+grok-4-fast,xai,xai,,llmstats_index_code,18.16,,,,,llmstats_index_code,
+gpt-4.1-2025-04-14,openai,openai,,llmstats_index_code,5.27,,,,,llmstats_index_code,
+deepseek-v3.2-speciale,deepseek,deepseek,,llmstats_index_code,18.67,,,,,llmstats_index_code,
+qwen3.5-27b,qwen,alibaba,,llmstats_index_code,17.18,0.195,1.56,1.4235000000000002,,llmstats_index_code,openrouter
+mimo-v2-flash,unknown,unknown,,llmstats_index_code,17.85,,,,,llmstats_index_code,
+qwen3.5-122b-a10b,qwen,alibaba,,llmstats_index_code,20.72,0.26,2.08,1.8980000000000001,,llmstats_index_code,openrouter
+longcat-flash-thinking,unknown,unknown,,llmstats_index_code,13.99,,,,,llmstats_index_code,
+qwen3-max,qwen,alibaba,,llmstats_index_code,11.38,0.78,3.9,3.5879999999999996,,llmstats_index_code,openrouter
+step-3.5-flash,stepfun,unknown,,llmstats_index_code,20.81,0.09999999999999999,0.3,0.28,,llmstats_index_code,openrouter
+glm-4.7-flash,z-ai,zhipu,,llmstats_index_code,4.1,0.06,0.39999999999999997,0.366,,llmstats_index_code,openrouter
+longcat-flash-lite,unknown,unknown,,llmstats_index_code,7.48,,,,,llmstats_index_code,
+deepseek-v3.2-exp,deepseek,deepseek,,llmstats_index_code,17.59,0.27,0.41,0.396,,llmstats_index_code,openrouter
+gpt-4.1-nano-2025-04-14,openai,openai,,llmstats_index_code,-11.59,,,,,llmstats_index_code,
+glm-4.5,z-ai,zhipu,,llmstats_index_code,16.23,0.6,2.2,2.04,,llmstats_index_code,openrouter
+gpt-5.1-codex,openai,openai,,llmstats_index_code,21.4,1.25,10.0,9.125,,llmstats_index_code,openrouter
+grok-code-fast-1,xai,xai,,llmstats_index_code,13.0,,,,,llmstats_index_code,
+mimo-v2.5,xiaomi,unknown,,llmstats_index_code,29.19,0.14,0.28,0.26600000000000007,,llmstats_index_code,openrouter
+claude-3-7-sonnet-20250219,anthropic,anthropic,,llmstats_index_code,13.73,,,,,llmstats_index_code,
+gemini-3.5-flash-lite,google,google,,llmstats_index_code,18.8,0.3,2.5,2.28,,llmstats_index_code,openrouter
+mistral-medium-3-5,mistralai,mistral,,llmstats_index_code,23.22,1.5,7.5,6.9,,llmstats_index_code,openrouter
+mercury-2,inception,unknown,,llmstats_index_code,13.31,0.25,0.75,0.7000000000000001,,llmstats_index_code,openrouter
+mistral-small-latest,mistral,mistral,,llmstats_index_code,10.74,,,,,llmstats_index_code,
+deepseek-v3.2,deepseek,deepseek,,llmstats_index_code,23.33,0.26,0.38,0.36800000000000005,,llmstats_index_code,openrouter
+deepseek-v3-0324,deepseek,deepseek,,llmstats_index_code,4.02,,,,,llmstats_index_code,
+longcat-flash-thinking-2601,unknown,unknown,,llmstats_index_code,18.88,,,,,llmstats_index_code,
+gpt-4o-2024-05-13,openai,openai,,llmstats_index_code,11.85,5.0,15.0,14.0,,llmstats_index_code,openrouter
+grok-4,xai,xai,,llmstats_index_code,17.32,,,,,llmstats_index_code,
+qwen3.5-35b-a3b,qwen,alibaba,,llmstats_index_code,11.86,0.25,1.25,1.15,,llmstats_index_code,openrouter
+gpt-4o-2024-08-06,openai,openai,,llmstats_index_code,-0.2,2.5,10.0,9.25,,llmstats_index_code,openrouter
+deepseek-r1-0528,deepseek,deepseek,,llmstats_index_code,8.46,0.5,2.1500000000000004,1.9850000000000003,,llmstats_index_code,openrouter
+qwen3-30b-a3b,qwen,alibaba,,llmstats_index_code,9.88,0.12,0.5,0.462,,llmstats_index_code,openrouter
+nemotron-3-nano-30b-a3b,nvidia,unknown,,llmstats_index_code,0.93,0.049999999999999996,0.19999999999999998,0.185,,llmstats_index_code,openrouter
+qwen3-32b,qwen,alibaba,,llmstats_index_code,8.97,0.08,0.28,0.26000000000000006,,llmstats_index_code,openrouter
+deepseek-reasoner,deepseek,deepseek,,llmstats_index_code,23.22,,,,,llmstats_index_code,
+gpt-4-turbo-2024-04-09,openai,openai,,llmstats_index_code,7.35,,,,,llmstats_index_code,
+grok-3-mini,xai,xai,,llmstats_index_code,18.71,,,,,llmstats_index_code,
+gpt-3.5-turbo-0125,openai,openai,,llmstats_index_code,-4.42,,,,,llmstats_index_code,
+mimo-v2-pro,unknown,unknown,,llmstats_index_code,26.84,,,,,llmstats_index_code,
+deepseek-v3.1,deepseek,deepseek,,llmstats_index_code,12.6,,,,,llmstats_index_code,
+mimo-v2-omni,unknown,unknown,,llmstats_index_code,21.08,,,,,llmstats_index_code,
+qwen3-235b-a22b-instruct-2507,alibaba,alibaba,,llmstats_index_code,4.33,,,,,llmstats_index_code,
+qwen3-coder-480b-a35b-instruct,alibaba,alibaba,,llmstats_index_code,12.43,,,,,llmstats_index_code,
+nemotron-3-super-120b-a12b,nvidia,unknown,,llmstats_index_code,13.02,0.08499999999999999,0.39999999999999997,0.3685,,llmstats_index_code,openrouter
+claude-mythos-preview,anthropic,anthropic,,llmstats_index_code,46.63,,,,,llmstats_index_code,
+qwen3.8-max,qwen,alibaba,,llmstats_index_code,42.07,2.0,6.0,5.6000000000000005,,llmstats_index_code,openrouter
+hy3,tencent,unknown,,llmstats_index_code,35.31,0.13199999999999998,0.5279999999999999,0.48839999999999995,,llmstats_index_code,openrouter
+inkling-small,thinkingmachines,unknown,,llmstats_index_code,31.28,0.44999999999999996,1.2,1.125,,llmstats_index_code,openrouter
+muse-spark,unknown,unknown,,llmstats_index_code,24.61,,,,,llmstats_index_code,
+qwen3.8-27b,qwen,alibaba,,llmstats_index_code,35.11,0.39999999999999997,3.0,2.74,,llmstats_index_code,openrouter
+solar-pro4,upstage,openai,,llmstats_index_code,22.17,0.03,0.12,0.111,,llmstats_index_code,openrouter
+grok-4-heavy,xai,xai,,llmstats_index_code,17.72,,,,,llmstats_index_code,
+deepseek-v4-flash-0423,deepseek,deepseek,,llmstats_index_code,27.93,,,,,llmstats_index_code,
+nemotron-3-ultra-550b-a55b,nvidia,unknown,,llmstats_index_code,22.21,0.6,3.5999999999999996,3.3,,llmstats_index_code,openrouter
+gemini-2.5-pro-preview-06-05,google,google,,llmstats_index_code,16.74,,,,,llmstats_index_code,
+qwen3.6-35b-a3b,qwen,alibaba,,llmstats_index_code,20.96,0.14,1.0,0.914,,llmstats_index_code,openrouter
+seed-2.0-lite,bytedance-seed,unknown,,llmstats_index_code,17.64,0.25,2.0,1.825,,llmstats_index_code,openrouter
+mai-code-1-flash,unknown,unknown,,llmstats_index_code,20.6,,,,,llmstats_index_code,
+mai-thinking-1,unknown,unknown,,llmstats_index_code,20.49,,,,,llmstats_index_code,
+muse-glimmer-30b,meta,unknown,,llmstats_index_code,23.87,0.35,1.5,1.385,,llmstats_index_code,openrouter
+o3-2025-04-16,openai,openai,,llmstats_index_code,14.98,,,,,llmstats_index_code,
+nova-2-pro,unknown,unknown,,llmstats_index_code,19.43,,,,,llmstats_index_code,
+o4-mini,openai,openai,,llmstats_index_code,11.99,1.1,4.4,4.07,,llmstats_index_code,openrouter
+nova-2-lite,unknown,unknown,,llmstats_index_code,12.98,,,,,llmstats_index_code,
+sarvam-105b,unknown,unknown,,llmstats_index_code,-0.98,,,,,llmstats_index_code,
+o1-2024-12-17,openai,openai,,llmstats_index_code,4.98,,,,,llmstats_index_code,
+o3-mini,openai,openai,,llmstats_index_code,5.3,1.1,4.4,4.07,,llmstats_index_code,openrouter
+llama-3.1-nemotron-ultra-253b-v1,meta,meta,,llmstats_index_code,12.45,,,,,llmstats_index_code,
+nemotron-3.5-lightning-30b-a3b,unknown,unknown,,llmstats_index_code,9.06,,,,,llmstats_index_code,
+kimi-k2-instruct-0905,moonshot,moonshot,,llmstats_index_code,9.78,,,,,llmstats_index_code,
+glm-4.5-air,z-ai,zhipu,,llmstats_index_code,11.74,0.13,0.85,0.778,,llmstats_index_code,openrouter
+deepseek-r1-zero,deepseek,deepseek,,llmstats_index_code,4.34,,,,,llmstats_index_code,
+o1-preview,openai,openai,,llmstats_index_code,-2.56,,,,,llmstats_index_code,
+qwen3-next-80b-a3b-instruct,qwen,alibaba,,llmstats_index_code,2.01,0.09999999999999999,1.1,1.0,,llmstats_index_code,openrouter
+ministral-14b-latest,unknown,unknown,,llmstats_index_code,11.16,,,,,llmstats_index_code,
+magistral-medium,unknown,unknown,,llmstats_index_code,3.65,,,,,llmstats_index_code,
+minimax-m1-80k,minimax,minimax,,llmstats_index_code,9.71,,,,,llmstats_index_code,
+llama-4-maverick,meta-llama,meta,,llmstats_index_code,3.08,0.19999999999999998,0.7999999999999999,0.74,,llmstats_index_code,openrouter
+gpt-4.5,openai,openai,,llmstats_index_code,6.18,,,,,llmstats_index_code,
+minimax-m1-40k,minimax,minimax,,llmstats_index_code,8.25,,,,,llmstats_index_code,
+phi-4-reasoning-plus,unknown,unknown,,llmstats_index_code,5.7,,,,,llmstats_index_code,
+magistral-small-2506,unknown,unknown,,llmstats_index_code,5.25,,,,,llmstats_index_code,
+claude-3-5-sonnet-20241022,anthropic,anthropic,,llmstats_index_code,11.6,,,,,llmstats_index_code,
+ministral-8b-latest,unknown,unknown,,llmstats_index_code,9.02,,,,,llmstats_index_code,
+sarvam-30b,unknown,unknown,,llmstats_index_code,6.34,,,,,llmstats_index_code,
+phi-4-reasoning,unknown,unknown,,llmstats_index_code,6.43,,,,,llmstats_index_code,
+deepseek-r1-distill-llama-70b,deepseek,deepseek,,llmstats_index_code,8.6,0.7999999999999999,0.7999999999999999,0.7999999999999999,,llmstats_index_code,openrouter
+qwq-32b,unknown,unknown,,llmstats_index_code,10.31,,,,,llmstats_index_code,
+qwq-32b-preview,unknown,unknown,,llmstats_index_code,4.49,,,,,llmstats_index_code,
+gemini-2.5-flash-lite,google,google,,llmstats_index_code,-2.44,0.09999999999999999,0.39999999999999997,0.37,,llmstats_index_code,openrouter
+nvidia-nemotron-nano-9b-v2,unknown,unknown,,llmstats_index_code,14.47,,,,,llmstats_index_code,
+deepseek-r1-distill-qwen-32b,deepseek,deepseek,,llmstats_index_code,8.17,,,,,llmstats_index_code,
+gemini-2.0-flash,google,google,,llmstats_index_code,1.73,,,,,llmstats_index_code,
+o1-mini,openai,openai,,llmstats_index_code,14.48,,,,,llmstats_index_code,
+claude-3-5-sonnet-20240620,anthropic,anthropic,,llmstats_index_code,13.07,,,,,llmstats_index_code,
+deepseek-r1-distill-qwen-14b,deepseek,deepseek,,llmstats_index_code,5.55,,,,,llmstats_index_code,
+deepseek-v3,deepseek,deepseek,,llmstats_index_code,6.52,,,,,llmstats_index_code,
+gemini-1.5-pro,google,google,,llmstats_index_code,4.45,,,,,llmstats_index_code,
+llama-4-scout,meta-llama,meta,,llmstats_index_code,0.46,0.09999999999999999,0.3,0.28,,llmstats_index_code,openrouter
+phi-4,microsoft,unknown,,llmstats_index_code,3.52,0.07,0.14,0.13300000000000003,,llmstats_index_code,openrouter
+grok-2,xai,xai,,llmstats_index_code,9.28,,,,,llmstats_index_code,
+ministral-3b-latest,unknown,unknown,,llmstats_index_code,6.87,,,,,llmstats_index_code,
+gemini-1.5-flash,google,google,,llmstats_index_code,-0.27,,,,,llmstats_index_code,
+grok-2-mini,xai,xai,,llmstats_index_code,5.99,,,,,llmstats_index_code,
+llama-3.1-405b-instruct,meta,meta,,llmstats_index_code,11.61,,,,,llmstats_index_code,
+llama-3.3-70b-instruct,meta-llama,meta,,llmstats_index_code,9.39,0.09999999999999999,0.32,0.29800000000000004,,llmstats_index_code,openrouter
+claude-3-opus-20240229,anthropic,anthropic,,llmstats_index_code,5.23,,,,,llmstats_index_code,
+qwen-2.5-32b-instruct,alibaba,alibaba,,llmstats_index_code,9.5,,,,,llmstats_index_code,
+deepseek-r1-distill-qwen-7b,deepseek,deepseek,,llmstats_index_code,2.1,,,,,llmstats_index_code,
+deepseek-r1-distill-llama-8b,deepseek,deepseek,,llmstats_index_code,2.59,,,,,llmstats_index_code,
+qwen-2.5-72b-instruct,qwen,alibaba,,llmstats_index_code,9.25,0.36,0.39999999999999997,0.39599999999999996,,llmstats_index_code,openrouter
+kimi-k2-base,moonshot,moonshot,,llmstats_index_code,10.69,,,,,llmstats_index_code,
+qwen3-235b-a22b,qwen,alibaba,,llmstats_index_code,12.33,0.45499999999999996,1.8199999999999998,1.6835,,llmstats_index_code,openrouter
+nova-pro,unknown,unknown,,llmstats_index_code,10.25,,,,,llmstats_index_code,
+qwen2.5-vl-32b,alibaba,alibaba,,llmstats_index_code,12.5,,,,,llmstats_index_code,
+mistral-small-3.1-24b-instruct-2503,mistral,mistral,,llmstats_index_code,9.82,,,,,llmstats_index_code,
+qwen-2.5-14b-instruct,alibaba,alibaba,,llmstats_index_code,3.99,,,,,llmstats_index_code,
+mistral-small-24b-instruct-2501,mistralai,mistral,,llmstats_index_code,4.77,0.049999999999999996,0.08,0.07700000000000001,,llmstats_index_code,openrouter
+mistral-large-3-675b-base-2512,mistral,mistral,,llmstats_index_code,1.34,,,,,llmstats_index_code,
+mistral-large-3-675B-instruct-2512-eagle,mistral,mistral,,llmstats_index_code,1.22,,,,,llmstats_index_code,
+mistral-large-3-675b-instruct-2512-nvfp4,mistral,mistral,,llmstats_index_code,1.45,,,,,llmstats_index_code,
+gemma-3-27b-it,google,unknown,,llmstats_index_code,5.43,0.08,0.44999999999999996,0.413,,llmstats_index_code,openrouter
+qwen2-72b-instruct,alibaba,alibaba,,llmstats_index_code,9.88,,,,,llmstats_index_code,
+nova-lite,unknown,unknown,,llmstats_index_code,5.69,,,,,llmstats_index_code,
+llama-3.1-70b-instruct,meta-llama,meta,,llmstats_index_code,3.74,0.39999999999999997,0.39999999999999997,0.39999999999999997,,llmstats_index_code,openrouter
+claude-3-5-haiku-20241022,anthropic,anthropic,,llmstats_index_code,4.6,,,,,llmstats_index_code,
+gemma-3-12b-it,google,unknown,,llmstats_index_code,2.89,0.049999999999999996,0.15,0.14,,llmstats_index_code,openrouter
+claude-3-sonnet-20240229,anthropic,anthropic,,llmstats_index_code,-1.35,,,,,llmstats_index_code,
+gemini-diffusion,google,google,,llmstats_index_code,3.09,,,,,llmstats_index_code,
+gpt-4o-mini-2024-07-18,openai,openai,,llmstats_index_code,-0.22,0.15,0.6,0.555,,llmstats_index_code,openrouter
+nova-micro,unknown,unknown,,llmstats_index_code,2.69,,,,,llmstats_index_code,
+phi-3.5-moe-instruct,unknown,unknown,,llmstats_index_code,-3.76,,,,,llmstats_index_code,
+qwen-2.5-7b-instruct,qwen,alibaba,,llmstats_index_code,3.19,0.09999999999999999,0.19999999999999998,0.19,,llmstats_index_code,openrouter
+grok-1.5,xai,xai,,llmstats_index_code,-0.8,,,,,llmstats_index_code,
+gpt-4-0613,openai,openai,,llmstats_index_code,-5.13,,,,,llmstats_index_code,
+deepseek-r1-distill-qwen-1.5b,deepseek,deepseek,,llmstats_index_code,-4.54,,,,,llmstats_index_code,
+claude-3-haiku-20240307,anthropic,anthropic,,llmstats_index_code,0.67,,,,,llmstats_index_code,
+gemma-3-4b-it,google,unknown,,llmstats_index_code,-4.3,0.049999999999999996,0.09999999999999999,0.095,,llmstats_index_code,openrouter
+qwen2.5-omni-7b,alibaba,alibaba,,llmstats_index_code,1.18,,,,,llmstats_index_code,
+llama-3.1-8b-instruct,meta-llama,meta,,llmstats_index_code,-2.22,0.049999999999999996,0.08,0.07700000000000001,,llmstats_index_code,openrouter
+phi-3.5-mini-instruct,unknown,unknown,,llmstats_index_code,-6.77,,,,,llmstats_index_code,
+qwen2-7b-instruct,alibaba,alibaba,,llmstats_index_code,0.98,,,,,llmstats_index_code,
+gemma-3n-e2b-it,unknown,unknown,,llmstats_index_code,-4.36,,,,,llmstats_index_code,
+gemma-3n-e2b-it-litert-preview,unknown,unknown,,llmstats_index_code,-4.33,,,,,llmstats_index_code,
+gemma-3n-e4b-it,google,unknown,,llmstats_index_code,-0.05,0.06,0.12,0.114,,llmstats_index_code,openrouter
+gemma-3n-e4b-it-litert-preview,unknown,unknown,,llmstats_index_code,0.0,,,,,llmstats_index_code,
+gemma-3-1b-it,unknown,unknown,,llmstats_index_code,-10.12,,,,,llmstats_index_code,
+codestral-22b,mistral,mistral,,llmstats_index_code,2.56,,,,,llmstats_index_code,
+command-a-plus-05-2026,unknown,unknown,,llmstats_index_code,8.53,,,,,llmstats_index_code,
+deepseek-v2.5,deepseek,deepseek,,llmstats_index_code,6.62,,,,,llmstats_index_code,
+deepseek-v4-flash-vision-exp,deepseek,deepseek,,llmstats_index_code,38.53,0.22,0.66,0.6160000000000001,,llmstats_index_code,openrouter
+deepseek-v4-pro-0813,deepseek,deepseek,,llmstats_index_code,44.29,1.122,3.366,3.1416000000000004,,llmstats_index_code,openrouter
+devstral-medium-2507,unknown,unknown,,llmstats_index_code,5.22,,,,,llmstats_index_code,
+devstral-small-2507,unknown,unknown,,llmstats_index_code,0.96,,,,,llmstats_index_code,
+gemini-3.5-flash-cyber,google,google,,llmstats_index_code,33.82,,,,,llmstats_index_code,
+gemini-3.7-flash,google,google,,llmstats_index_code,38.59,0.375,1.875,1.725,,llmstats_index_code,openrouter
+gemma-2-27b-it,google,unknown,,llmstats_index_code,-7.86,0.65,0.65,0.6500000000000001,,llmstats_index_code,openrouter
+gemma-2-9b-it,unknown,unknown,,llmstats_index_code,-10.98,,,,,llmstats_index_code,
+glm-5.3,z-ai,zhipu,,llmstats_index_code,45.42,1.4,4.4,4.1000000000000005,,llmstats_index_code,openrouter
+glm-5v-turbo,z-ai,zhipu,,llmstats_index_code,25.75,1.2,4.0,3.72,,llmstats_index_code,openrouter
+gpt-5-codex-2025-09-15,openai,openai,,llmstats_index_code,19.09,,,,,llmstats_index_code,
+granite-3.3-8b-base,unknown,unknown,,llmstats_index_code,11.2,,,,,llmstats_index_code,
+granite-4.0-tiny-preview,unknown,unknown,,llmstats_index_code,3.04,,,,,llmstats_index_code,
+grok-4.6,x-ai,xai,,llmstats_index_code,39.71,2.0,6.0,5.6000000000000005,,llmstats_index_code,openrouter
+laguna-s-2.1,poolside,unknown,,llmstats_index_code,33.64,0.09,0.18,0.171,,llmstats_index_code,openrouter
+laguna-xs-2.1,poolside,unknown,,llmstats_index_code,14.92,0.06,0.12,0.114,,llmstats_index_code,openrouter
+lfm-2.5-2.6b,unknown,unknown,,llmstats_index_code,18.66,,,,,llmstats_index_code,
+mai-code-1.1-flash,unknown,unknown,,llmstats_index_code,20.26,,,,,llmstats_index_code,
+minicpm-sala,unknown,unknown,,llmstats_index_code,21.07,,,,,llmstats_index_code,
+ministral-8b-instruct-2410,unknown,unknown,,llmstats_index_code,-14.4,,,,,llmstats_index_code,
+mistral-large-2-2407,mistral,mistral,,llmstats_index_code,13.15,,,,,llmstats_index_code,
+muse-spark-1.2,meta,unknown,,llmstats_index_code,33.62,1.25,4.25,3.95,,llmstats_index_code,openrouter
+north-mini-code-1.0,unknown,unknown,,llmstats_index_code,10.9,,,,,llmstats_index_code,
+pixtral-12b-2409,unknown,unknown,,llmstats_index_code,-2.52,,,,,llmstats_index_code,
+qwen-2.5-coder-32b-instruct,qwen,alibaba,,llmstats_index_code,10.1,0.66,1.0,0.966,,llmstats_index_code,openrouter
+qwen-2.5-coder-7b-instruct,alibaba,alibaba,,llmstats_index_code,6.59,,,,,llmstats_index_code,
+seed-2.1-pro,unknown,unknown,,llmstats_index_code,36.33,,,,,llmstats_index_code,
+seed-2.1-turbo,bytedance-seed,unknown,,llmstats_index_code,33.46,0.5,2.5,2.3,,llmstats_index_code,openrouter
+u2,unknown,unknown,,llmstats_index_code,21.12,,,,,llmstats_index_code,
+granite-3.3-8b-instruct,unknown,unknown,,llmstats_index_code,11.27,,,,,llmstats_index_code,
+kimi-k2-instruct,moonshot,moonshot,,llmstats_index_code,12.44,,,,,llmstats_index_code,
