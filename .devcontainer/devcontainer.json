@@ -1,0 +1,40 @@
+{
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+	"mounts": [
+		// the jbdevcontainer plugin rewrites XDG_{CONFIG,DATA}_HOME to /.jbdevcontainer/{config,data}
+		"source=${localEnv:HOME:/}/.local/share/opencode,target=/.jbdevcontainer/data/opencode,type=bind",
+		"source=${localEnv:HOME:/}/.config/opencode,target=/.jbdevcontainer/config/opencode,type=bind",
+		"source=${localEnv:HOME:/}/.opencode,target=/.jbdevcontainer/opencode,type=bind",
+		"source=${localEnv:HOME:/}/.local/state/opencode,target=/home/vscode/.local/state/opencode,type=bind",
+	],
+	// Features to add to the dev container. More info: https://containers.dev/features.
+	"features": {
+        "ghcr.io/devcontainers/features/common-utils": {},
+        "ghcr.io/devcontainers/features/github-cli": {},
+        "ghcr.io/va-h/devcontainers-features/uv": {},
+      "ghcr.io/devcontainer-community/devcontainer-features/ca-certificates:latest": {},
+      "ghcr.io/devcontainer-community/devcontainer-features/opencode.ai:1": { "version": "latest" }
+    },
+    "onCreateCommand": "bash ./.devcontainer/onCreateCommand.sh",
+    "postCreateCommand": "bash ./.devcontainer/postCreateCommand.sh",
+    "postStartCommand": "bash ./.devcontainer/postStartCommand.sh",
+   
+  "customizations" : {
+    "jetbrains" : {
+      "backend" : "IntelliJ"
+    }
+  },
+    "runArgs": [
+        "--gpus",
+        "all",
+        "--ipc",
+        "host",
+        "--ulimit",
+        "memlock=-1",
+        "--env-file",
+        ".devcontainer/devcontainer.env"
+    ]
+}
